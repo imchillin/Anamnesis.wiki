@@ -6,6 +6,7 @@ The latest release of Concept Matrix 3 can always be found on the [Releases page
 
 # Installation
 An installer does not yet exist for Concept Matrix 3. Installation, however, is as easy as simply unpacking the archive downloaded from the Releases page to a directory of your choosing and running `ConceptMatrix3.exe`. This executable can, of course, be pinned to your taskbar, or have a shortcut pointing to it placed in a more accessible place like your Desktop.
+You will be prompted to provide Administrator privileges to Concept Matrix 3 on its first launch. You should only need to grant this once. 
 
 # Running Concept Matrix 3
 Ensure that, prior to running the program, you allow an exception for it in your Antivirus program and firewall.
