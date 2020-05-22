@@ -1,6 +1,6 @@
 ### Introduction
 
-* [[What is CMTools? | What is CMTools?]]
+* [[What is Concept Matrix? | What is Concept Matrix?]]
 * [[Basic Setup | Basic Setup]]
 * UI Introduction _(coming soon)_
 
