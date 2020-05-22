@@ -1,3 +1,3 @@
 ### Introduction
 
-* [[What is CMTools? | What Is CMTools]]
+* [[What is CMTools? | What is CMTools?]]
