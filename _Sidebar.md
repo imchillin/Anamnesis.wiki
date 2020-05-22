@@ -12,10 +12,10 @@
 * Positioning _(coming soon)_
 * Actor Advanced _(coming soon)_
 
-### Basic
+### Basic Tutorials
 _(coming soon)_
 
-### Advanced
+### Advanced Tutorials
 _(coming soon)_
 
 ### Help
