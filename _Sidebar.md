@@ -19,6 +19,6 @@ _(coming soon)_
 _(coming soon)_
 
 ### Help
-* Troubleshooting _(coming soon)_
+* [[Troubleshooting | Troubleshooting]]
 * Limitations _(coming soon)_
 * Wiki contribution and translation _(coming soon)_
