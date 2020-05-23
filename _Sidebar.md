@@ -2,15 +2,17 @@
 
 * [[What is Concept Matrix? | What is Concept Matrix?]]
 * [[Basic Setup | Basic Setup]]
-* UI Introduction _(coming soon)_
+* [[UI Introduction | UI Introduction]]
 
-### Modules
+### Character Modules
 * Appearance _(coming soon)_
 * Pose 3D _(coming soon)_
 * Pose GUI _(coming soon)_
 * Posing Matrix _(coming soon)_
 * Positioning _(coming soon)_
-* Actor Advanced _(coming soon)_
+
+###Advanced Modules
+* Actor _(coming soon)_
 
 ### Basic Tutorials
 _(coming soon)_
