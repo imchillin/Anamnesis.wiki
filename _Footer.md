@@ -1,1 +1,1 @@
-[Download the latest release](https://github.com/imchillin/CM3/releases) | [Follow our development on Trello](https://trello.com/b/ay2Ckdzg/cm3) | [Join us on Discord](https://discord.gg/EenZwsN)
+[Download the latest release](https://github.com/imchillin/CM3/releases) | [Join us on Discord](https://discord.gg/EenZwsN)
