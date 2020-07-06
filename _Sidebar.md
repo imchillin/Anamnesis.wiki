@@ -15,7 +15,7 @@
 * Actor _(coming soon)_
 
 ### Basic Tutorials
-_(coming soon)_
+* [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 
 ### Advanced Tutorials
 _(coming soon)_
