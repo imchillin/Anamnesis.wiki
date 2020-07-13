@@ -18,3 +18,11 @@ Simply click the Open button in the bottom right of the tool in any of the pose 
 By default, all pose elements are selected, but can be checked on or off as needed.
 
 # Saving a Pose File
+
+Pose files saved in Concept Matrix 3 will use the .cm3p file format, which is not compatible with earlier versions of the tool, and cannot be saved as .cmp files. 
+
+To save a completed or partial pose, simply click the Save button in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be shown the Save Pose dialogue:
+
+<p align="center"><img src="https://missanithrope.com/CM3/SavePose.PNG" alt="Save Pose dialogue"><br /></p>
+
+Much like with loading a pose file, you have the freedom to select which elements of your pose you would like to save. This allows for creating pose assets to be reused in multiple poses, such as hand poses, leg stances, etc. Again, by default, all pose elements are selected, but can be checked on or off as needed.
