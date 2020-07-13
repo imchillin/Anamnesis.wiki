@@ -15,6 +15,7 @@
 * Actor _(coming soon)_
 
 ### Basic Tutorials
+* [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 
 ### Advanced Tutorials
