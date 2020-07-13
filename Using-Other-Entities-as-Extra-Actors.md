@@ -1,6 +1,9 @@
-Under construction. 
+# Under construction
+This page is being updated as the NPC auto-update feature is further refined.
 
-With CM3, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
+***
+
+With Concept Matrix 3, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
 
 # Using a Summoner Pet
 Summoner pets are an easy and more readily available option when changing another entity into an editable Actor. However, it is usually better if a Carbuncle is used, as Primal-Egis changed into editable Actors tend to have incorrect scaling and will more often than not float, requiring Y-axis changes to put them on the ground correctly.
@@ -31,3 +34,24 @@ At this stage it is advised that you do not use a Scholar pet for the same reaso
 
 ## Changing your pet
 
+To change your pet into an editable Actor, simply select them as a new Actor by pressing the (+) button in the top-left of the tool. A dialogue box will pop up asking if you'd like to change them to a Player.
+
+<p align="center"><img src="https://missanithrope.com/CM3/Carbuncle.PNG" alt="Carbuncle selection dialogue"><br /></p>
+
+Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed!
+
+# Using a Housing NPC or Mannequins
+
+As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and select 'Yes' to have them turned into a Player, ready to be edited and posed as needed.
+
+Please bear in mind, however, that the Allagan Resupply, Repair, Commerce, and Housekeeping Nodes cannot be turned into editable NPCs, and as such the automatic switch dialogue will not appear for them.
+
+<p align="center"><img src="https://missanithrope.com/CM3/HousingNPC.PNG" alt="Humanoid NPC selection dialogue"><br /></p>
+
+# Using a Squadron Member
+
+Squadron members are flagged as Players by default, so they are ready to be edited and posed as needed.
+
+# Limitations
+
+Minion entities cannot be turned into editable NPCs at this time, and attempts to change them as such may result in unwanted effects including but not limited to Concept Matrix 3 not working, or the Final Fantasy XIV process crashing. 
