@@ -23,6 +23,6 @@ _(coming soon)_
 
 ### Help
 * [[Troubleshooting | Troubleshooting]]
-* Limitations _(coming soon)_
+* [[Limitations | Limitations]]_
 * Wiki contribution and translation _(coming soon)_
 * [[Credits and Special Thanks | Credits and Special Thanks]]
