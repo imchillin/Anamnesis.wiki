@@ -9,7 +9,6 @@
 * Pose 3D _(coming soon)_
 * Pose GUI _(coming soon)_
 * Posing Matrix _(coming soon)_
-* Positioning _(coming soon)_
 
 ### Advanced Modules
 * Actor _(coming soon)_
