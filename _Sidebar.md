@@ -1,6 +1,6 @@
 ### Introduction
 
-* [[What is Concept Matrix? | What is Concept Matrix?]]
+* [[What is Anamnesis? | What is Anamnesis?]]
 * [[Basic Setup | Basic Setup]]
 * [[UI Introduction | UI Introduction]]
 
