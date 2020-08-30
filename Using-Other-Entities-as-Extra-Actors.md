@@ -3,7 +3,7 @@ This page is being updated as the NPC auto-update feature is further refined.
 
 ***
 
-With Concept Matrix 3, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
+With Anamnesis, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
 
 # Using a Summoner Pet
 Summoner pets are an easy and more readily available option when changing another entity into an editable Actor. However, it is usually better if a Carbuncle is used, as Primal-Egis changed into editable Actors tend to have incorrect scaling and will more often than not float, requiring Y-axis changes to put them on the ground correctly.
@@ -54,4 +54,4 @@ Squadron members are flagged as Players by default, so they are ready to be edit
 
 # Limitations
 
-Minion entities cannot be turned into editable NPCs at this time, and attempts to change them as such may result in unwanted effects including but not limited to Concept Matrix 3 not working, or the Final Fantasy XIV process crashing. 
+Minion entities cannot be turned into editable NPCs at this time, and attempts to change them as such may result in unwanted effects including but not limited to Anamnesis not working, or the Final Fantasy XIV process crashing. 
