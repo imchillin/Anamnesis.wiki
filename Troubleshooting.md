@@ -1,8 +1,8 @@
-It is good practice to ensure you have adhered to the following basic rules while using Concept Matrix 3. Failure to do so will result in most of, if not all issues, crashes, etc. you may encounter.
+It is good practice to ensure you have adhered to the following basic rules while using Anamnesis. Failure to do so will result in most of, if not all issues, crashes, etc. you may encounter.
 
 * Make sure the folder you have extracted the program to is owned by an Administrator. 
-* Make sure you have either turned off your Antivirus program (Windows Defender excluded), or at the very least made an exception for the Concept Matrix 3 executable in your Antivirus program and firewall.
-* Make sure you have launched Final Fantasy XIV and logged into a character before launching Concept Matrix 3.
+* Make sure you have either turned off your Antivirus program (Windows Defender excluded), or at the very least made an exception for the Anamnesis executable in your Antivirus program and firewall.
+* Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 
 ## Anamnesis cannot find the ffxiv_dx11.exe process
 Anamnesis only supports the DX11 version of the game, as we believe Square Enix will be dropping support for the DX9 version as technology evolves. Please ensure you are running the DX11 version of the game before running Anamnesis.
