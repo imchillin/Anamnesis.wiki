@@ -1,7 +1,7 @@
 # Downloading
 Ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English release is available, with a view to have Chinese support added in the near future.
 
-The latest release of Concept Matrix 3 can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
+The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
 
 
 # Installation
