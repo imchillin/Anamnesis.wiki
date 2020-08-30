@@ -3,7 +3,7 @@
 ### Additionally, requests for assistance building the project will not be accepted at this time. Should you wish to discuss becoming a developer for Anamnesis, please speak with us on [the Crystalline Means Discord server](https://discord.com/invite/EenZwsN).
 
 <p align="center">
-<img width="256" height="256" src="https://raw.githubusercontent.com/imchillin/CM3/master/ConceptMatrix3/Assets/Concept%20Matrix.png"><br />
+<img width="256" height="256" src="https://raw.githubusercontent.com/imchillin/CM3/master/Anamnesis/Assets/Concept%20Matrix.png"><br />
 </p>
 
 # Welcome to the Anamnesis Wiki
