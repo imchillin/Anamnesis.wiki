@@ -4,7 +4,6 @@ Essentially, as long as you don't make it obvious that you're using the tool by 
 
 ## Can any changes I make in the tool be sent back to the server?
 As of August 2020, there have been no confirmed cases of client-side data being sent back to the server. The developers have created multiple trial accounts and made many obvious edits that should hypothetically be picked up by SE, including body features that should not be available to a character made in 2020 such as the Legacy (Meteor Survivor) tattoo, and have yet to receive any warnings.
-~~That being said, the developers believe in erring on the side of caution, so it is advised that you do not use Anamnesis in an instance where your character data may be sent back to the server, such as Character Creation, or at the Aesthetician, and potentially when going Cross-World. If you have made changes to your character and wish to use either of these, please close the tool, rezone by leaving the current area and forcing a loading screen (eg. going through a door or transitioning to a new area), then make the desired changes. Once you have finished, you can safely reopen the tool.~~
 The tool will now automatically revert all changes made to your character, then grey itself out when you enter either of these instances to prevent changes being sent to the server. It is recommended that you save any appearances you wish to keep before entering either instance so you can load them when you are finished.
 
 ## Why won't the weather change?
