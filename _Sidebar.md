@@ -6,7 +6,6 @@
 
 ### Character Modules
 * Appearance _(coming soon)_
-* Pose 3D _(coming soon)_
 * Pose GUI _(coming soon)_
 * Posing Matrix _(coming soon)_
 
