@@ -2,20 +2,19 @@ This page will provide a brief guide on the updated layout for Anamnesis given t
 
 Each individual module will have a more in-depth guide to its functions in their own individual pages.
 
-_🖌 Home Screen Image Placeholder herp derp 🖌_
+# The Home Tab
 
-# The Home screen
+_🖌 Scene Tab screenie goes here herp derp 🖌_
 
-_✏️ Information about the home screen to go here once the page is complete ✏️_
+Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be swapped to a selection of different windows.
 
-# The Modules menu
+# The Character Tab
 
-IDK more stuff goes here
+_🖌 Character Tab screenie goes here herp derp 🖌_
+This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment.
 
-# The Settings menu
+# The Pose Tab
 
-_🖌 Settings menu image placeholder herp derp 🖌_
+_🖌 Pose Tab screenie goes here herp derp 🖌_
 
-# The About menu
-
-_🖌 About menu image placeholder herp derp 🖌_
+This is where you get to manipulate your actors. 
