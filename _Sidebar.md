@@ -4,20 +4,23 @@
 * [[Basic Setup | Basic Setup]]
 * [[UI Introduction | UI Introduction]]
 
-### Character Modules
-* Appearance _(coming soon)_
-* Pose GUI _(coming soon)_
-* Posing Matrix _(coming soon)_
+### Character Editing
+* Boop
 
-### Advanced Modules
-* Actor _(coming soon)_
+### Posing
+* Boop
 
-### Basic Tutorials
+### Settings
+* Boop
+
+### Tutorials
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
-
-### Advanced Tutorials
-_(coming soon)_
+* Posing multiple actors _(coming soon)_
+* Using Props _(coming soon)_
+* Using Animations _(coming soon)_
+* Loading Models _(coming soon)_
+* Combining Poses _(coming soon)_
 
 ### Help
 * [[Troubleshooting | Troubleshooting]]
