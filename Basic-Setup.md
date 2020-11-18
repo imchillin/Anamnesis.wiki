@@ -5,8 +5,11 @@ The latest release of Anamnesis can always be found on the [Releases page](https
 
 
 # Installation
-An installer does not yet exist for Anamnesis. Installation, however, is as easy as simply unpacking the archive downloaded from the Releases page to a directory of your choosing and running `Anamnesis.exe`. This executable can, of course, be pinned to your taskbar, or have a shortcut pointing to it placed in a more accessible place like your Desktop.
-You will be prompted to provide Administrator privileges to Concept Matrix 3 on its first launch. You should only need to grant this once. 
+~~An installer does not yet exist for Anamnesis. Installation, however, is as easy as simply unpacking the archive downloaded from the Releases page to a directory of your choosing and running `Anamnesis.exe`. This executable can, of course, be pinned to your taskbar, or have a shortcut pointing to it placed in a more accessible place like your Desktop.
+You will be prompted to provide Administrator privileges to Anamnesis on its first launch. You should only need to grant this once.~~
+
+[ Stuff about CLickOnce to go here once we actually get around to researching and implementing it or something ]
+
 
 # Running Anamnesis
 Ensure that, prior to running the program, you allow an exception for it in your Antivirus program and firewall.
