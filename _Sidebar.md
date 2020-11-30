@@ -21,6 +21,7 @@
 * Using Animations _(coming soon)_
 * Loading Models _(coming soon)_
 * Combining Poses _(coming soon)_
+* [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
 ### Help
 * [[Troubleshooting | Troubleshooting]]
