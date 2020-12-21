@@ -16,11 +16,11 @@ This is due to a Windows Security feature, and usually only appears when the use
 * Check your keybinds in-game and in GShade/ReShade to ensure they aren't conflicting
 * Roll back any recent Windows Updates
 
-If none of these options resolve the issue, then you may not be able to use Anamnesis until a workaround is found. As such, please wait for an update on the Crystalline Means Discord. We apologise for this inconvenience.
+If none of these options resolve the issue, then you may not be able to use Anamnesis [until a workaround is found](https://github.com/imchillin/Anamnesis/issues/16). As such, please wait for an update on the Crystalline Means Discord. We apologise for this inconvenience.
 
 **This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. Questions about this in the Crystalline Means Discord will be ignored and/or deleted.**
 
-An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [*covered in detail by Microsoft*](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
+An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [covered in detail by Microsoft](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
 
 # My issue isn't here!
 If you have double, triple, and quadruple checked that your issue is not caused by failing to adhere to the above practices, then you have likely encountered a bug that has been missed during our extensive testing phases. Please join the [Crystalline Means Discord](https://discord.gg/EenZwsN), navigate to the `👾report-a-bug` channel, copy & paste the Report Post format found in the pins of the aforementioned channel, complete it as fully as possible, and ensure you have attached any related crash logs. **Anamnesis provides easy access to crash logs via the Settings menu,  so please use those instead of taking screenshots of an error message, as images of error messages will not give the developers enough information to work with.**
