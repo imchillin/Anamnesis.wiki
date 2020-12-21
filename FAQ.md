@@ -17,3 +17,7 @@ This occurs when a loaded pose has modified the hair bones. This can be easily r
 
 ## How do I move clothing?
 Depending on the piece of gear, you may be able to manipulate certain parts, as listed in the question above. As a general rule of thumb, if it moves in the wind in-game, it can be moved around. The applicable bones can easily be found in the PoseGUI tab, or in the last row of toggles in the Posing Matrix tab. It is highly recommended that you enable parenting when doing this.
+
+## I've finished using the tool; is there anything special I need to do?
+Once you've finished your posing, close the tool and change areas, ensuring you have forced a loading screen (eg. the area title card appears). A simple example is moving from New Gridania to Old Gridania.
+However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no garbage memory edits lingering around.
