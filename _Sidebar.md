@@ -11,7 +11,7 @@
 * Boop
 
 ### Settings
-* Boop
+* [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 
 ### Tutorials
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
