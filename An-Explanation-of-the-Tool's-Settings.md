@@ -1,4 +1,4 @@
-This page will go in depth to detail the various settings available in the tool.
+This page will go in depth to detail the various settings available in the tool, which are available in a slide-out menu that can be opened by clicking on the gear button (⚙️) in the bottom left of the tool.
 
 ## Language
 This dropdown contains a list of available translations of the tool. By default, the tool is distributed in English, and new languages are being added where possible.   
@@ -14,9 +14,13 @@ The first of the aesthetic options, this allows you to choose between the standa
 This setting allows you to change the transparency of the tool, which may be useful for those with smaller screen sizes, or single-monitor setups.
 
 ## Stay Transparent
+_? WTF is this even Yuuki_
 
 ## Window Size
+This dropdown contains a selection of window scale options that optimally display the tool. Alternatively, however, you can resize the tool manually by clicking and dragging the bottom-right corner of the tool to your desired size. Selecting 1 in the dropdown will reset the tool to its default size.
 
 ## Directories
+These fields show where your character, pose, and scene files are kept, and can be updated by clicking on the applicable `...` button to the right of the field. By default these are set to `Documents/Anamnesis`, and can be set to whatever folders you wish when you run the tool for the first time after installation.
 
 ## Theme
+The second set of aesthetic options, this allows you to pick between a light (Hydaelyn) and dark (Zodiark) theme, with an accent colour of your choice.
