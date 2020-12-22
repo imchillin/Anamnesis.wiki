@@ -44,4 +44,6 @@ Releasing your poses directly on the Archive is very simple, as it will provide 
 ## Things to take into consideration
 When releasing a pose, try to get a preview image that is well-lit, and displays the pose(s) clearly. You may also want to consider showing the pose from multiple angles in your preview image. It is also highly recommended that you keep your preview image as tasteful and worksafe as possible.
 
-**The developers of Anamnesis do not support or condone the paywalling of pose or scene files**. Anamnesis is a free, open source tool, and as such we believe that files made with the tool should in turn be provided freely. However, we do concede that creating poses takes considerable time and effort, so we enthusiastically support the use of 'tipjar' services such as Ko-fi as a means to provide fans of one's work to say thank you.
+**The developers of Anamnesis do not support or condone the paywalling of pose or scene files**. Anamnesis is a free, open source tool, and as such we believe that files made with the tool should in turn be provided freely. However, we do concede that creating poses takes considerable time and effort, so we do support the use of 'tipjar' services such as Ko-fi as a means to provide fans of one's work to say thank you, and timed paywall mods via services like Patreon, Ko-fi or Gumroad.    
+With regard to comissioned poses, we believe that you're paying for a person's time as opposed to a product.    
+Ultimately, what you decide to do with your money is up to you.
