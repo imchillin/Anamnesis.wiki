@@ -1,14 +1,11 @@
 # Downloading
-Ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English release is available, with a view to have Chinese support added in the near future.
+Ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the near future.
 
 The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
 
 
 # Installation
-~~An installer does not yet exist for Anamnesis. Installation, however, is as easy as simply unpacking the archive downloaded from the Releases page to a directory of your choosing and running `Anamnesis.exe`. This executable can, of course, be pinned to your taskbar, or have a shortcut pointing to it placed in a more accessible place like your Desktop.
-You will be prompted to provide Administrator privileges to Anamnesis on its first launch. You should only need to grant this once.~~
-
-[ Stuff about CLickOnce to go here once we actually get around to researching and implementing it or something ]
+[FTUI spiel]
 
 
 # Running Anamnesis
