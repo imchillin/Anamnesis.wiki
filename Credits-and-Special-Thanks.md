@@ -34,8 +34,7 @@ We'd like to extend a special thank you to the following people for sharing thei
 <tr><td>Hikari</td><td>Scirca</td><td>Bios</td><td>Kiyo O</td></tr>
 <tr><td>Isla</td><td>Immense</td><td>Msaono</td><td>Cyhiwraith</td></tr>
 <tr><td>Quinn!</td><td>Saya</td><td>Harriet</td><td>Laureena</td></tr>
-<tr><td colspan="2">Five Lizards in a Trench Coat</td><td colspan="2">Damp Hands of the P Tribe</td></tr>
-<tr><td colspan="4">anonymous gray parsing gposer</td></tr>
+<tr><td colspan="2">Five Lizards in a Trench Coat</td><td colspan="2">anonymous gray parsing gposer</td></tr>
 </tbody>
 </table>
 
