@@ -1,14 +1,17 @@
 # Credits
-< Will compile closer to beta release >
+The tool could not have been possible without the extensive breaking by the following people.
 
 <table>
 <thead>
-<tr><th colspan="4">Alpha and Closed Beta Testing - 08/05/2020 to ???</th></tr>
+<tr><th colspan="4">Alpha and Closed Beta Testing</th></tr>
 </thead>
 <tbody>
-<tr><td>???</td><td>???</td><td>???</td><td>???</td></tr>
-<tr><td>???</td><td>???</td><td>???</td><td>???</td></tr>
-<tr><td>???</td><td>???</td><td>???</td><td>???</td></tr>
+<tr><td>Ardelle</td><td>Bizu</td><td>Cap'n Kett</td><td>Celly</td></tr>
+<tr><td>Faefox</td><td>Illyriana</td><td>Kyzo</td><td>longerrpigs</td></tr>
+<tr><td>Mae</td><td>mooogs</td><td>Numi</td><td>r.b.b.</td></tr>
+<tr><td>ruta</td><td>Rae</td><td>Rekki</td><td>Sakura</td></tr>
+<tr><td>Selene</td><td>Talurit</td><td>Tani</td><td>Wildman</td></tr>
+<tr><td colspan="2">YattyRu</td><td colspan="2">Yuyu</td></tr>
 </tbody>
 </table>
 
