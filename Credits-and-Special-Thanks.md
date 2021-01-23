@@ -1,4 +1,4 @@
-# Credits
+## Credits
 The tool could not have been possible without the extensive breaking by the following people:
 
 <table>
@@ -15,7 +15,7 @@ The tool could not have been possible without the extensive breaking by the foll
 </tbody>
 </table>
 
-# Special Thanks
+## Special Thanks
 We'd like to extend a special thank you to the following people for sharing their feedback with us during the alpha stage of development: 
 
 <table>
@@ -40,4 +40,3 @@ We'd like to extend a special thank you to the following people for sharing thei
 <tr><td colspan="2">Five Lizards in a Trench Coat</td><td colspan="2">anonymous gray parsing gposer</td></tr>
 </tbody>
 </table>
-
