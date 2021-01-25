@@ -13,7 +13,7 @@ Each individual tab will have a more in-depth guide to its functions in their ow
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803020921635602502/unknown.png)
 
-Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be swapped to a selection of different windows.
+Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be swapped to a selection of different modules including a Gallery, the latest poses added to,/the top voted poses for the day on the XIV Mod Archive, and a list of links to this wiki.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -21,7 +21,7 @@ Also known as the Scene Tab, here you'll find tools to manipulate the world and 
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803037335260364800/unknown.png)
 
-This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment.
+This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment. You can save and load actor appearances, or load on an NPC or monster appearance, and tweak
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
