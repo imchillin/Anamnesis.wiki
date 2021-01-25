@@ -11,7 +11,7 @@ Each individual tab will have a more in-depth guide to its functions in their ow
 
 ## The Home Tab
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/787954712259067904/Main_Tab.png)
+![](https://cdn.discordapp.com/attachments/713302794718937109/803020921635602502/unknown.png)
 
 Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be swapped to a selection of different windows.
 
@@ -19,7 +19,7 @@ Also known as the Scene Tab, here you'll find tools to manipulate the world and 
 
 ## The Character Tab
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/787963914754981888/Character_Tab.PNG)
+![](https://cdn.discordapp.com/attachments/713302794718937109/803037335260364800/unknown.png)
 
 This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment.
 
@@ -27,7 +27,7 @@ This tab is for manipulating the various bits and bobs for your characters (othe
 
 ## The Pose Tab
 
-![](https://ani-kimods.com/mods/ani-ki/anamnesis/4.PNG)
+![](https://cdn.discordapp.com/attachments/713302794718937109/803039174180995092/unknown.png)
 
 This is where you get to manipulate your actors. You can choose from two posing modes, GUI and Matrix.
 
@@ -35,7 +35,7 @@ This is where you get to manipulate your actors. You can choose from two posing 
 
 ## The Settings Menu
 
-![](https://ani-kimods.com/mods/ani-ki/anamnesis/8.PNG)
+![](https://cdn.discordapp.com/attachments/713302794718937109/803039991663820882/unknown.png)
 
 Something something make things go boom
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
