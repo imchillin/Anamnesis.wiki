@@ -1,4 +1,7 @@
-## Credits
+## Translation Credits
+**[Maxunit](https://github.com/Maxunit)** - German
+
+## Tester Credits
 The tool could not have been possible without the extensive breaking by the following people:
 
 <table>
