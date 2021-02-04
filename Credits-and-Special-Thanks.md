@@ -1,5 +1,6 @@
 ## Translation Credits
-**[Maxunit](https://github.com/Maxunit)** - German
+**[Maxunit](https://github.com/Maxunit)** - German  
+**[Arianishka](https://github.com/Arianishka)** - French
 
 ## Tester Credits
 The tool could not have been possible without the extensive breaking by the following people:
