@@ -11,11 +11,12 @@ The tool could not have been possible without the extensive breaking by the foll
 </thead>
 <tbody>
 <tr><td>Ardelle</td><td>Bizu</td><td>Cap'n Kett</td><td>Celly</td></tr>
-<tr><td>Faefox</td><td>Illyriana</td><td>Kyzo</td><td>longerrpigs</td></tr>
-<tr><td>Mae</td><td>mooogs</td><td>Numi</td><td>r.b.b.</td></tr>
-<tr><td>ruta</td><td>Rae</td><td>Rekki</td><td>Sakura</td></tr>
-<tr><td>Selene</td><td>Talurit</td><td>Tani</td><td>Wildman</td></tr>
-<tr><td colspan="2">YattyRu</td><td colspan="2">Yuyu</td></tr>
+<tr><td>Colony</td><td>Drakon</td><td>Faefox</td><td>Featherbrew</td></tr>
+<tr><td>Illyriana</td><td>Kyzo</td><td>longerrpigs</td><td>Maxunit</td></tr>
+<tr><td>mooogs</td><td>Numi</td><td>r.b.b.</td><td>Rae</td></tr>
+<tr><td>Rekki</td><td>Sakura</td><td>Sayo</td><td>Selene</td></tr>
+<tr><td>Star</td><td>Tani</td><td>Talurit</td><td>Traumin</td></tr>
+<tr><td>Tura</td><td>Westlaketea</td><td>Wildman</td><td>Yuyu</td></tr>
 </tbody>
 </table>
 
