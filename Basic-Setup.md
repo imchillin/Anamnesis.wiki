@@ -1,27 +1,47 @@
-IDK more flowery stuff to go here
-
 # Table of Contents
 * [Downloading](#downloading)
 * [Installation](#installation)
 * [Running Anamnesis](#running-anamnesis)
+    - [Running as Administrator](#running-as-administrator)
+    - [Whitelisting the Tool](#whitelisting-the-tool)
 
 ## Downloading
-Ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the near future.
-
 The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
+
+Please ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the future.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Installation
-[FTUI spiel]
+Installing Anamnesis is as simple as downloading the tool from the [Releases page](https://github.com/imchillin/Anamnesis/releases), extracting it to your location of choice, logging into the game, and running the tool.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Running Anamnesis
-Ensure that, prior to running the program, you allow an exception for it in your Antivirus program and firewall.
+Anamnesis must be run as an Administrator to interact with the game, and also must be added to your and Antivirus and Firewall program's whitelist. There are many Antivirus tools available, so a selection of the most popular ones have been listed below, along with links to their respective documentation.
 
-> It is recommended to turn off your antivirus program whilst running Anamnesis. Many Antivirus programs take issue with any program that modifies the memory of another program, which is necessary for Anamnesis to do in order to interact with entities in-game. Alternatively, Windows Defender has shown to have _very few_ issues with Anamnesis, and it, along with practising good browsing and downloading habits, is recommended by the developers.
+### Running as Administrator
+Depending on your UAC settings, you will be asked to run the tool as an Administrator whenever you run it. You can circumvent this by having the tool run as an Administrator permanently by following these steps:
 
-Additionally, please ensure your game is running and a character has been logged in before launching the program.
+1. Right-click on Anamnesis.exe and select `Properties` in the menu.
+2. Go to the `Compatibility` tab.
+3. Check the `Run this program as an administrator` box.
+4. Click `Apply`.
+5. Click `OK`.  
+![Running as Administrator](https://cdn.discordapp.com/attachments/713302794718937109/814814040210800661/administrator.png)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+### Whitelisting the Tool
+Many Antivirus programs take issue with any program that modifies the memory of another program, which is necessary for Anamnesis to do in order to interact with the game. If you do not see your Antivirus program listed here, please speak to us on the [Crystalline Means Discord server](https://discord.com/invite/crystallinemeans).
+
+* [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions)
+* [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions)
+* [BitDefender](https://www.bitdefender.com/consumer/support/answer/8886/)
+* [ESET NOD32](https://help.eset.com/eav/14/en-US/?idh_exclude.html)
+* [McAfee](https://service.mcafee.com/webcenter/portal/cp/home/articleview?articleId=TS102056)
+* [Windows Defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
+
+> Windows Defender has shown to have _very few_ issues with Anamnesis, and it, along with practising good browsing and downloading habits, is recommended by the developers.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
