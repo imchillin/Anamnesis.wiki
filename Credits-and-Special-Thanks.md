@@ -16,7 +16,7 @@ The tool could not have been possible without the extensive breaking by the foll
 <tr><td>mooogs</td><td>Numi</td><td>r.b.b.</td><td>Rae</td></tr>
 <tr><td>Rekki</td><td>Sakura</td><td>Sayo</td><td>Selene</td></tr>
 <tr><td>Star</td><td>Tani</td><td>Talurit</td><td>Traumin</td></tr>
-<tr><td>Tura</td><td>Westlaketea</td><td>Wildman</td><td>Yuyu</td></tr>
+<tr><td>Tura</td><td>Westlaketea</td><td></td><td>Yuyu</td></tr>
 </tbody>
 </table>
 
