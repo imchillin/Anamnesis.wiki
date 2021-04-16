@@ -19,7 +19,7 @@ Also known as the Scene Tab, here you'll find tools to manipulate the world and 
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803037335260364800/unknown.png)
 
-This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment. You can save and load actor appearances, or load on an NPC or monster appearance, and tweak
+This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment. You can save and load actor appearances, or load on an NPC or monster appearance, and tweak extra bits of your character you can't normally change in-game.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
