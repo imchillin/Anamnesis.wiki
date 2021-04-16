@@ -1,6 +1,4 @@
-This page will provide a brief guide on the updated layout for Anamnesis given the extreme visual change from Concept Matrix.
-
-Each individual tab will have a more in-depth guide to its functions in their own individual pages.
+This page will provide a brief guide on the layout for Anamnesis and an introduction to the various tabs. Each individual tab will have a more in-depth guide to its functions in their own individual pages.
 
 # Table of Contents
 * [The Home Tab](#the-home-tab)
@@ -29,7 +27,7 @@ This tab is for manipulating the various bits and bobs for your characters (othe
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803039174180995092/unknown.png)
 
-This is where you get to manipulate your actors. You can choose from two posing modes, GUI and Matrix.
+This is where you get to manipulate your actors. You can choose from two fully-featured posing modes, GUI and Matrix, and get a feel for the upcoming Pose #3D feature.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -37,13 +35,14 @@ This is where you get to manipulate your actors. You can choose from two posing 
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803039991663820882/unknown.png)
 
-Something something make things go boom
+This flyout panel contains the various tool settings you can tweak to your liking, from language to aesthetics.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## The About Flyout
 
 ![](https://ani-kimods.com/mods/ani-ki/anamnesis/7.PNG)
 
-We used a bunch of stuff to make the thing, go love them or whatever
+A flyout that shows you information about the tool itself, such as the version number and various assets used in its creation, as well as social media and support links, and easy access to debugging information.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
