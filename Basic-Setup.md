@@ -11,6 +11,8 @@ The latest release of Anamnesis can always be found on the [Releases page](https
 
 Please ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the future.
 
+> ❗️ **Note: **Make sure you **don't** grab the Source Code archive, as this is inteded for developers only.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Installation
@@ -43,13 +45,13 @@ Many Antivirus programs take issue with any program that modifies the memory of 
 * [McAfee](https://service.mcafee.com/webcenter/portal/cp/home/articleview?articleId=TS102056)
 * [Windows Defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
-> **Note:** Windows Defender has shown to have _very few_ issues with Anamnesis, and it, along with practising good browsing and downloading habits, is recommended by the developers.
+> ❗️ **Note:** Windows Defender has shown to have _very few_ issues with Anamnesis, and it, along with practising good browsing and downloading habits, is recommended by the developers.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ### First Time Setup
 When you first launch the tool, the [Settings panel](https://github.com/imchillin/Anamnesis/wiki/An-Explanation-of-the-Tool%27s-Settings) will be opened automatically, and you will be asked to select your language of choice. This is also a good opportunity to familiarise yourself with the Settings panel, and also change settings to your liking, such as the window theme and colour, and your default directories.
 
-> **Note:** Currently, the only languages supported include English, French, and German.
+> ❗️ **Note:** Currently, the only languages supported include English, French, and German.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
