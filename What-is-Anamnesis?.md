@@ -1,3 +1,10 @@
+# Table of Contents
+* [About Anamnesis](#about-anamnesis)
+* [Limitations](#limitations)
+* [A Brief History of the Tool](#a-brief-history-of-the-tool)
+
+## About Anamnesis
+
 Anamnesis is a standalone tool that is used to modify certain clientside-only values and allow the user a greater degree of flexibility for making creative and interesting screenshots. It confers no advantage to players who utilise it, and the developers have gone to great lengths to make sure that no part of the tool's functionality can be abused to affect anything outside the scope of the project. 
 
 In short, this tool allows its users to temporarily change their race, gender, appearance, equipment, etc. in game without actually making any changes visible to other players. It also provides the user with access to a greater selection of emotes in game that would normally be available, as well as the ability pose as monsters, NPCs, and more. The most widely used module, Posing Matrix, allows the user to tweak existing emotes or create your own poses. As such, this tool can be looked at as a valuable resource for both beginner and advanced screenshot lovers. 
@@ -6,8 +13,24 @@ As with any standalone tool, Anamnesis should not be used in conjunction with an
 
 The Anamnesis project is currently being spearheaded by [Yuuki](https://github.com/Yuuki-Walsh), with contributions and project management from [Ani-ki](https://github.com/Ani-ki), and information curating by [damphands](https://github.com/damphands).
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-### A Brief History of the Tool
+## Limitations
+
+The following are limitations of the tool, both due to game limitations and self-imposed restrictions:
+
+* The tool cannot be used while at the Aesthetician or in the Character Creation menu. This is a preventative measure to ensure client-side data is not sent back to the server, and as such you will be unable to utilise the tool while in either of these instances.
+* Posing can only be done whilst in GPose, and will be unavailable until the tool detects that you are in GPose.
+* The tool cannot be used to modify enemies while in instances, especially with regards to locking/limiting attack speed.
+* The tool cannot be used to manipulate the camera in such a way that would grant the user an unfair advantage whist in any instance, including but not limited to PvP.
+* The tool can only be used on Windows versions of the game, IE from the Square Enix store, physical Windows copies, or through Steam. There are no plans to make this available for Mac versions of the game, or on Linux.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## A Brief History of the Tool
+
 Anamnesis' precursor, Concept Matrix, was originally created by LeonBlade as a CheatEngine script called 'SSTools'. In the early ages of its lifetime Johto took over, maintaining and updating the SSTools project. Krisan Thyme and Seria Myouna would join the project after beginning work on a new branch- CMTools- which was eventually merged into the main SSTools repository. The two were eventually combined to become the base of Concept Matrix. 
 
 After creating a customised version of Posing Matrix which came to be known as SimplePose, Yuuki would eventually begin a rewrite of Concept Matrix to incorporate cleaner code from the perspective of an industry professional. With Johto's departure of the main project, Concept Matrix entered its final stage of development, to be succeeded by Anamnesis (then under the project name 'Concept Matrix 3'), and LeonBlade took over the Concept Matrix project as a whole again. SimplePose would similarly be reworked into PoseGUI, Anamnesis' main posing window.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
