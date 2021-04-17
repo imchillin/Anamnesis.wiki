@@ -24,7 +24,7 @@ From here you can load a premade pose file either for Anamnesis or Concept Matri
 
 > ❗️ **Note:** These built-in poses can act as a good starting point to making your own poses!
 
-Simply click the Load button (1) in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be presented with the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (poses in the Anamnesis Pose folder), `Local Files (CMTool)` (poses in the CMTool Matrix Saves folder, if it exists on your computer), or `Build In files` (static vanilla idle poses). Then use the in-tool file browser to select your pose from the desired folder, and click the `🗸 Load` button.
+Simply click the Load button (1) in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be presented with the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (poses in the Anamnesis Pose folder), `Local Files (CMTool)` (poses in the CMTool Matrix Saves folder, if it exists on your computer), or `Built In Poses` (static vanilla idle poses). Then use the in-tool file browser to select your pose from the desired folder, and click the `🗸 Load` button.
 
 Alternatively, you can bring up Windows Explorer to find your pose file by clicking on the `...` button (2).
 
