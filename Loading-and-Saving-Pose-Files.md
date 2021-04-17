@@ -1,9 +1,9 @@
 # Table of Contents
 * [Obtaining Pose Files](#obtaining-pose-files)
-* [2](2)
-* [3](3)
-* [4](4)
-* [5](5)
+* [Loading a Pose File](#loading-a-pose-file)
+    - [Advanced Loading Options](#advanced-loading-options)
+* [Saving a Pose File](#saving-a-pose-file)
+    - [Advanced Saving Options](#advanced-loading-options)
 
 ## Obtaining Pose Files
 
@@ -24,20 +24,36 @@ From here you can load a premade pose file either for Anamnesis or Concept Matri
 
 > ❗️ **Note:** These built-in poses can act as a good starting point to making your own poses!
 
-Simply click the Load button (1) in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be presented with the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (poses in the Anamnesis Pose folder), `Local Files (CMTool)` (poses in the CMTool Matrix Saves folder, if it exists on your computer), or `Build In files` (static vanilla idle poses).
+Simply click the Load button (1) in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be presented with the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (poses in the Anamnesis Pose folder), `Local Files (CMTool)` (poses in the CMTool Matrix Saves folder, if it exists on your computer), or `Build In files` (static vanilla idle poses). Then use the in-tool file browser to select your pose from the desired folder, and click the `🗸 Load` button.
 
-By default, all pose elements are selected, but can be checked on or off as needed.
+Alternatively, you can bring up Windows Explorer to find your pose file by clicking on the `...` button (2).
 
-## Advanced Options
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-By default, all three options (Rotations, Positions, Scales) will be 
+## Advanced Loading Options
+
+By default, all pose elements are selected, but can be checked on or off as needed. However, as a rule of thumb, **these options are usually best left on at all times**, unless you know what you're doing.
+
+To load only specific portions of a pose (for example, the hands from one pose file and the legs from another), select the bones by either clicking and dragging to select them in GUI View, or holding `CTRL` and clicking the bones in Matrix View, and checking the `Include Selected Bones Only` box before loading the pose file- the Load button will change to say `Load # Bones` to reflect this.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Saving a Pose File
 
-Pose files saved in Anamnesis will use the .??? file format, which is not compatible with earlier versions of the tool, and cannot be saved as .cmp files. 
+Poses made in Anamnesis will be saved in the `.pose` file format, and are easily saved by simply pressing the `Save` button to bring out the Save flyout, giving your file a name, and clicking the `🗸 Save` button.
 
-To save a completed or partial pose, simply click the Save button in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be shown the Save Pose dialogue:
+Alternatively, you can bring up Windows Explorer to save your pose file by clicking on the `...` button.
 
-<p align="center"><img src="https://missanithrope.com/CM3/SavePose.PNG" alt="Save Pose dialogue"><br /></p>
+> ❗️ **Note: Anamnesis <u>cannot</u> save files in the `.cmp` format for use in Concept Matrix. You <u>will not</u> be able to load `.pose` files in Concept Matrix.**
 
-Much like with loading a pose file, you have the freedom to select which elements of your pose you would like to save. This allows for creating pose assets to be reused in multiple poses, such as hand poses, leg stances, etc. Again, by default, all pose elements are selected, but can be checked on or off as needed.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Advanced Saving Options
+
+Much like with loading a pose file, you have the freedom to select which elements of your pose you would like to save. This allows for creating pose assets to be reused in multiple poses, such as hand poses, leg stances, etc. 
+
+To save only specific portions of a pose (for example, the hands from one pose file and the legs from another), select the bones by either clicking and dragging to select them in GUI View, or holding `CTRL` and clicking the bones in Matrix View, and checking the `Include Selected Bones Only` box before saving the pose file- the Save button will change to say `Save # Bones` to reflect this.
+
+Again, by default, all pose elements are selected, but can be checked on or off as needed. **It is still advisable that you leave them all checked, however.**
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
