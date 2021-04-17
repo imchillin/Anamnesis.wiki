@@ -58,3 +58,5 @@ Squadron members are flagged as Players by default, so they are ready to be edit
 ## Limitations
 
 Minion entities cannot be turned into editable NPCs at this time, and attempts to change them as such may result in unwanted effects including but not limited to Anamnesis not working, or the Final Fantasy XIV process crashing. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
