@@ -7,7 +7,8 @@
 * [[Credits and Special Thanks | Credits and Special Thanks]]
 
 ### Character Editing
-* 🛑
+* Loading and Saving Character Files ⛔️
+* Loading Models ⛔️
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
@@ -16,7 +17,6 @@
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * Posing multiple actors ⛔️
 * Using Props ⛔️
-* Loading Models ⛔️
 * Combining Poses ⛔️
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
