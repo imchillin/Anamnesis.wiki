@@ -5,7 +5,6 @@
 * [[UI Introduction | UI Introduction]]
 * [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 * [[Credits and Special Thanks | Credits and Special Thanks]]
-* [[Limitations | Limitations]]
 
 ### Character Editing
 * Boop
