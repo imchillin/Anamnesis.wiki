@@ -7,18 +7,17 @@
 * [[Credits and Special Thanks | Credits and Special Thanks]]
 
 ### Character Editing
-* Boop
+* 🛑
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 
 ### Tutorials
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
-* Posing multiple actors _(coming soon)_
-* Using Props _(coming soon)_
-* Using Animations _(coming soon)_
-* Loading Models _(coming soon)_
-* Combining Poses _(coming soon)_
+* Posing multiple actors ⛔️
+* Using Props ⛔️
+* Loading Models ⛔️
+* Combining Poses ⛔️
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
 ### Help
