@@ -18,7 +18,7 @@ Anamnesis has **full** backwards compatibility with Concept Matrix pose files (`
 
 ## Loading a Pose File
 
-To load a post file, first ensure you have entered GPose by either clicking the Group Pose button, or typing `/gpose` in the chat window and hitting enter, then enable posing by clicking the Enable button in the tool.
+To load a pose file, first ensure you have entered GPose by either clicking the Group Pose button, or typing `/gpose` in the chat window and hitting enter, then enable posing by clicking the Enable button in the tool.
 
 From here you can load a premade pose file either for Anamnesis or Concept Matrix, or use a suite of built-in static idle poses provided by Cap'n Kett. 
 
