@@ -7,7 +7,7 @@
 * [[Credits and Special Thanks | Credits and Special Thanks]]
 
 ### Character Editing
-* Loading and Saving Character Files ⛔️
+* [[Loading and Saving Character Files | Loading and Saving Character Files]]
 * Loading Models ⛔️
 
 ### Posing
