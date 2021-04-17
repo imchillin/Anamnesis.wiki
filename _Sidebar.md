@@ -12,6 +12,7 @@
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
+* Scaling and Positionging ⛔️
 
 ### Tutorials
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
