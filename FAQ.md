@@ -13,7 +13,7 @@
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track on future features.
 
-Reporting issues **requires** a Github account. We have chosen this route to disuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bare in mind that this project is worked on voluntarily during our free time, so we don't have time to waste assisting people who refuse to help themselves first.
+Reporting issues **requires** a Github account. We have chosen this route to dissuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bear in mind that this project is worked on voluntarily during our free time, so we don't have time to waste assisting people who refuse to help themselves first.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
