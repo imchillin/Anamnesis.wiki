@@ -1,17 +1,15 @@
-### Introduction
+### Introduction and Basic Usage
 
 * [[What is Anamnesis? | What is Anamnesis?]]
 * [[Basic Setup | Basic Setup]]
 * [[UI Introduction | UI Introduction]]
+* [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 
 ### Character Editing
 * Boop
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
-
-### Settings
-* [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 
 ### Tutorials
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
