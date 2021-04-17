@@ -1,12 +1,14 @@
 With Anamnesis, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
 
 # Table of Contents
-* [Using a Summoner Pet]()
-    - [Preparing Your Pet]()
-    - [Changing Your Pet]()
-* [Using a Housing NPC or Mannequins]()
-* [Using a Squadron Member]()
-* [Limitations]()
+* [Using a Summoner Pet](#using-a-summoner-pet)
+    - [Preparing Your Pet](#preparing-your-pet)
+    - [Changing Your Pet](#changing-your-pet)
+* [Using a Housing NPC or Mannequins](#using-a-housing-npc-or-mannequins)
+* [Using a Squadron Member](#using-a-squadron-member)
+* [Limitations](#limitations)
+    - [Minions](#minions)
+    - [Outdoor Retainers](#outdoor-retainers)
 
 ## Using a Summoner Pet
 Summoner pets are an easy and more readily available option when changing another entity into an editable Actor. However, it is usually better if a Carbuncle is used, as Primal-Egis changed into editable Actors tend to have incorrect scaling and will more often than not float, requiring Y-axis changes to put them on the ground correctly.
@@ -45,6 +47,8 @@ Simply select 'Yes' and your Carbuncle will be turned into the default Male Midl
 
 As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and select 'Yes' to have them turned into a Player, ready to be edited and posed as needed.
 
+Outdoor retainers are handled differently; you can read more about them [here](#outdoor-retainers).
+
 [[IMAGE MISSING]]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
@@ -57,6 +61,14 @@ Squadron members are flagged as Players by default, so they are ready to be edit
 
 ## Limitations
 
+### Minions
 Minion entities cannot be turned into editable NPCs at this time, and attempts to change them as such may result in unwanted effects including but not limited to Anamnesis not working, or the Final Fantasy XIV process crashing. 
+
+This does not apply in the case of using prop mods loaded onto minions. This is covered further in the [[Using Props]] page.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+### Outdoor Retainers
+Outdoor Retainer selection gets lost when entering GPose due to how the game copies entities when going into GPose. To mitigate this, you will need to unpin them, and then repin them as you would a regular retainer. They will retain any appearances loaded onto them.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
