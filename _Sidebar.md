@@ -8,13 +8,12 @@
 * Boop
 
 ### Posing
-* Boop
+* [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 
 ### Settings
 * [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 
 ### Tutorials
-* [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * Posing multiple actors _(coming soon)_
 * Using Props _(coming soon)_
