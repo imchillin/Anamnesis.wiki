@@ -1,8 +1,3 @@
-# Under construction
-This page is being updated as the tool is further refined.
-
-***
-
 Anamnesis is, at its core, a tool to enhance Final Fantasy XIV's GPose function and how one takes screenshots within the game. As such, the tool cannot be used to confer any form of gameplay advantage such as zoomhacks or entity speed and/or animation modification. 
 
 The following are limitations of the tool, both due to game limitations and self-imposed restrictions:
