@@ -1,4 +1,9 @@
-Pose files are generally distributed as single `.pose`, and similarly scenes are distributed as `.scene` files. These in and of themselves are easy to release in the same way pose files for Concept Matrix are released, usually via upload to the Crystalline Means Discord, or directly to the [XIV Mod Archive](https://www.xivmodarchive.com/). 
+# Table of Contents
+* [Packaging Files](#packaging-files)
+* [Releasing and distributing files on Discord](#releasing-and-distributing-files-on-discord)
+* [Releasing and distributing files directly on XIV Mod Archive](#releasing-and-distributing-files-directly-on-xiv-mod-archive)
+* [Format Explanation](#format-explanation)
+* [Things to take into consideration](#things-to-take-into-consideration)
 
 ## Packaging files
 Collections of poses and/or scenes should be packed into an archive- the type of archive is up to you, as long as it's easy for other users to extract. The easiest method to pack files into a single archive is using Windows built-in Zip feature, which can be achieved following these steps:
@@ -9,6 +14,8 @@ Collections of poses and/or scenes should be packed into an archive- the type of
 4. Choose `Compressed (zipped) folder`
 
 From there you can rename the newly-created `.zip` file and upload that as part of your pose release.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Releasing and distributing files on Discord
 The XIV Mod Archive has strict requirements for the automatic addition of releases to the archive, which is done by the Curator Bot. As such, releases on Discord MUST use the following format, including the specific emoji used to ensure the bot can pick it up correctly, and posted in the correct channel:
@@ -28,8 +35,12 @@ The XIV Mod Archive has strict requirements for the automatic addition of releas
 ```
 ***
 
-## Releasing and distributing files directly on XMA
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Releasing and distributing files directly on XIV Mod Archive
 Releasing your poses directly on the Archive is very simple, as it will provide you with a pre-formatted code block to paste directly into the applicable release channel on Discord. The steps to do this are detailed in [this infographic](https://cdn.discordapp.com/attachments/702245061726830612/702262502200705084/xma_post.png) created by [Illyriana](https://www.xivmodarchive.com/user/73714).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Format Explanation
 
@@ -41,9 +52,15 @@ Releasing your poses directly on the Archive is very simple, as it will provide 
 :white_small_square: **Preview Image:** Post a screenshot or link to a preview image. Refrain from posting more than one image to keep the channels clean.    
 :white_small_square: **Download:** Drop a link down here. You can do this either by posting the direct link to the file, or as an attachment in a following comment.    
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
 ## Things to take into consideration
 When releasing a pose, try to get a preview image that is well-lit, and displays the pose(s) clearly. You may also want to consider showing the pose from multiple angles in your preview image. It is also highly recommended that you keep your preview image as tasteful and worksafe as possible.
 
-**The developers of Anamnesis do not support or condone the paywalling of pose or scene files**. Anamnesis is a free, open source tool, and as such we believe that files made with the tool should in turn be provided freely. However, we do concede that creating poses takes considerable time and effort, so we do support the use of 'tipjar' services such as Ko-fi as a means to provide fans of one's work to say thank you, and timed paywall mods via services like Patreon, Ko-fi or Gumroad.    
-With regard to comissioned poses, we believe that you're paying for a person's time as opposed to a product.    
-Ultimately, what you decide to do with your money is up to you.
+When releasing a pack of mods, consider including individual screenshots for each individual pose in your archive.
+
+**The developers of Anamnesis do not support or condone the paywalling of pose or scene files**. Anamnesis is a free, open source tool, and as such we believe that files made with the tool should in turn be provided freely. However, we do concede that creating poses takes considerable time and effort, so we do support the use of 'tipjar' services such as Ko-fi as a means to provide fans of one's work a way to say thank you, and timed paywall mods via services like Patreon, Ko-fi or Gumroad.    
+
+With regard to commissioned poses, we believe that you're paying for a person's _time_ as opposed to a _product_.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
