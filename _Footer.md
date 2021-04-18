@@ -1,1 +1,1 @@
-[Download the latest release](https://github.com/imchillin/Anamnesis/releases) | [Join us on Discord](https://discord.gg/H65FCeS)
+[Download the latest release](https://github.com/imchillin/Anamnesis/releases) | [Join us on Discord]()
