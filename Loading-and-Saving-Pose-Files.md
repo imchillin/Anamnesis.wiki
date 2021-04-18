@@ -36,6 +36,8 @@ By default, all pose elements are selected, but can be checked on or off as need
 
 To load only specific portions of a pose (for example, the hands from one pose file and the legs from another), select the bones by either clicking and dragging to select them in GUI View, or holding `CTRL` and clicking the bones in Matrix View, and checking the `Include Selected Bones Only` box before loading the pose file- the Load button will change to say `Load # Bones` to reflect this.
 
+Further information on combining multiple poses together can be found [[here]].
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Saving a Pose File
