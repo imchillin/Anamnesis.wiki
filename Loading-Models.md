@@ -1,7 +1,7 @@
 # Table of Contents
-* [Types of Models]()
-* [Selecting a Model]()
-* [Contributing to the Model List]()
+* [Types of Models](#types-of-models)
+* [Selecting a Model](#selecting-a-model)
+* [Contributing to the Model List](#contributing-to-the-model-list)
 
 ## Types of Models
 
