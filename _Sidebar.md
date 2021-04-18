@@ -8,7 +8,7 @@
 
 ### Character Editing
 * [[Loading and Saving Character Files | Loading and Saving Character Files]]
-* Loading Models ⛔️
+* [[Loading Models | Loading Models]]
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
