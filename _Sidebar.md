@@ -17,7 +17,7 @@
 ### Tutorials
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * Posing multiple actors ⛔️
-* Using Props ⛔️
+* [[Using Props | Using Props]]
 * Combining Poses ⛔️
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
