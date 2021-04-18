@@ -18,22 +18,7 @@ From there you can rename the newly-created `.zip` file and upload that as part 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Releasing and distributing files on Discord
-The XIV Mod Archive has strict requirements for the automatic addition of releases to the archive, which is done by the Curator Bot. As such, releases on Discord MUST use the following format, including the specific emoji used to ensure the bot can pick it up correctly, and posted in the correct channel:
-***
-```
-:white_medium_small_square: **Name:**
-:white_small_square: **Race:**
-:white_small_square: **Genders:**
-:white_small_square: **Tags:**
-:white_small_square: **Comments:**
-:white_small_square: **Preview Image:**
-:white_small_square: **Download:**
-```
-```diff
-+ Drop the .pose, .scene, or pack here.
-- If it's a pack of files, make sure you upload them as a .zip, .rar or .7z.
-```
-***
+[TO BE REMOVED DUE TO CHANGES TO XMA]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
