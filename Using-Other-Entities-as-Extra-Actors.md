@@ -17,7 +17,7 @@ Summoner pets are an easy and more readily available option when changing anothe
 
 ### Preparing Your Pet
 
-To change your Summoner pet egi into a Carbuncle, you can use a combination of the following in-game chat commands (as found on [the Lodestone](https://eu.finalfantasyxiv.com/lodestone/playguide/db/text_command/8230653789c/)). Please note you will need to have done the quest [An Egi by Any Other Name](https://ffxiv.gamerescape.com/wiki/An_Egi_by_Any_Other_Name) : 
+To change your Summoner pet egi into a Carbuncle, you can use a combination of the following in-game chat commands (as found on [the Lodestone](https://eu.finalfantasyxiv.com/lodestone/playguide/db/text_command/8230653789c/)). Please note you will need to have done the quest [An Egi by Any Other Name](https://ffxiv.gamerescape.com/wiki/An_Egi_by_Any_Other_Name): 
 
 `/egiglamour "egi name" "glamour"`
 
