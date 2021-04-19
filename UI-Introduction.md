@@ -27,7 +27,7 @@ This tab is for manipulating the various bits and bobs for your characters (othe
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803039174180995092/unknown.png)
 
-This is where you get to manipulate your actors. You can choose from two fully-featured posing modes, GUI and Matrix, and get a feel for the upcoming Pose #3D feature.
+This is where you get to manipulate your actors. You can choose from two fully-featured posing modes, GUI and Matrix, and get a feel for the upcoming Pose 3D feature.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
