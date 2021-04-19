@@ -12,13 +12,11 @@
 
 ### Posing
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
-* Scaling and Positioning ⛔️
+* [[Scaling and Positioning | Scaling and Positioning ]]
 
 ### Tutorials
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
-* Posing multiple actors ⛔️
 * [[Using Props | Using Props]]
-* Combining Poses ⛔️
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
 ### Help
