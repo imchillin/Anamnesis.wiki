@@ -17,13 +17,13 @@ From there you can rename the newly-created `.zip` file and upload that as part 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## Releasing and distributing files on Discord
-[TO BE REMOVED DUE TO CHANGES TO XMA]
+## Releasing and distributing files directly on XIV Mod Archive
+Releasing your poses directly on the Archive is very simple, as it will provide you with a pre-formatted code block to paste directly into the applicable release channel on Discord. The steps to do this are detailed in [this infographic](https://cdn.discordapp.com/attachments/702245061726830612/702262502200705084/xma_post.png) created by [Illyriana](https://www.xivmodarchive.com/user/73714).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## Releasing and distributing files directly on XIV Mod Archive
-Releasing your poses directly on the Archive is very simple, as it will provide you with a pre-formatted code block to paste directly into the applicable release channel on Discord. The steps to do this are detailed in [this infographic](https://cdn.discordapp.com/attachments/702245061726830612/702262502200705084/xma_post.png) created by [Illyriana](https://www.xivmodarchive.com/user/73714).
+## Releasing and distributing files on Discord
+Due to recent changes to XIV Mod Archive, releases on the [[XIV Tools]] or [Crystalline Means](https://discord.com/invite/crystallinemeans) Discord servers will no longer be automatically uploaded to XMA. You are still more than welcome to showcase your poses on the XIV Tools server, but we do ask that you adhere to the release format below.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
