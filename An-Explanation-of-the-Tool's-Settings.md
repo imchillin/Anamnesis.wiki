@@ -1,4 +1,4 @@
-This page will go in depth to detail the various settings available in the tool, which are available in a slide-out menu that can be opened by clicking on the gear button (⚙️) in the bottom left of the tool.
+This page will go in depth to detail the various settings available in the tool, which are available in a flyout that can be opened by clicking on the gear button (⚙️) in the bottom left of the tool.
 
 # Table of Contents
 * [Language](#language)
