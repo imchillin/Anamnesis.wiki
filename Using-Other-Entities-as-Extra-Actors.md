@@ -39,7 +39,7 @@ To change your pet into an editable Actor, simply select them as a new Actor by 
 
 [[IMAGE MISSING]]
 
-Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed!
+Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
