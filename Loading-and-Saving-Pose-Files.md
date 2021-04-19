@@ -32,7 +32,7 @@ Alternatively, you can bring up Windows Explorer to find your pose file by click
 
 ## Advanced Loading Options
 
-By default, all pose elements are selected, but can be checked on or off as needed. **the developers suggest leaving these on at all times, unless you know what you're doing**.
+By default, all pose elements are selected, but can be checked on or off as needed. **The developers suggest leaving these on at all times, unless you know what you're doing**.
 
 To load only specific portions of a pose (for example, the hands from one pose file and the legs from another), select the bones by either clicking and dragging to select them in GUI View, or holding `CTRL` and clicking the bones in Matrix View, and checking the `Include Selected Bones Only` box before loading the pose file- the Load button will change to say `Load # Bones` to reflect this.
 
