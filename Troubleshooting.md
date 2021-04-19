@@ -19,21 +19,21 @@ This is due to a Windows Security feature, and usually only appears when the use
 
 If none of these options resolve the issue, then you may not be able to use Anamnesis [until a workaround is found](https://github.com/imchillin/Anamnesis/issues/16). As such, please wait for an update on our Discord. We apologise for this inconvenience.
 
-**This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. Questions about this in the Discord will be ignored and/or deleted.**
+**This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. As this isn't an Anamnesis or program problem, developers will not be able to assist you with questions about this.**
 
 An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [covered in detail by Microsoft](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
 
 # My issue isn't here!
-If you have double, triple, and quadruple checked that your issue is not caused by failing to adhere to the above practices, then you have likely encountered a bug that has been missed during our extensive testing phases. 
+If you have checked ensured that your issue is not caused by failing to adhere to the above practices, then you have likely encountered a bug that has been missed during our extensive testing phases. 
 
 If this happens, please open a ticket in the [Issues tab](https://github.com/imchillin/Anamnesis/issues), ensuring you have included as much detail as possible, and have attached any relevant logs. The information we **require** to fully act on a bug report includes:
 
 * a brief description of the bug as the issue title
-* any error messages displayed- these can be pasted directly into the body of the issue
+* any error messages displayed, these can be pasted directly into the body of the issue
 * the exact steps you took to trigger the issue
 * how many times you encountered the issue
 * the log files for the session that you experienced the issue in
 
 Anamnesis provides easy access to logs via the Settings menu, so please use those instead of taking screenshots of an error message, as images of error messages will not give the developers enough information to work with. Anamnesis will retain the last fifteen instance logs for your convenience.
 
-Requests for basic help and incomplete bug reports will be closed without comment. Please make the effort to read all documentation and complete your issue reports as robustly as possible, and understand that it is hard to help people who can't even help themselves first. We will not provide support in the event of simple user error, as it is not an effective use of our limited time to assist with issues that are extensively covered here.
+Requests for basic help and incomplete bug reports will be closed without comment. Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in our spare time, and responding to poor bug reports or reports based on user-made errors or misuse. Reporting issues requires an email verified Github account. 
