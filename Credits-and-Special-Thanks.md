@@ -1,3 +1,7 @@
+## Wiki Contributions
+**Cap'n Kett**  
+**Featherbrew**
+
 ## Translation Credits
 **[Maxunit](https://github.com/Maxunit)** - German  
 **[Arianishka](https://github.com/Arianishka)** - French
