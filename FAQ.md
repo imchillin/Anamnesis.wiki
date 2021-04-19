@@ -13,12 +13,12 @@
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track on future features.
 
-Reporting issues **requires** a Github account. We have chosen this route to dissuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bear in mind that this project is worked on voluntarily during our free time, so we don't have time to waste assisting people who refuse to help themselves first.
+Reporting issues **requires** an email verified Github account. We have chosen this route to dissuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bear in mind that this project is worked on voluntarily during our free time, so we aren't obligated to spend time fixing user-made problems or issues caused by misuse.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Can I be banned for using this tool?
-Anamnesis edits data on the client's side, not the server. Technically, the only way SE can know if you're using Anamnesis or, for that matter, any other third party tool, is if
+Anamnesis edits data on the client's side, not the server. Technically, the only way SE can know if you're using Anamnesis or, for that matter, any other third party tool, is if:
 1. they have physical access to the computer you play on
 2. you announce in some manner that you're using third-party tools, or 
 3. they start implementing checks in the game itself (note that it was stated in a Live Letter in 2020 that they are not prepared to do this).
@@ -56,7 +56,7 @@ Depending on the piece of gear, you may be able to manipulate certain parts, as 
 
 ## I've finished using the tool; is there anything special I need to do?
 Once you've finished your posing, close the tool and change areas, ensuring you have forced a loading screen (eg. the area title card appears). A simple example is moving from New Gridania to Old Gridania.
-However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no garbage memory edits lingering around.
+However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no lingering edits in the program's memory.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
