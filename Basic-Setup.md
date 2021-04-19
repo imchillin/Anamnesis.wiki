@@ -21,7 +21,7 @@ Installing Anamnesis is as simple as downloading the tool from the [Releases pag
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Running Anamnesis
-Anamnesis must be run as an Administrator to interact with the game, and also must be added to your and Antivirus and Firewall program's whitelist. There are many Antivirus tools available, so a selection of the most popular ones have been listed below, along with links to their respective documentation.
+Anamnesis must be run as an Administrator to interact with the game, and also must be added to your Antivirus and Firewall program's whitelist. There are many Antivirus tools available, so a selection of the most popular ones have been listed below, along with links to their respective documentation.
 
 ### Running as Administrator
 Depending on your UAC settings, you will be asked to run the tool as an Administrator whenever you run it. You can circumvent this by having the tool run as an Administrator permanently by following these steps:
