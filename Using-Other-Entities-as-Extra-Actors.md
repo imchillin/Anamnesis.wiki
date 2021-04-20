@@ -37,8 +37,6 @@ At this stage it is advised that you do not use a Scholar pet for the same reaso
 
 To change your pet into an editable Actor, simply select them as a new Actor by pressing the (+) button in the top-left of the tool. A dialogue box will pop up asking if you'd like to change them to a Player.
 
-[[IMAGE MISSING]]
-
 Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
@@ -48,8 +46,6 @@ Simply select 'Yes' and your Carbuncle will be turned into the default Male Midl
 As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and select 'Yes' to have them turned into a Player, ready to be edited and posed as needed.
 
 Outdoor retainers are handled differently; you can read more about them [here](#outdoor-retainers).
-
-[[IMAGE MISSING]]
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
