@@ -1,1 +1,1 @@
-[Download the latest release](https://github.com/imchillin/Anamnesis/releases) | [[MISSING LINK]]
+[Download the latest release](https://github.com/imchillin/Anamnesis/releases) | [Join us on Discord!](https://discord.gg/KvGJCCnG8t)
