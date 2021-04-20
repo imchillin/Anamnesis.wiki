@@ -36,7 +36,7 @@ Depending on your UAC settings, you will be asked to run the tool as an Administ
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ### Whitelisting the Tool
-Many Antivirus programs take issue with any program that modifies the memory of another program, which is necessary for Anamnesis to do in order to interact with the game. If you do not see your Antivirus program listed here, please speak to us on the [[MISSING LINK]].
+Many Antivirus programs take issue with any program that modifies the memory of another program, which is necessary for Anamnesis to do in order to interact with the game. If you do not see your Antivirus program listed here, please speak to us on [Discord](https://discord.gg/KvGJCCnG8t).
 
 * [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions)
 * [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions)
