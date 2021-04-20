@@ -23,7 +23,7 @@ Releasing your poses directly on the Archive is very simple, as it will provide 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Releasing and distributing files on Discord
-Due to recent changes to XIV Mod Archive, releases on the [[XIV Tools]] or [Crystalline Means](https://discord.com/invite/crystallinemeans) Discord servers will no longer be automatically uploaded to XMA. You are still more than welcome to showcase your poses on the XIV Tools server, but we do ask that you adhere to the release format below.
+Due to recent changes to XIV Mod Archive, releases on the [XIV Tools](https://discord.gg/KvGJCCnG8t) or [Crystalline Means](https://discord.com/invite/crystallinemeans) Discord servers will no longer be automatically uploaded to XMA. You are still more than welcome to showcase your poses on the XIV Tools server, but we do ask that you adhere to the release format below.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
