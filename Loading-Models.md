@@ -22,6 +22,8 @@ A variety of model types can be loaded onto selected actors, including NPCs, mon
 
 After selecting the actor to be transformed, simply click on the `Load Other` button to bring out the Model flyout. From here you can filter out which entities you'd like to choose from. You can also search for models by name using the search bar at the top of the flyout.
 
+Models can only be loaded onto an actor outside of GPose.
+
 > ❗️ **Note:** Some models will require their `Type` to be changed in order to appear correctly. Entities that have had their category updated properly will automatically change as needed. However, due to the model list being edited manually as opposed to other components like gear and appearances, some models will still need to have their type and potentially some gear changed manually to match. Please read [Contributing to the Model List]() for more information.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
