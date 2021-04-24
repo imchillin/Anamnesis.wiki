@@ -1,14 +1,26 @@
+# Table of Contents
+* [Basic Troubleshooting](#basic-troubleshooting)
+* [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
+* [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
+* [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
+* [My issue isn't here!](#my-issue-isnt-here)
+
+## Basic Troubleshooting
+
 It is good practice to ensure you have adhered to the following basic rules while using Anamnesis. Failure to do so will result in most of, if not all issues, crashes, etc. you may encounter.
 
 * Make sure the folder you have extracted the program to is owned by an Administrator. 
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
 ## Anamnesis cannot find the ffxiv_dx11.exe process
 Anamnesis only supports the DX11 version of the game, as we believe Square Enix will be dropping support for the DX9 version as technology evolves. Please ensure you are running the DX11 version of the game before running Anamnesis.
 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Anamnesis.exe is deleted when the tool is extracted
 Occasionally your Anti-virus software will delete the executable when the archive is extracted. To circumvent this:
@@ -16,6 +28,8 @@ Occasionally your Anti-virus software will delete the executable when the archiv
 2. Press the `Unblock` button at the bottom
 3. Press Apply and Okay
 4. Extract the archive either on top of the existing installation and overwrite the files when prompted, or extract the archive to your folder of choice.")
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade
 This is due to a Windows Security feature, and usually only appears when the user is trying to take a screenshot when Anamnesis has window focus. To remedy this, try the following fixes in order until the issue is resolved:
@@ -31,7 +45,9 @@ If none of these options resolve the issue, then you may not be able to use Anam
 
 An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [covered in detail by Microsoft](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
 
-# My issue isn't here!
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## My issue isn't here!
 If you have checked ensured that your issue is not caused by failing to adhere to the above practices, then you have likely encountered a bug that has been missed during our extensive testing phases. 
 
 If this happens, please open a ticket in the [Issues tab](https://github.com/imchillin/Anamnesis/issues), ensuring you have included as much detail as possible, and have attached any relevant logs. The information we **require** to fully act on a bug report includes:
@@ -45,3 +61,5 @@ If this happens, please open a ticket in the [Issues tab](https://github.com/imc
 Anamnesis provides easy access to logs via the Settings menu, so please use those instead of taking screenshots of an error message, as images of error messages will not give the developers enough information to work with. Anamnesis will retain the last fifteen instance logs for your convenience.
 
 Requests for basic help and incomplete bug reports will be closed without comment. Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in our spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. Reporting issues requires an email verified Github account. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
