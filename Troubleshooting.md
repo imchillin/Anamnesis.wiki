@@ -9,6 +9,14 @@ Anamnesis only supports the DX11 version of the game, as we believe Square Enix 
 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
+
+## Anamnesis.exe is deleted when the tool is extracted
+Occasionally your Anti-virus software will delete the executable when the archive is extracted. To circumvent this:
+1. Right-click the archive and select Properties
+2. Press the `Unblock` button at the bottom
+3. Press Apply and Okay
+4. Extract the archive either on top of the existing installation and overwrite the files when prompted, or extract the archive to your folder of choice.")
+
 ## A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade
 This is due to a Windows Security feature, and usually only appears when the user is trying to take a screenshot when Anamnesis has window focus. To remedy this, try the following fixes in order until the issue is resolved:
 
