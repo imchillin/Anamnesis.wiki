@@ -5,6 +5,7 @@ With Anamnesis, you can now automatically change a wide variety of entities into
     - [Preparing Your Pet](#preparing-your-pet)
     - [Changing Your Pet](#changing-your-pet)
 * [Using a Housing NPC or Mannequins](#using-a-housing-npc-or-mannequins)
+* [Using a Chocobo](#using-a-chocobo)
 * [Using a Squadron Member](#using-a-squadron-member)
 * [Limitations](#limitations)
     - [Minions](#minions)
@@ -46,6 +47,14 @@ Simply select 'Yes' and your Carbuncle will be turned into the default Male Midl
 As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and select 'Yes' to have them turned into a Player, ready to be edited and posed as needed.
 
 Outdoor retainers are handled differently; you can read more about them [here](#outdoor-retainers).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Using a Chocobo
+
+Chocobos can be used in much the same was as Carbuncles, but with a few extra quirks. They will need to have their scale reset to 1 on each axis, which can be done on any of the posing tabs.
+
+Chocobos currently do not automatically update to become editable actors. This functionality will be added in a future update. In the meantime, simply change their entity type to 1, and then load an appearance as normal.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
