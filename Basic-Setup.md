@@ -1,10 +1,19 @@
 # Table of Contents
+* [Prerequisites](#prerequisites)
 * [Downloading](#downloading)
 * [Installation](#installation)
 * [Running Anamnesis](#running-anamnesis)
     - [Running as Administrator](#running-as-administrator)
     - [Whitelisting the Tool](#whitelisting-the-tool)
     - [First Time Set-up](#first-time-setup)
+
+## Prerequisites
+
+Anamnesis is built using .Net 5.0.2. As such, you will need to install either the [x64 (64 bit)](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.5-windows-x64-installer) or [x86 (32 bit)](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.5-windows-x86-installer) version of the 5.0.2 (or greater) Desktop Runtime, depending on which version of Windows you are running. You can easily check this by going to the About tab in Windows Settings and checking 'System Type' under 'Device specifications`.
+
+Anamnesis will only run on Windows 10. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Downloading
 The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
