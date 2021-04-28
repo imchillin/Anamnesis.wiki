@@ -5,7 +5,7 @@
 * [Voices](#voices)
 * [Animations](#animations)
 
-Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis.
+Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
 
 Please note: Anamnesis is not CM Tool and CM Tool is not Anamnesis. The two tools are, at a fundamental level, too different to copy over solutions. Additionally, Anamnesis is primarily made by two people, and all the developers of Anamnesis have limited time, and are making this tool for free.
 
