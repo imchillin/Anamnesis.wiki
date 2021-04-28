@@ -3,6 +3,7 @@
 * [Gear Being Carried Across Loading Screens](#gear-being-carried-across-loading-screens)
 * [Delimiting the Camera Outside of GPose](#delimiting-the-camera-outside-of-gpose)
 * [Voices](#voices)
+* [Reload Process](#reload-process)
 * [Animations](#animations)
 
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
@@ -28,7 +29,11 @@ This is a hard no, as the developers will not make tools that can be used to exp
 
 ## Voices
 Anamnesis is designed as a screenshot taking tool. Voices and audio are not critical to this.
-Reload Process- this feature is only useful in a couple of incredibly niche cases, and more often than not completely breaks. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Reload Process
+This feature is only useful in a couple of incredibly niche cases, and more often than not completely breaks. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
