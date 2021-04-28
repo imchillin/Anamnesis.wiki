@@ -20,5 +20,6 @@
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
 ### Help
+* [[Before Making a Suggestion | Before Making a Suggestion]]
 * [[Troubleshooting | Troubleshooting]]
 * [[FAQ | FAQ]]
