@@ -1,5 +1,4 @@
 # Table of Contents
-* [Pose Mirroring](#pose-mirroring)
 * [Gear Being Carried Across Loading Screens](#gear-being-carried-across-loading-screens)
 * [Delimiting the Camera Outside of GPose](#delimiting-the-camera-outside-of-gpose)
 * [Voices](#voices)
@@ -9,13 +8,6 @@
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
 
 Please note: Anamnesis is not CM Tool and CM Tool is not Anamnesis. The two tools are, at a fundamental level, too different to copy over solutions. Additionally, Anamnesis is primarily made by two people, and all the developers of Anamnesis have limited time, and are making this tool for free.
-
-## Pose Mirroring
-Aside from requiring some fairly complex math that the devs don’t have the time or resources to do in the foreseeable future, the person who did this work for CM Tool has left the Final Fantasy XIV community.  Additionally it is very difficult to implement generically and even if implemented may never work for non-player models. The developers do want to implement this - but it will take time.  
-
-As of April 2021, we have received support with this feature, and it is being worked on. Please look forward to it!
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Gear Being Carried Across Loading Screens
 The developers have no plans for this feature as it doesn’t really fall within the scope of ‘screenshot tool’. Additionally doing anything that survives loading screens is dangerous since memory gets weird while loading. 
