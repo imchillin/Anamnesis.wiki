@@ -1,7 +1,6 @@
 # Table of Contents
 * [Packaging Files](#packaging-files)
 * [Releasing and distributing files on Discord](#releasing-and-distributing-files-on-discord)
-* [Releasing and distributing files directly on XIV Mod Archive](#releasing-and-distributing-files-directly-on-xiv-mod-archive)
 * [Format Explanation](#format-explanation)
 * [Things to take into consideration](#things-to-take-into-consideration)
 
@@ -14,11 +13,6 @@ Collections of poses and/or scenes should be packed into an archive- the type of
 4. Choose `Compressed (zipped) folder`
 
 From there you can rename the newly-created `.zip` file and upload that as part of your pose release.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
-
-## Releasing and distributing files directly on XIV Mod Archive
-Releasing your poses directly on the Archive is very simple, as it will provide you with a pre-formatted code block to paste directly into the applicable release channel on Discord. The steps to do this are detailed in [this infographic](https://cdn.discordapp.com/attachments/702245061726830612/702262502200705084/xma_post.png) created by [Illyriana](https://www.xivmodarchive.com/user/73714).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
