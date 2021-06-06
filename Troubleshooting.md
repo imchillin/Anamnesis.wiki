@@ -1,7 +1,8 @@
 # Table of Contents
 * [Basic Troubleshooting](#basic-troubleshooting)
+* [Resetting the tool/settings](#resetting-the-toolsettings)
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
-* [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
+* [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-installed)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
 
@@ -12,6 +13,31 @@ It is good practice to ensure you have adhered to the following basic rules whil
 * Make sure the folder you have extracted the program to is owned by an Administrator. 
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
+* If you did not previously have .NET 5 installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing .NET to ensure it's installed completely.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Resetting the tool/settings
+<img align="right" src="https://cdn.discordapp.com/attachments/832783253018640414/850982268473180180/unknown.png">
+
+In the event that a setting has not saved correctly, the settings file has corrupted, or you simply wish to reset the tool to its default settings,  **press and hold** the `Shift` button while launching the tool, and continue holding until you are presented with the message seen to the right.
+
+_\* This dialogue window will be in English regardless of any language settings previously used._
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+## Accessing log files for issue reporting
+<img align="right" src="https://cdn.discordapp.com/attachments/832783253018640414/850983808866320434/unknown.png">
+
+Anamnesis provides easy access to logs via the About menu, so please use those instead of taking screenshots of an error message, as images of error messages will not give the developers enough information to work with. Anamnesis will retain the last fifteen instance logs for your convenience.
+
+You can also manually access these logs if you don't have the tool open:
+1. Press the `Windows` key on your keyboard and enter `%appdata%`, then hit the `Enter` key- this will take you to the Roaming folder
+2. Double-click on the Anamnesis folder
+3. Double-click on the Logs folder
+
+From there you can drag and drop your log files into a Github Issue text box, which will upload it for the developers to read.
+
+**No identifying information is kept in these log files- they are completely anonymous, and are only used for the express purpose of troubleshooting and issue resolution only.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -20,6 +46,8 @@ Anamnesis only supports the DX11 version of the game, as we believe Square Enix 
 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
+Additionally, Anamnesis currently only works with the international (JP/NA/EU) client; there are plans to support the KR and CN clients, but the developers do not have access to these clients at this time, so an estimate on this feature being added cannot be given.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Anamnesis.exe is deleted when the tool is extracted
@@ -27,7 +55,7 @@ Occasionally your Anti-virus software will delete the executable when the archiv
 1. Right-click the archive and select Properties
 2. Press the `Unblock` button at the bottom
 3. Press Apply and Okay
-4. Extract the archive either on top of the existing installation and overwrite the files when prompted, or extract the archive to your folder of choice.")
+4. Extract the archive either on top of the existing installation and overwrite the files when prompted, or extract the archive to your folder of choice.)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -57,8 +85,6 @@ If this happens, please open a ticket in the [Issues tab](https://github.com/imc
 * the exact steps you took to trigger the issue
 * how many times you encountered the issue
 * the log files for the session that you experienced the issue in
-
-Anamnesis provides easy access to logs via the Settings menu, so please use those instead of taking screenshots of an error message, as images of error messages will not give the developers enough information to work with. Anamnesis will retain the last fifteen instance logs for your convenience.
 
 Requests for basic help and incomplete bug reports will be closed without comment. Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in our spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. Reporting issues requires an email verified Github account. 
 
