@@ -57,6 +57,20 @@ Occasionally your Anti-virus software will delete the executable when the archiv
 3. Press Apply and Okay
 4. Extract the archive either on top of the existing installation and overwrite the files when prompted, or extract the archive to your folder of choice.)
 
+If this alone does not resolve the issue, then you will need to whitelist the tool and its related folders in your Anti-virus software. The method for whitelisting applications varies from program to program. Below is a list of popular antivirus programs and links to their documentation.
+
+* [Avast](https://support.avast.com/en-ww/article/Antivirus-scan-exclusions)
+* [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions)
+* [BitDefender](https://www.bitdefender.com/consumer/support/answer/8886/)
+* [ESET NOD32](https://help.eset.com/eav/14/en-US/?idh_exclude.html)
+* [McAfee](https://service.mcafee.com/webcenter/portal/cp/home/articleview?articleId=TS102056)
+* [Windows Defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) (preferred by the developers)
+
+The folders that will need to be whitelisted include:
+* The folder you extracted the tool to
+* `%appdata%\Anamnesis`
+* `Documents\Anamnesis`
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade
