@@ -1,7 +1,9 @@
 # Table of Contents
 * [Basic Troubleshooting](#basic-troubleshooting)
 * [Resetting the tool/settings](#resetting-the-toolsettings)
+* [Accessing log files for issue reporting](#accessing-log-files-for-issue-reporting)
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
+* [The tool asks you to install .NET despite .NET 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-50x-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-installed)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
@@ -47,6 +49,19 @@ Anamnesis only supports the DX11 version of the game, as we believe Square Enix 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
 Additionally, Anamnesis currently only works with the international (JP/NA/EU) client; there are plans to support the KR and CN clients, but the developers do not have access to these clients at this time, so an estimate on this feature being added cannot be given.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## The tool asks you to install .NET despite .NET 5.0.x being installed
+
+Older installations of .NET Framework/Core can occasionally interfere with newer installations, including 5.0.x (used by Anamnesis). This is caused by newer versions of .NET fail to correctly update its Host Version on installation.
+
+To check if this is affecting you, please follow these instructions:
+1. Open a Command Prompt window by typing `cmd` into the search bar of the Start menu and pressing Enter
+2. Type (or copy and paste) `dotnet --info` and press Enter
+3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.x
+
+If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
