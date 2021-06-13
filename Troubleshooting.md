@@ -54,7 +54,7 @@ Additionally, Anamnesis currently only works with the international (JP/NA/EU) c
 
 ## The tool asks you to install .NET despite .NET 5.0.x being installed
 
-Older installations of .NET Framework/Core can occasionally interfere with newer installations, including 5.0.x (used by Anamnesis). This is caused by newer versions of .NET fail to correctly update its Host Version on installation.
+Older installations of .NET Framework/Core can occasionally interfere with newer installations, including 5.0.x (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
 
 To check if this is affecting you, please follow these instructions:
 1. Open a Command Prompt window by typing `cmd` into the search bar of the Start menu and pressing Enter
