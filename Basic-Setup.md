@@ -61,6 +61,6 @@ Many Antivirus programs take issue with any program that modifies the memory of 
 ### First Time Setup
 When you first launch the tool, the [Settings panel](https://github.com/imchillin/Anamnesis/wiki/An-Explanation-of-the-Tool%27s-Settings) will be opened automatically, and you will be asked to select your language of choice. This is also a good opportunity to familiarise yourself with the Settings panel, and also change settings to your liking, such as the window theme and colour, and your default directories.
 
-> ❗️ **Note:** Currently, the only languages supported include English, French, and German.
+> ❗️ **Note:** Currently, the only languages supported include English, French, German, and Spanish.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
