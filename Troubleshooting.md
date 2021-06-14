@@ -3,6 +3,7 @@
 * [Resetting the tool/settings](#resetting-the-toolsettings)
 * [Accessing log files for issue reporting](#accessing-log-files-for-issue-reporting)
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
+* [Anamnesis silently fails to launch](#anamnesis-silently-fails-to-launch)
 * [The tool asks you to install .NET despite .NET 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-50x-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
@@ -52,6 +53,12 @@ Additionally, Anamnesis currently only works with the international (JP/NA/EU) c
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
+## Anamnesis silently fails to launch
+
+Current versions of .NET 5.0.x have issues with backwards compatibility; if you have recently installed .NET 5.0.7 but Anamnesis fails to open, please do a fresh install of .NET, restart your computer, then try launching the tool again.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
 ## The tool asks you to install .NET despite .NET 5.0.x being installed
 
 Older installations of .NET Framework/Core can occasionally interfere with newer installations, including 5.0.x (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
@@ -62,8 +69,6 @@ To check if this is affecting you, please follow these instructions:
 3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.x
 
 If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
-
-Current versions of .NET 5.0.x have issues with backwards compatibility; if you have installed 5.0.7 but Anamnesis fails to open, please do a fresh install of .NET, restart your computer, then launch the tool again after logging into the game.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
