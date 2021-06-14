@@ -4,7 +4,7 @@
 * [Accessing log files for issue reporting](#accessing-log-files-for-issue-reporting)
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
 * [Anamnesis silently fails to launch](#anamnesis-silently-fails-to-launch)
-* [The tool asks you to install .NET despite .NET 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-50x-being-installed)
+* [The tool asks you to install .NET despite .NET 5.0.7 being installed](#the-tool-asks-you-to-install-net-despite-net-507-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
@@ -59,7 +59,7 @@ Current versions of .NET 5.0.x have issues with backwards compatibility; if you 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## The tool asks you to install .NET despite .NET 5.0.x being installed
+## The tool asks you to install .NET despite .NET 5.0.7 being installed
 
 Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [5.0.7](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.7-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
 
@@ -105,7 +105,7 @@ This is due to a Windows Security feature, and usually only appears when the use
 
 If none of these options resolve the issue, then you may not be able to use Anamnesis [until a workaround is found](https://github.com/imchillin/Anamnesis/issues/16). As such, please wait for an update on our Discord. We apologise for this inconvenience.
 
-**This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. As this isn't an Anamnesis or program problem, developers will not be able to assist you with questions about this.**
+**This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. As this isn't an Anamnesis or program problem, the developers will not be able to assist you with questions about this.**
 
 An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [covered in detail by Microsoft](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
 
