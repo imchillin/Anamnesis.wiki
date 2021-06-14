@@ -11,7 +11,7 @@ This page will provide a brief guide on the layout for Anamnesis and an introduc
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803020921635602502/unknown.png)
 
-Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be swapped to a selection of different modules including a Gallery, the latest poses added to the top voted poses for the day on the XIV Mod Archive, and a list of links to this wiki.
+Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be set to a user-submitted Gallery, a list of Wiki articles, or kept blank.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -35,7 +35,7 @@ This is where you get to manipulate your actors. You can choose from two fully-f
 
 ![](https://cdn.discordapp.com/attachments/713302794718937109/803039991663820882/unknown.png)
 
-This flyout panel contains the various tool settings you can tweak to your liking, from language to aesthetics.
+This flyout panel contains the various tool settings you can tweak to your liking, from language to aesthetics. [[An explanation of the tool's settings | An Explanation of the Tool's Settings]] is available if you'd like to read about the individual settings further.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
