@@ -63,10 +63,12 @@ To check if this is affecting you, please follow these instructions:
 
 If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
 
+Current versions of .NET 5.0.x have issues with backwards compatibility; if you have installed 5.0.7 but Anamnesis fails to open, please do a fresh install of .NET, restart your computer, then launch the tool again after logging into the game.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Anamnesis.exe is deleted when the tool is extracted
-Occasionally your Anti-virus software will delete the executable when the archive is extracted. To circumvent this:
+Occasionally your Anti-virus software will delete the executable when the archive is extracted, and/or flag the tool as a [false positive](https://blog.malwarebytes.com/security-world/2017/09/explained-false-positives/). To circumvent this:
 1. Right-click the archive and select Properties
 2. Press the `Unblock` button at the bottom
 3. Press Apply and Okay
