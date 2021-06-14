@@ -4,16 +4,16 @@
 * [Can any changes I make to the tool be sent back to the server?](#can-any-changes-i-make-in-the-tool-be-sent-back-to-the-server)
 * [Why won't the weather change?](#why-wont-the-weather-change)
 * [How do I get other people to pose with me?](#how-do-i-get-other-people-to-pose-with-me)
-* [My hair is clipping into my head, how do I fix this?](#my-hair-is-clipping-into-my-head-how-do-i-fix-this)
+* [My hair is clipping into my head- how do I fix this?](#my-hair-is-clipping-into-my-head--how-do-i-fix-this)
 * [How do I move clothing?](#how-do-i-move-clothing)
 * [I've finished using the tool; is there anything special I need to do?](#ive-finished-using-the-tool-is-there-anything-special-i-need-to-do)
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
 
 
 ## How do I report issues with the tool?
-We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track on future features.
+We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track of future features.
 
-Reporting issues **requires** an email verified Github account. We have chosen this route to dissuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bear in mind that this project is worked on voluntarily during our free time, so we aren't obligated to spend time fixing user-made problems or issues caused by misuse.
+Reporting issues **requires** an email-verified Github account. We have chosen this route to dissuade people from simply spamming questions that have already been answered in this wiki, or on Discord. Issues should **only** be reported if they are legitimate bugs, or if the issue legitimately hasn't been covered in our extensive documentation. Please bear in mind that this project is worked on voluntarily during the developer's free time, and they aren't obligated to spend time fixing user-made problems or issues caused by misuse.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -23,12 +23,12 @@ Anamnesis edits data on the client's side, not the server. Technically, the only
 2. you announce in some manner that you're using third-party tools, or 
 3. they start implementing checks in the game itself (note that it was stated in a Live Letter in 2020 that they are not prepared to do this).
 
-Essentially, as long as you don't make it obvious that you're using the tool by way of having visible identifying information such as your character's name and World, or images posted to public-facing social media suggesting the use of a third party tool on an account that can easily be linked to your SE account, you have nothing to worry about.
+Essentially, as long as you don't make it obvious that you're using the tool by way of having visiblly identifying information such as your character's name and World, or images posted to public-facing social media suggesting the use of a third party tool on an account that can easily be linked to your SE account, you have nothing to worry about.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Can any changes I make in the tool be sent back to the server?
-As of August 2020, there have been no confirmed cases of client-side data being sent back to the server. We have created multiple trial accounts and made many obvious edits that should hypothetically be picked up by SE, including body features that should not be available to a character made in 2021 such as the Legacy (Meteor Survivor) tattoo, and have yet to receive any warnings.
+As of August 2020, there have been no confirmed cases of client-side data being sent back to the server. The developers have created multiple trial accounts and made many obvious edits that should hypothetically be picked up by SE, including body features that should not be available to a character made in 2021 such as the Legacy (Meteor Survivor) tattoo, and have yet to receive any warnings or bans.
 
 The tool will automatically revert all changes made to your character, then grey itself out when you enter any form of character generation to prevent changes being sent to the server as a precaution nonetheless. It is recommended that you save any appearances you wish to keep before entering a character editing screen so you can load them when you are finished.
 
@@ -44,7 +44,7 @@ The easiest method is to have friends with you as you go into GPose, as they are
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## My hair is clipping into my head, how do I fix this?
+## My hair is clipping into my head- how do I fix this?
 This occurs when a loaded pose has modified the hair bones. This can be easily remedied by turning Physics on, then off again. Please keep in mind, however, that this may reset any changes made to long items like skirts, capes, etc., and as such they will need to be posed again.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
