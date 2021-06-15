@@ -20,12 +20,14 @@ The latest release of Anamnesis can always be found on the [Releases page](https
 
 Please ensure you are always using the latest version of Anamnesis. At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the future.
 
-> ❗️ **Note: **Make sure you **don't** grab the Source Code archive, as this is intended for developers only.
+> ❗️ **Note:** Make sure you **don't** grab the Source Code archive, as this is intended for developers only.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Installation
 Installing Anamnesis is as simple as downloading the tool from the [Releases page](https://github.com/imchillin/Anamnesis/releases), extracting it to your location of choice, logging into the game, and running the tool.
+
+> ❗️ **Note:** Make sure you've extracted everything from the archive, including the folders. These contain loose files, including localisation (tranlsations) that are necessary for the tool to run!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
