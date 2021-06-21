@@ -4,8 +4,11 @@
 * [Voices](#voices)
 * [Reload Process](#reload-process)
 * [Animations](#animations)
+* [World Space Translation](#world-space-translation)
 
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
+
+Whilst the developers are not prepared to work on anything on this page, they do advise that this is an open-source project, and that people are invited to contribute features of their own, as no reasonable pull request will be rejected.
 
 Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesis. The two tools are, at a fundamental level, too different to copy over solutions. Additionally, Anamnesis is primarily developed by two people; the developers have limited free time, and are making this tool for free in that free time.
 
@@ -31,5 +34,10 @@ This feature is only useful in a couple of incredibly niche cases, and more ofte
 
 ## Animations
 The way that Anamnesis hooks into the game is purposely as non-invasive as possible. The level of injection required to manipulate animations far exceeds what the developers are comfortable with doing, and as such animations would be better handled using tools that hook into the game on that level already. [Dalamud](https://github.com/goatcorp/Dalamud) (the backbone of XIV Launcher) fits the bill in this instance. LeonBlade has already said he plans to look into it and, given his experience with writing plugins for Dalamud already (BDtH), the developers defer to his expertise on the matter. A plugin in this vein would best be used in conjunction with Anamnesis, as opposed to being a component of it.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## World Space Translation
+This feature is only useful in a couple of incredibly niche cases.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
