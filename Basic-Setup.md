@@ -53,6 +53,7 @@ Many Antivirus programs take issue with any program that modifies the memory of 
 * [AVG](https://support.avg.com/SupportArticleView?l=en&urlname=AVG-Antivirus-scan-exclusions)
 * [BitDefender](https://www.bitdefender.com/consumer/support/answer/8886/)
 * [ESET NOD32](https://help.eset.com/eav/14/en-US/?idh_exclude.html)
+* [Kaspersky](https://www.kaspersky.com/blog/kaspersky-add-exclusion/14765/)
 * [McAfee](https://service.mcafee.com/webcenter/portal/cp/home/articleview?articleId=TS102056)
 * [Windows Defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
