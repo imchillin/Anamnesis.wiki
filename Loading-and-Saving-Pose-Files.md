@@ -14,6 +14,10 @@ Pose files for use with Anamnesis can be found in multiple places, including but
 
 Anamnesis has **full** backwards compatibility with Concept Matrix pose files (`.cmp`). This means any pose files you downloaded for use in Concept Matrix will work with Anamnesis from the get-go.
 
+When saving pose files, ensure they go into the user Poses folder- by default, this is in your `Documents/Anamnesis` folder. This can be changed to any folder you wish by [changing the path in the Settings flyout](https://github.com/imchillin/Anamnesis/wiki/An-Explanation-of-the-Tool%27s-Settings#directories).
+
+> ❗️ **Note:** Don't put poses in the Anamnesis program folder, especially the `Built-In Poses` folder, as these folders gets replaced with tool updates, so anything you put in there will be deleted!
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Loading a Pose File
