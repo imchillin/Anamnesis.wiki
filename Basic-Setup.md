@@ -27,7 +27,7 @@ Please ensure you are always using the latest version of Anamnesis. At the time 
 ## Installation
 Installing Anamnesis is as simple as downloading the tool from the [Releases page](https://github.com/imchillin/Anamnesis/releases), extracting it to your location of choice, logging into the game, and running the tool.
 
-> ❗️ **Note:** Make sure you've extracted everything from the archive, including the folders. These contain loose files, including localisation (tranlsations) that are necessary for the tool to run!
+> ❗️ **Note:** Make sure you've extracted everything from the archive, including the folders. These contain loose files, including localisation (translations) that are necessary for the tool to run!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
