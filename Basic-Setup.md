@@ -24,6 +24,8 @@ Please ensure you are always using the latest version of Anamnesis.
 
 > ❗️ **Note:** Make sure you **don't** grab the Source Code archive, as this is intended for developers only.
 
+![](https://cdn.discordapp.com/attachments/748603327373377676/850317503631720488/unknown.png)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Installation
