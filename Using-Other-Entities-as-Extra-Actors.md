@@ -4,7 +4,7 @@ With Anamnesis, you can now automatically change a wide variety of entities into
 * [Using a Summoner Pet](#using-a-summoner-pet)
     - [Preparing Your Pet](#preparing-your-pet)
     - [Changing Your Pet](#changing-your-pet)
-    - [Drawing Your Pet's Weapon](#changing-your-pet)
+    - [Drawing Your Pet's Weapon](#drawing-your-pets-weapon)
 * [Using a Housing NPC or Mannequins](#using-a-housing-npc-or-mannequins)
 * [Using a Chocobo](#using-a-chocobo)
 * [Using a Squadron Member](#using-a-squadron-member)
