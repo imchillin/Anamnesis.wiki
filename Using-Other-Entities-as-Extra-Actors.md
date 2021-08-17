@@ -4,6 +4,7 @@ With Anamnesis, you can now automatically change a wide variety of entities into
 * [Using a Summoner Pet](#using-a-summoner-pet)
     - [Preparing Your Pet](#preparing-your-pet)
     - [Changing Your Pet](#changing-your-pet)
+    - [Drawing Your Pet's Weapon](#changing-your-pet)
 * [Using a Housing NPC or Mannequins](#using-a-housing-npc-or-mannequins)
 * [Using a Chocobo](#using-a-chocobo)
 * [Using a Squadron Member](#using-a-squadron-member)
@@ -39,6 +40,16 @@ At this stage it is advised that you do not use a Scholar pet for the same reaso
 To change your pet into an editable Actor, simply select them as a new Actor by pressing the (+) button in the top-left of the tool. A dialogue box will pop up asking if you'd like to change them to a Player.
 
 Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+### Drawing Your Pet's Weapon
+
+Summoner Pets are unique in that they are able to equip and draw weapons, albeit with a few extra steps than a regular player entity.
+
+This can be achieved by targeting a source that can be attacked (including training dummies), using Sic on your pet, then immediately using Heel to prevent them from landing a hit. This will force them to draw their weapon and return to you, allowing them to be posed with their weapon out.
+
+This method is best used with the ranged (Emerald) Carbuncle.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
