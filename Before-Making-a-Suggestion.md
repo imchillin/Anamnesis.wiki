@@ -8,7 +8,7 @@
 
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
 
-Whilst the developers are not prepared to work on anything on this page, they do advise that this is an open-source project, and that people are invited to contribute features of their own, as no reasonable pull request will be rejected.
+Whilst the developers are not prepared to work on anything on this page (unless otherwise stated below), they do advise that this is an open-source project, and that people are invited to contribute features of their own, as no reasonable pull request will be rejected.
 
 Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesis. The two tools are, at a fundamental level, too different to copy over solutions. Additionally, Anamnesis is primarily developed by two people; the developers have limited free time, and are making this tool for free in that free time.
 
