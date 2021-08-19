@@ -12,6 +12,7 @@ This page will go in depth to detail the various settings available in the tool,
 
 ## Language
 This dropdown contains a list of available translations of the tool. By default, the tool is distributed in English, and new languages are being added where possible.   
+
 Please take into consideration that only the English translation is provided by the developers, and all other translations are submitted by volunteers, and as such we cannot verify their accuracy.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
