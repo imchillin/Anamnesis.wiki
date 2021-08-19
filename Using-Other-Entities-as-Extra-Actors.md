@@ -49,8 +49,6 @@ Summoner Pets are unique in that they are able to equip and draw weapons, albeit
 
 This can be achieved by targeting a source that can be attacked (including training dummies), using Sic on your pet, then immediately using Heel to prevent them from landing a hit. This will force them to draw their weapon and return to you, allowing them to be posed with their weapon out.
 
-This method is best used with the ranged (Emerald) Carbuncle.
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Using a Housing NPC or Mannequins
