@@ -17,8 +17,9 @@ The Anamnesis project is currently being spearheaded by [Yuuki](https://github.c
 
 ## Limitations
 
-The following are limitations of the tool, both due to game limitations and self-imposed restrictions:
+The following are limitations of the tool, both due to game limitations and self-imposed restrictions to prevent misuse:
 
+* The tool does not work exactly the same as its predecessor. They are build on different architecture and thus do not hook into the game the exact same way. As such, you should not expect Anamnesis to work the same way Concept Matrix does.
 * The tool cannot be used while at the Aesthetician or in the Character Creation menu. This is a preventative measure to ensure client-side data is not sent back to the server, and as such you will be unable to utilise the tool while in either of these instances.
 * Posing can only be done whilst in GPose, and will be unavailable until the tool detects that you are in GPose.
 * The tool cannot be used to modify enemies while in instances, especially with regard to locking/limiting attack speed.
