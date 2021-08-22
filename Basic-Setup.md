@@ -9,7 +9,7 @@
 
 ## Prerequisites
 
-Anamnesis is built using .Net 5.0.7. As such, you will need to install the [x64 (64 bit) 5.0.7 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.7-windows-x64-installer).
+Anamnesis is built using .Net 5.0.9. As such, you will need to install the [x64 (64 bit) 5.0.9 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer).
 
 Anamnesis will only run on 64-bit Windows 10. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time.
 
