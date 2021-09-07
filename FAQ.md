@@ -8,7 +8,7 @@
 * [How do I move clothing?](#how-do-i-move-clothing)
 * [I've finished using the tool; is there anything special I need to do?](#ive-finished-using-the-tool-is-there-anything-special-i-need-to-do)
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
-* [Why doesn't this work on the Chinese/Korean client?](https://github.com/imchillin/Anamnesis/wiki/FAQ/_edit#why-doesnt-this-work-on-the-chinesekorean-client)
+* [Why doesn't this work on the Chinese/Korean client?](#why-doesnt-this-work-on-the-chinesekorean-client)
 
 
 ## How do I report issues with the tool?
