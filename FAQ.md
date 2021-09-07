@@ -8,6 +8,7 @@
 * [How do I move clothing?](#how-do-i-move-clothing)
 * [I've finished using the tool; is there anything special I need to do?](#ive-finished-using-the-tool-is-there-anything-special-i-need-to-do)
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
+* [Why doesn't this work on the Chinese/Korean client?](https://github.com/imchillin/Anamnesis/wiki/FAQ/_edit#why-doesnt-this-work-on-the-chinesekorean-client)
 
 
 ## How do I report issues with the tool?
@@ -64,5 +65,11 @@ However, if you've been doing substantial edits and poses over a long period of 
 This generally happens when the pose was made on a player that was sitting. There are two very simple ways to fix this:
 1. move yourself down along the Y axis in the Pose tab so your actor is where you want them to be; or
 2. reset your pose, sit down, then reload that pose.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Why doesn't this work on the Chinese/Korean client?
+
+The developers of Anamnesis live in Australia, and use the International (JP/NA/EU) client. They do not have access to or have any feasible way to obtain access to the Chinese or Korean clients, and therefore cannot develop for them. If you have access to these clients and would like to assist with adding support for them, please get in contact with the developers!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
