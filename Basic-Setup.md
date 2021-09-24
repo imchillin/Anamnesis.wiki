@@ -13,7 +13,7 @@ Anamnesis is built using .Net 5.0.9. As such, you will need to install the [x64 
 
 Anamnesis will only run on 64-bit Windows 10. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time.
 
-At the time of this writing, only the English (International) release is available, with a view to have Chinese and Korean client support added in the future.
+At the time of this writing, only the English (International JP/NA/EU) release is available, with a view to have Chinese and Korean client support added in the future.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
