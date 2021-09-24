@@ -43,7 +43,7 @@ This dropdown contains a selection of window scale options that optimally displa
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Directories
-These fields show where your character, pose, and scene files are kept, and can be updated by clicking on the applicable `...` button to the right of the field. By default these are set to `Documents/Anamnesis`, and can be set to whatever folders you wish when you run the tool for the first time after installation. The folders are automatically generated for you when you launch the tool for the first time.
+These fields show where your character, pose, and scene files are kept, and can be updated by clicking on the applicable `...` button to the right of the field. By default these are set to `Documents/Anamnesis`, and are automatically generated for you when you launch the tool for the first time, though you can change these to whichever folder you wish after the first launch.
 
 You can access these folders manually as you would with any other regular folder on your computer, simply by going to your Documents folder (assuming you have not changed the default directory).
 
