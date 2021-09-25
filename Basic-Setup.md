@@ -9,18 +9,18 @@
 
 ## Prerequisites
 
-Anamnesis is built using .Net 5.0.9. As such, you will need to install the [x64 (64 bit) 5.0.9 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer).
+Anamnesis is built using .NET 5.0.9. As such, you will need to install the [x64 (64 bit) 5.0.9 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer). A link to this is included in the release archive.
 
-Anamnesis will only run on 64-bit Windows 10. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time.
+Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time. Please note, however, that Windows 11 itself is also in beta.
 
 At the time of this writing, only the English (International JP/NA/EU) release is available, with a view to have Chinese and Korean client support added in the future.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Downloading
-The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases).
+The latest release of Anamnesis can always be found on the [Releases page](https://github.com/imchillin/Anamnesis/releases). On occasion, the release may be titled `release.zip`; this is still a valid build, and is an unfortunate error with Github Actions.
 
-Please ensure you are always using the latest version of Anamnesis. 
+Please ensure you are always using the latest version of Anamnesis. The tool will look for updates on launch and provide a prompt to update if a newer version is available on Github.
 
 > ❗️ **Note:** Make sure you **don't** grab the Source Code archive, as this is intended for developers only.
 
@@ -31,7 +31,7 @@ Please ensure you are always using the latest version of Anamnesis.
 ## Installation
 Installing Anamnesis is as simple as downloading the tool from the [Releases page](https://github.com/imchillin/Anamnesis/releases), extracting it to your location of choice, logging into the game, and running the tool.
 
-> ❗️ **Note:** Make sure you've extracted everything from the archive, including the folders. These contain loose files, including localisation (translations) that are necessary for the tool to run!
+> ❗️ **Note:** Make sure you've extracted **everything** from the archive, **including the folders**. These contain loose files including localisation (translations) that are necessary for the tool to run!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
