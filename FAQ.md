@@ -57,7 +57,7 @@ Depending on the piece of gear, you may be able to manipulate certain parts, as 
 
 ## I've finished using the tool; is there anything special I need to do?
 Once you've finished your posing, close the tool and change areas, ensuring you have forced a loading screen (eg. the area title card appears). A simple example is moving from New Gridania to Old Gridania.
-However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no lingering edits in the program's memory.
+However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no lingering edits in the program's memory which may cause it to run slowly.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
