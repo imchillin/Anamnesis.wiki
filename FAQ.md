@@ -70,6 +70,6 @@ This generally happens when the pose was made on a player that was sitting. Ther
 
 ## Why doesn't this work on the Chinese/Korean client?
 
-The developers of Anamnesis live in Australia, and use the International (JP/NA/EU) client. They do not have access to or have any feasible way to obtain access to the Chinese or Korean clients, and therefore cannot develop for them. If you have access to these clients and would like to assist with adding support for them, please get in contact with the developers!
+The developers of Anamnesis live in Australia, and use the International (JP/NA/EU) client. They do not have access to or have any feasible way to obtain access to the Chinese or Korean clients, and therefore cannot develop for them. However, framework has been added to support other regional clients that requires testing, so if you have access to these clients and would like to assist with adding support for them, please get in contact with the developers!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
