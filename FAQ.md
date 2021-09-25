@@ -38,6 +38,8 @@ The tool will automatically revert all changes made to your character, then grey
 ## Why won't the weather change?
 The weather system operates much in the same way as it does in game. Ensure you have turned off the 'Stop Time' function to force a weather change.
 
+Additionally, the tool can only load 'valid' weathers. Please ensure the weather you have selected is valid for the area you're currently in.
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## How do I get other people to pose with me?
