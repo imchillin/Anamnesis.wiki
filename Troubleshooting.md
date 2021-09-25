@@ -4,7 +4,8 @@
 * [Accessing log files for issue reporting](#accessing-log-files-for-issue-reporting)
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
 * [Anamnesis silently fails to launch](#anamnesis-silently-fails-to-launch)
-* [The tool asks you to install .NET despite .NET 5.0.7 being installed](#the-tool-asks-you-to-install-net-despite-net-507-being-installed)
+* [Poses are deleted when the tool is updated](#poses-are-deleted-when-the-tool-is-updated)
+* [The tool asks you to install .NET despite .NET 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-50x-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
@@ -17,7 +18,7 @@ It is good practice to ensure you have adhered to the following basic rules whil
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 * Make sure you are running the International client of the game (JP/NA/EU). Note that the Chinese and Korean clients are not supported at this time.
-* If you did not previously have [.NET Desktop Runtime 5.0.7 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.7-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
+* If you did not previously have [.NET Desktop Runtime 5.0.9 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -56,18 +57,24 @@ Additionally, Anamnesis currently only works with the international (JP/NA/EU) c
 
 ## Anamnesis silently fails to launch
 
-Current versions of .NET 5.0.x have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 5.0.7 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.7-windows-x64-installer) but Anamnesis fails to open, please do a fresh install of .NET, restart your computer, then try launching the tool again.
+Current versions of .NET 5.0.x have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 5.0.9 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) but Anamnesis fails to open, please do a fresh install of .NET, restart your computer, then try launching the tool again.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## The tool asks you to install .NET despite .NET 5.0.7 being installed
+## Poses are deleted when the tool is updated
 
-Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [5.0.7](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.7-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
+This occurs when poses are saved into the tool's Build-In Poses folder. You should <u>**never**</u> place custom pose files in this folder. Please ensure you are using the default Poses folder in the Documents directory, or loading from a different folder.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## The tool asks you to install .NET despite .NET 5.0.x being installed
+
+Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [5.0.9](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
 
 To check if this is affecting you, please follow these instructions:
 1. Open a Command Prompt window by typing `cmd` into the search bar of the Start menu and pressing Enter
 2. Type (or copy and paste) `dotnet --info` and press Enter
-3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.7
+3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.9
 
 If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
 
