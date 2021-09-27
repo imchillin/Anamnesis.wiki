@@ -5,6 +5,7 @@
 * [Reload Process](#reload-process)
 * [Animations](#animations)
 * [World Space Translation](#world-space-translation)
+* [Exporting character data as `.dat` for use in game](https://github.com/imchillin/Anamnesis/wiki/Before-Making-a-Suggestion/_edit#exporting-character-data-as-dat-for-use-in-game)
 
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
 
@@ -39,5 +40,11 @@ The way that Anamnesis hooks into the game is purposely as non-invasive as possi
 
 ## World Space Translation
 This feature is only useful in a couple of incredibly niche cases.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Exporting character data as `.dat` for use in game
+
+While this is technically possible, it both falls outside the scope of the tool, and presents a potential for abuse, which the developers are not prepared to facilitate. Should this be revisited in future, it would be given an incredibly low priority.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
