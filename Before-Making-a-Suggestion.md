@@ -5,7 +5,7 @@
 * [Reload Process](#reload-process)
 * [Animations](#animations)
 * [World Space Translation](#world-space-translation)
-* [Exporting character data as `.dat` for use in game](https://github.com/imchillin/Anamnesis/wiki/Before-Making-a-Suggestion/_edit#exporting-character-data-as-dat-for-use-in-game)
+* [Exporting character data as `.dat` for use in game](#exporting-character-data-as-dat-for-use-in-game)
 
 Below is a list of commonly requested features or changes the developers can’t or won’t include in Anamnesis, or features that are planned for the future but not actively being worked on at this time.
 
