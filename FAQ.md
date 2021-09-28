@@ -9,6 +9,7 @@
 * [I've finished using the tool; is there anything special I need to do?](#ive-finished-using-the-tool-is-there-anything-special-i-need-to-do)
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
 * [Why doesn't this work on the Chinese/Korean client?](#why-doesnt-this-work-on-the-chinesekorean-client)
+* [Do I need to do anything with the tool when the game goes down for maintenance?](#do-i-need-to-do-anything-with-the-tool-when-the-game-goes-down-for-maintenance)
 
 
 ## How do I report issues with the tool?
@@ -73,5 +74,13 @@ This generally happens when the pose was made on a player that was sitting. Ther
 ## Why doesn't this work on the Chinese/Korean client?
 
 The developers of Anamnesis live in Australia, and use the International (JP/NA/EU) client. They do not have access to or have any feasible way to obtain access to the Chinese or Korean clients, and therefore cannot develop for them. However, framework has been added to support other regional clients that requires testing, so if you have access to these clients and would like to assist with adding support for them, please get in contact with the developers!
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Do I need to do anything with the tool when the game goes down for maintenance?
+
+Anamnesis only affects the game in real time, and doesn't modify game assets. As such, you don't need to do anything special with it when the game servers go down.
+
+There is always a slight chance that the tool will not operate correctly when a new game patch is released, however; if this happens, the developers will need to take time to update the tool to work with the changes. Please note that in this case there can be no estimate as to how quickly an update can be released, given there are many factors involved. Please take into consideration that the developers are regular players just like you, and they deserve a chance to enjoy the game before feeling obligated to update a free tool for a subscription MMO. Users are also advised *not* to open tickets in this instance, as it will automatically be considered a known issue.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
