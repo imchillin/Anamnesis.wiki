@@ -8,9 +8,11 @@
 
 As with regular character editing, loading character (`.chara`) files must be done outside of GPose. Anamnesis has full backwards compatibility with Concept Matrix `.cma` and `.json` files, as well as stock `.dat` files generated when saving character appearances in-game.
 
-To load a character file, ensure you've selected the correct actor in the list, then click the `Load` button to bring out the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (characters in the Anamnesis Character folder), `Local Files (CMTool Gearsets)` (equipment JSON files saved from Concept Matrix), `Local Files (CMTool Saves)` (.cma files saved from Concept Matrix), or `FFXIV Saved Appearance Data` (`.dat` appearance saves made in-game during character creation, or at the Aesthetician), then use the the in-tool file browser to select your character file from the desired folder, and click the `🗸 Load` button.
+<strike>To load a character file, ensure you've selected the correct actor in the list, then click the `Load` button to bring out the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (characters in the Anamnesis Character folder), `Local Files (CMTool Gearsets)` (equipment JSON files saved from Concept Matrix), `Local Files (CMTool Saves)` (.cma files saved from Concept Matrix), or `FFXIV Saved Appearance Data` (`.dat` appearance saves made in-game during character creation, or at the Aesthetician), then use the the in-tool file browser to select your character file from the desired folder, and click the `🗸 Load` button.</strike>
 
-Alternatively, you can bring up Windows Explorer to find your character file by clicking on the `...` button.
+<strike>Alternatively, you can bring up Windows Explorer to find your character file by clicking on the `...` button.</strike>
+
+🛠 **This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -18,7 +20,7 @@ Alternatively, you can bring up Windows Explorer to find your character file by 
 
 <strike>By default, all character elements are selected, but can be checked on or off as needed. For example, if you just want to load the appearance from a `.chara` file but ignore the equipment checkbox and its child checkboxes. Any combination of these can be used. However, if a file contains no equipment data, such as .dat files, they will be simply be ignored.</strike>
 
-This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.
+🛠 **This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -40,6 +42,6 @@ Alternatively, you can bring up Windows Explorer to save your pose file by click
 
 <strike>Again, by default, all pose elements are selected, but can be checked on or off as needed.</strike>
 
-This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.
+🛠 **This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
