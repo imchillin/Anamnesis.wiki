@@ -16,7 +16,9 @@ Alternatively, you can bring up Windows Explorer to find your character file by 
 
 ## Advanced Loading Options
 
-By default, all character elements are selected, but can be checked on or off as needed. For example, if you just want to load the appearance from a `.chara` file but ignore the equipment checkbox and its child checkboxes. Any combination of these can be used. However, if a file contains no equipment data, such as .dat files, they will be simply be ignored.
+<strike>By default, all character elements are selected, but can be checked on or off as needed. For example, if you just want to load the appearance from a `.chara` file but ignore the equipment checkbox and its child checkboxes. Any combination of these can be used. However, if a file contains no equipment data, such as .dat files, they will be simply be ignored.</strike>
+
+This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -32,10 +34,12 @@ Alternatively, you can bring up Windows Explorer to save your pose file by click
 
 ## Advanced Saving Options
 
-Much like with loading a character file, you have the freedom to select which elements of your character you would like to save. 
+<strike>Much like with loading a character file, you have the freedom to select which elements of your character you would like to save.</strike>
 
-To save only specific elements of a character (for example, just the appearance), simply check the relevant boxes as needed, then clicking `🗸 Save`.
+<strike>To save only specific elements of a character (for example, just the appearance), simply check the relevant boxes as needed, then clicking `🗸 Save`.</strike>
 
-Again, by default, all pose elements are selected, but can be checked on or off as needed.
+<strike>Again, by default, all pose elements are selected, but can be checked on or off as needed.</strike>
+
+This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
