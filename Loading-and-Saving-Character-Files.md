@@ -83,8 +83,6 @@ As with loading character files, you can refine how your files appear with the f
 
 From there, simply give your new file a name (7) and click the `🗸 Save` button (8). Note that all aspects of a character are saved at this point, including but not limited to race, tribe, equipment, etc.
 
-Alternatively, you can bring up Windows Explorer to save your pose file by clicking on the `...` button.
-
 > ❗️ **Note: Anamnesis <u>cannot</u> save files in the `.cma`, `.json`, or `.dat` formats for use in Concept Matrix or in-game. You <u>will not</u> be able to load `.chara` files in Concept Matrix.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
