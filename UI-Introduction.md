@@ -1,5 +1,7 @@
 This page will provide a brief guide on the layout for Anamnesis and an introduction to the various tabs. Each individual tab will have a more in-depth guide to its functions in their own individual pages.
 
+Please note that the UI may change over time, as the project is still in beta. The developers will endeavour to keep this and other pages as up to date as possible should the layout of the tool change.
+
 # Table of Contents
 * [The Home Tab](#the-home-tab)
 * [The Character Tab](#the-character-tab)
@@ -9,23 +11,23 @@ This page will provide a brief guide on the layout for Anamnesis and an introduc
 
 ## The Home Tab
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/803020921635602502/unknown.png)
+![](https://cdn.discordapp.com/attachments/832783253018640414/895618051859439676/unknown.png)
 
-Also known as the Scene Tab, here you'll find tools to manipulate the world and camera, as well as a modular Feature area, which can be set to a user-submitted Gallery, a list of Wiki articles, or kept blank.
+Here you'll find tools to manipulate the world and camera, as well as the gallery, which users can submit to, and tips to help you use the tool.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## The Character Tab
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/803037335260364800/unknown.png)
+![](https://cdn.discordapp.com/attachments/832783253018640414/895611930734133278/unknown.png)
 
-This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment. You can save and load actor appearances, or load on an NPC or monster appearance, and tweak extra bits of your character you can't normally change in-game.
+This tab is for manipulating the various bits and bobs for your characters (otherwise known as 'actors'), including their appearance and equipment. You can save and load actor appearances, or load on an NPC or monster appearance, and tweak extra bits of your character you can't normally change in-game (extended appearance).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## The Pose Tab
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/803039174180995092/unknown.png)
+![](https://cdn.discordapp.com/attachments/832783253018640414/895619972301226017/unknown.png)
 
 This is where you get to manipulate your actors. You can choose from two fully-featured posing modes, GUI and Matrix, and get a feel for the upcoming Pose 3D feature.
 
@@ -33,7 +35,7 @@ This is where you get to manipulate your actors. You can choose from two fully-f
 
 ## The Settings Menu
 
-![](https://cdn.discordapp.com/attachments/713302794718937109/803039991663820882/unknown.png)
+![](https://cdn.discordapp.com/attachments/832783253018640414/895620562615926824/unknown.png)
 
 This flyout panel contains the various tool settings you can tweak to your liking, from language to aesthetics. [[An explanation of the tool's settings | An Explanation of the Tool's Settings]] is available if you'd like to read about the individual settings further.
 
@@ -41,7 +43,7 @@ This flyout panel contains the various tool settings you can tweak to your likin
 
 ## The About Flyout
 
-![](https://ani-kimods.com/mods/ani-ki/anamnesis/7.PNG)
+![](https://cdn.discordapp.com/attachments/832783253018640414/895622233148497960/unknown.png)
 
 A flyout that shows you information about the tool itself, such as the version number and various assets used in its creation, as well as social media and support links, and easy access to debugging information.
 
