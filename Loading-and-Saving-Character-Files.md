@@ -8,11 +8,26 @@
 
 As with regular character editing, loading character (`.chara`) files must be done outside of GPose. Anamnesis has full backwards compatibility with Concept Matrix `.cma` and `.json` files, as well as stock `.dat` files generated when saving character appearances in-game.
 
-<strike>To load a character file, ensure you've selected the correct actor in the list, then click the `Load` button to bring out the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (characters in the Anamnesis Character folder), `Local Files (CMTool Gearsets)` (equipment JSON files saved from Concept Matrix), `Local Files (CMTool Saves)` (.cma files saved from Concept Matrix), or `FFXIV Saved Appearance Data` (`.dat` appearance saves made in-game during character creation, or at the Aesthetician), then use the the in-tool file browser to select your character file from the desired folder, and click the `🗸 Load` button.</strike>
+To load a character file, ensure you've selected the correct actor in the list on the left, then click the `Load` button to bring out the Load flyout: 
 
-<strike>Alternatively, you can bring up Windows Explorer to find your character file by clicking on the `...` button.</strike>
+![](https://cdn.discordapp.com/attachments/832783253018640414/895632953185562624/unknown.png)
 
-🛠 **This section is currently pending a rewrite due to fundamental changes within the tool. Your patience is appreciated.**
+The left column of this flyout contains your file sources, which are predetermined folders containing specific types of files:
+
+* Anamnesis Character folder (1), which contains `.chara` files
+* Final Fantasy XIV folder (2), which contains `.dat` files 
+* Concept Matrix Saves folder (3), which contains `.cma` or `.json` files 
+* Desktop (4), for those who like to save files to the Desktop before sorting them into folders
+
+You can hover over any of these buttons to check what the current path is if need be. Additionally, you can use the regular Windows Explorer browser to manually navigate to a file you have saved outside these predetermined folders by clicking the `...` button (5).
+
+Once you have selected your source folder, simply browse the files in the right column, which lists the folders and files within those source folders. You can further refine how files appear in this list with the following options:
+
+* Creating new folders within the tool (6)
+* Flattening the folder hierarchy (7), which will show all files within all folders and hide the folders temporarily- this is a cosmetic change, and no actual changes to your folders will be made
+* Changing the sorting mode (8) between 'By Name A-Z' and By Date 'Newest to Oldest'
+
+Once you have selected the desired appearance file, simply click the `🗸 Load` button (9).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
