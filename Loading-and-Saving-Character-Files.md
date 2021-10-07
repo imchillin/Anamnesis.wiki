@@ -6,7 +6,7 @@
 
 ## Loading a Character File
 
-As with regular character editing, loading character (`.chara`) files must be done outside of GPose. Anamnesis has full backwards compatibility with Concept Matrix `.cma` and `.json` files, as well as stock `.dat` files generated when saving character appearances in-game.
+As with regular character editing, loading character (`.chara`) files must be done outside of GPose, with the exception of Extended Appearance, which can be loaded prior to posing. Anamnesis has full backwards compatibility with Concept Matrix `.cma` and `.json` files, as well as stock `.dat` files generated when saving character appearances in-game.
 
 To load a character file, ensure you've selected the correct actor in the list on the left, then click the `Load` button to bring out the Load flyout: 
 
