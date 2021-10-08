@@ -2,7 +2,7 @@
 * [Loading a Character File](#loading-a-character-file)
     - [Advanced Loading Options](#advanced-loading-options)
     - [Loading NPC Appearances](#loading-npc-appearances) (coming soon)
-    - [Loading Extended Appearance]() (coming soon)
+    - [Loading Extended Appearance](#loading-extended-appearance)
 * [Saving a Character File](#saving-a-character-file)
 
 ## Loading a Character File
@@ -58,7 +58,7 @@ However, if a file contains no equipment data, such as FFXIV `.dat` or Concept M
 
 ## Loading Extended Appearance
 
-🛠 **This section is currently being written and proofread before being added. Your patience is appreciated.**
+Extended Appearance is one of the only aspects of a .chara file that can be loaded whilst in GPose. To achieve this, simply load your selected .chara file again while in GPose.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
