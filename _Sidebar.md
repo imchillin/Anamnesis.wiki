@@ -6,11 +6,17 @@
 * [[An Explanation of the Tool's Settings | An Explanation of the Tool's Settings]]
 * [[Credits and Special Thanks | Credits and Special Thanks]]
 
+### World Editing
+* The Home tab (coming soon)
+* Controlling the World and Camera (coming soon)
+
 ### Character Editing
+* The Character Tab (coming soon)
 * [[Loading and Saving Character Files | Loading and Saving Character Files]]
 * [[Loading Models | Loading Models]]
 
 ### Posing
+* The Posing Tab (coming soon)
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Rotating, Scaling, and Positioning | Rotating, Scaling, and Positioning]]
 
