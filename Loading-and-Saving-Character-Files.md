@@ -1,7 +1,7 @@
 # Table of Contents
 * [Loading a Character File](#loading-a-character-file)
     - [Advanced Loading Options](#advanced-loading-options)
-    - [Loading NPC Appearances](#loading-npc-appearances) (coming soon)
+    - [Loading NPC Appearances](#loading-npc-appearances)
     - [Loading Extended Appearance](#loading-extended-appearance)
 * [Saving a Character File](#saving-a-character-file)
 
@@ -52,7 +52,17 @@ However, if a file contains no equipment data, such as FFXIV `.dat` or Concept M
 
 ## Loading NPC Appearances
 
-🛠 **This section is currently being written and proofread before being added. Your patience is appreciated.**
+Many NPCs use assets that, while not accessible to users natively in-game, can be equipped using Anamnesis. As a rule of thumb, if an NPC appearance can be manually applied by selecting individual attributes such as head mesh, face, and clothing specific to them, then they can be treated as a Player actor, and have their appearance loaded in much the same way as a standard `.chara` file. An even more basic way to look at it is, if the NPC uses the standard Midlander skeleton (`middy.json`), then it can be loaded like a player. 
+
+However, some NPCs use their own skeletons and items that cannot be equipped by players, and as such are classified as Monsters. These NPCs include but are by no means limited to Zenos, Gaia, Varus, Vauthry, Ran'jit, and others. Loading the appearances of such NPCs has been detailed on the [Loading Models](https://github.com/imchillin/Anamnesis/wiki/Loading-Models) page of this wiki.
+
+Loading the appearance of an NPC is as simple as clicking on the `NPC` button, filtering your search in the flyout, selecting the desired NPC from the list, and clicking the `Load` button. Please note that this list of NPCs is pulled from the game and is not maintained manually.
+
+Additionally, as with normal appearance files, you can also Advance Load specific aspects of an NPC's appearance. To achieve this, click the `˅` button beside the `NPC` button. This will present you with an additional menu where you can pick and choose specific aspects of an NPC to load:
+
+* Appearance - anything in the Customize panel
+* Equipment - anything in the Equipment panel aside from Main and Off Hand gear
+* Weapons - anything in the Main and/or Off Hand slots
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
