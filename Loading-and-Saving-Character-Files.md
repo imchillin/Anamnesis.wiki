@@ -56,19 +56,21 @@ Many NPCs use assets that, while not accessible to users natively in-game, can b
 
 However, some NPCs use their own skeletons and items that cannot be equipped by players, and as such are classified as Monsters. These NPCs include but are by no means limited to Zenos, Gaia, Varus, Vauthry, Ran'jit, and others. Loading the appearances of such NPCs has been detailed on the [Loading Models](https://github.com/imchillin/Anamnesis/wiki/Loading-Models) page of this wiki.
 
-Loading the appearance of an NPC is as simple as clicking on the `NPC` button, filtering your search in the flyout, selecting the desired NPC from the list, and clicking the `Load` button. Please note that this list of NPCs is pulled from the game and is not maintained manually.
+![](https://cdn.discordapp.com/attachments/832783253018640414/897427092646526996/unknown.png)
 
-Additionally, as with normal appearance files, you can also Advance Load specific aspects of an NPC's appearance. To achieve this, click the `˅` button beside the `NPC` button. This will present you with an additional menu where you can pick and choose specific aspects of an NPC to load:
+Loading the appearance of an NPC is as simple as clicking on the `NPC` button (1), filtering your search in the flyout, selecting the desired NPC from the list, and clicking the `Load` button. Please note that this list of NPCs is pulled from the game and is not maintained manually.
 
-* Appearance - anything in the Customize panel
-* Equipment - anything in the Equipment panel aside from Main and Off Hand gear
-* Weapons - anything in the Main and/or Off Hand slots
+Additionally, as with normal appearance files, you can also Advance Load specific aspects of an NPC's appearance. To achieve this, click the `˅` (2) button beside the `NPC` button. This will present you with an additional menu where you can pick and choose specific aspects of an NPC to load:
+
+* Appearance (3) - anything in the Customize panel
+* Equipment (4) - anything in the Equipment panel aside from Main and Off Hand gear
+* Weapons (5) - anything in the Main and/or Off Hand slots
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Loading Extended Appearance
 
-Extended Appearance is one of the only aspects of a .chara file that can be loaded whilst in GPose. To achieve this, simply load your selected .chara file again while in GPose.
+Extended Appearance is one of the only aspects of a `.chara` file that can be loaded whilst in GPose. To achieve this, simply load your selected .chara file again while in GPose.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
