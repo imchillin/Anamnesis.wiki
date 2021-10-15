@@ -46,6 +46,10 @@ Saving and loading bone positions work the same way as scale, except checking th
 
 ## Limitations
 
-_Coming soon._
+There may be certain body parts, including but not limited to tongues, that you want to manipulate. As a rule of thumb, if these body parts were not originally rigged in the vanilla game, then there is no way to manipulate them without the use of mods.
+
+For example, at no point in the game do you see a tongue moving on a playable race (Midlander, Miqo'te, etc.). Therefore, there was no rigging added to it by the game developers, and there is no way to make custom bones to allow for such movement.
+
+Instead, modders will rig previously un-posable anatomy to existing bones such as ears, earring or the jaw. As such, you will need to consult the individual mod page to learn which bones they have used.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
