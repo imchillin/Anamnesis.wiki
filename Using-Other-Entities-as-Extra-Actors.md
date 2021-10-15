@@ -1,6 +1,6 @@
 With Anamnesis, you can now automatically change a wide variety of entities into extra Actors instead of having to bring extra players along. 
 
-Please note that it is not possible to simply generate actors; an entity must already exist within the world space in order to be used.
+Please note that it is not possible to simply generate actors; an entity must already exist within the current world space in order to be used. The closest to 'creating' an actor for use is via summoning a pet or companion.
 
 # Table of Contents
 * [Using a Summoner Pet](#using-a-summoner-pet)
