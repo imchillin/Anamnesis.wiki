@@ -6,6 +6,7 @@ Rotation, Scale, and Position can be saved and loaded from `.pose` files indepen
 * [Rotating](#rotating)
 * [Scaling](#scaling)
 * [Positioning](#positioning)
+* [Limitations](#limitations)
 
 ## Rotating
 
@@ -41,5 +42,10 @@ Saving and loading bone positions work the same way as scale, except checking th
 
 **Warning:** Advanced Loading in bones with Position mode turned on is not advised. **It is recommended that you do your bone positioning as the last portion of your pose.**
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Limitations
+
+_Coming soon._
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
