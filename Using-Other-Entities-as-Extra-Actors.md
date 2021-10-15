@@ -85,6 +85,6 @@ This does not apply in the case of using prop mods loaded onto minions. This is 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ### Outdoor Retainers
-Outdoor Retainer selection gets lost when entering GPose due to how the game copies entities when going into GPose. To mitigate this, you will need to unpin them, and then repin them as you would a regular retainer. They will retain any appearances loaded onto them.
+Outdoor Retainer selection occasionally gets lost when entering GPose due to how the game copies entities when going into GPose. To mitigate this, you will need to unpin them, and then repin them as you would a regular retainer. They will retain any appearances loaded onto them.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
