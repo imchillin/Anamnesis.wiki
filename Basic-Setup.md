@@ -13,7 +13,7 @@ Anamnesis is built using .NET 5.0.9. As such, you will need to install the [x64 
 
 ![](https://cdn.discordapp.com/attachments/832783253018640414/891464078512492544/unknown.png)
 
-Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time. Please note, however, that Windows 11 itself is also in beta.
+Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time- this includes emulated versions of Windows on other operating systems, such as WINE.
 
 At the time of this writing, only the English (International JP/NA/EU) release is available, with a view to have Chinese and Korean client support added in the future.
 
