@@ -10,6 +10,7 @@
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
 * [Why doesn't this work on the Chinese/Korean client?](#why-doesnt-this-work-on-the-chinesekorean-client)
 * [Do I need to do anything with the tool when the game goes down for maintenance?](#do-i-need-to-do-anything-with-the-tool-when-the-game-goes-down-for-maintenance)
+* [Why is my face all messed up after I load a pose?](#why-is-my-face-all-messed-up-after-i-load-a-pose)
 
 
 ## How do I report issues with the tool?
@@ -82,5 +83,13 @@ The developers of Anamnesis live in Australia, and use the International (JP/NA/
 Anamnesis only affects the game in real time, and doesn't modify game assets. As such, you don't need to do anything special with it when the game servers go down.
 
 There is always a slight chance that the tool will not operate correctly when a new game patch is released, however; if this happens, the developers will need to take time to update the tool to work with the changes. Please note that in this case there can be no estimate as to how quickly an update can be released, given there are many factors involved. Please take into consideration that the developers are regular players just like you, and they deserve a chance to enjoy the game before feeling obligated to update a free tool for a subscription MMO. Users are also advised *not* to open tickets in this instance, as it will automatically be considered a known issue.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Why is my face all messed up after I load a pose?
+
+Occasionally when loading poses that have extensive facial posing involved, you may end up with distorted facial features. This more often than not occurs when loading with Position mode enabled. To fix this, you will need to turn off Position mode and reload your pose.
+
+Please note that this should be done *before* any positioning work, including moving weapons around, as turning Position mode off WILL reset any posing you have done. It is best practice to ensure you have NOT turned Position mode on prior to starting a posing session unless you need it.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
