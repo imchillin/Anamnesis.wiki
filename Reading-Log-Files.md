@@ -12,7 +12,7 @@ The information that can be extracted and used while [troubleshooting](https://g
 
 ## Basic Troubleshooting Information
 ![](https://cdn.discordapp.com/attachments/832783253018640414/898863123564486666/unknown.png)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>This image is an example only, and not a reflection of the correct and/or most up to date version/configuration.</sup>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>This image is provided as an example only, and not a reflection of the correct and/or most up to date version/configuration.</sup>
 
 Your log file can be easily accessed from within the tool, or manually via Windows Explorer.
 
