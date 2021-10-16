@@ -34,7 +34,7 @@ Please note that this is not the same as forcing an animation as [Anamnesis has 
 
 After converting your Carbuncle to an editable actor, using `Sic` ![](https://xivapi.com/i/000000/000525.png) with an enemy targeted, and then immediately ordering them to `Heel` ![](https://xivapi.com/i/000000/000529.png). This will force them into battle stance.
 
-Please note that this has not yet been tested on Scholar fairies or Chocobos, and as such is unlikely to work on these.
+Please note that this will not work on Scholar fairies or Chocobos.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
