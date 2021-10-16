@@ -21,6 +21,7 @@
 * [[Rotating, Scaling, and Positioning | Rotating, Scaling, and Positioning]]
 
 ### Tutorials
+* [[Basic Tutorials | Basic Tutorials]]
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * [[Using Props | Using Props]]
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
