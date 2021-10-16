@@ -28,4 +28,5 @@
 ### Help
 * [[Troubleshooting | Troubleshooting]]
 * [[FAQ | FAQ]]
+* [[Reading Log Files | Reading Log Files]]
 * [[Before Making a Suggestion | Before Making a Suggestion]]
