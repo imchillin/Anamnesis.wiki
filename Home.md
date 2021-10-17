@@ -1,6 +1,4 @@
-<p align="center">
-<img width="256" height="256" src="https://raw.githubusercontent.com/imchillin/CM3/master/Anamnesis/Assets/Concept%20Matrix.png"><br />
-</p>
+<img align="right" src="https://ani-kimods.com/mods/ani-ki/bot/AnamnesisTan-Hi.png" width="256" height="256">
 
 # Welcome to the Anamnesis Wiki
 
