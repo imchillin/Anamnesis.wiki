@@ -1,4 +1,4 @@
-<img align="right" src="https://ani-kimods.com/mods/ani-ki/bot/AnamnesisTan-Hi.png" width="250" height="250">
+<img align="right" src="https://ani-kimods.com/mods/ani-ki/bot/AnamnesisTan-Hi.png" width="256" height="256">
 
 # Welcome to the Anamnesis Wiki
 
