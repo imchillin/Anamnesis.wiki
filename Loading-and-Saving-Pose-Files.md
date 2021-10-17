@@ -9,6 +9,7 @@
 
 Pose files for use with Anamnesis can be found in multiple places, including but not limited to:
 * the [XIV Tools Discord](https://discord.gg/H65FCeS)
+  * A Directory is being maintained in the XIV Tools Discord that links to various pose-related servers where individuals release their work
 * the [Crystalline Means Discord](https://discord.com/invite/crystallinemeans)
 * the [XIV Mod Archive](https://www.xivmodarchive.com/)
 
