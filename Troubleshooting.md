@@ -5,7 +5,7 @@
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
 * [Anamnesis silently fails to launch](#anamnesis-silently-fails-to-launch)
 * [Poses are deleted when the tool is updated](#poses-are-deleted-when-the-tool-is-updated)
-* [The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-50x-being-installed)
+* [The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-desktop-runtime-50x-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
