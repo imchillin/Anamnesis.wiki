@@ -1,6 +1,6 @@
 This page is for quick tutorials that aren't large enough to warrant their own page. Some of these are not specific to Anamnesis, but are instead provided to assist with posing when used in conjunction with the tool.
 
-Many of these tutorials are reproduced with permission from [Cap'n Kett](https://github.com/CapnKett).
+Many of these tutorials are reproduced with permission from and contributed by [Cap'n Kett](https://github.com/CapnKett).
 
 # Table of Contents
 * [Turning An Actor Invisible](#turning-an-actor-invisible)
