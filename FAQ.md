@@ -11,6 +11,7 @@
 * [Why doesn't this work on the Chinese/Korean client?](#why-doesnt-this-work-on-the-chinesekorean-client)
 * [Do I need to do anything with the tool when the game goes down for maintenance?](#do-i-need-to-do-anything-with-the-tool-when-the-game-goes-down-for-maintenance)
 * [Why is my face all messed up after I load a pose?](#why-is-my-face-all-messed-up-after-i-load-a-pose)
+* [My [head slot item] is all weird! How do I fix this?](#my-head-slot-item-is-all-weird-how-do-i-fix-this)
 
 
 ## How do I report issues with the tool?
@@ -91,5 +92,11 @@ There is always a slight chance that the tool will not operate correctly when a 
 Occasionally when loading poses that have extensive facial posing involved, you may end up with distorted facial features. This more often than not occurs when loading with Position mode enabled. To fix this, you will need to turn off Position mode and reload your pose.
 
 Please note that this should be done *before* any positioning work, including moving weapons around, as turning Position mode off WILL reset any posing you have done. It is best practice to ensure you have NOT turned Position mode on prior to starting a posing session unless you need it.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## My [head slot item] is all weird! How do I fix this?
+
+Many head items can have their appearance toggled with `/visor` (e.g. Endless Summer Glasses) are rigged to or have additional rigging to the Helm bone, so you will need to manually adjust these items with the Helm bone selected in your Pose tab of choice if you have loaded a pose that did not take these kinds of items into account originally.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
