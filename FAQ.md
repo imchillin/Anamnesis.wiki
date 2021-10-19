@@ -12,7 +12,7 @@
 * [Do I need to do anything with the tool when the game goes down for maintenance?](#do-i-need-to-do-anything-with-the-tool-when-the-game-goes-down-for-maintenance)
 * [Why is my face all messed up after I load a pose?](#why-is-my-face-all-messed-up-after-i-load-a-pose)
 * [My [head slot item] is all weird! How do I fix this?](#my-head-slot-item-is-all-weird-how-do-i-fix-this)
-* [I can't pose while I'm on a mount!](#i-cant-pose-while-im-on-a-mount)
+* [Why can't I can't pose while I'm on a mount?](#why-cant-i-cant-pose-while-im-on-a-mount)
 
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track of future features.
@@ -101,7 +101,7 @@ Many head items can have their appearance toggled with `/visor` (e.g. Endless Su
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## I can't pose while I'm on a mount!
+## Why can't I can't pose while I'm on a mount?
 
 This is an unfortunate limitation that we are not able to work around. To pose with a mount, you will need a second actor; change this actor into the mount you want to pose with, and then adjust your main actor accordingly.
 
