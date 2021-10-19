@@ -19,7 +19,7 @@ The developers have no plans for this feature as it doesn’t really fall within
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Delimiting the Camera Outside of GPose
-This is a hard no, as the developers will not make tools that can be used to exploit the game, and delimited cameras have been used for Field of View hacks in PvP and other content. The developers will not facilitate unfair gameplay advantages.
+This is a hard no, as the developers will not make tools that can be used to exploit the game, and delimited cameras have been used for Field of View/Zoom hacks in PvP and other content. The developers will not facilitate unfair gameplay advantages.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
