@@ -1,10 +1,21 @@
-## Wiki Contributions
-**Cap'n Kett**  
-**Featherbrew**
+## Wiki and Tip Contributions
+Our documentation is enriched with contributions by the following people:
+* **[Cap'n Kett](https://github.com/CapnKett)**  
+* **[Featherbrew](https://github.com/Featherbrew)**
 
-## Translation Credits
-**[Maxunit](https://github.com/Maxunit)** - German  
-**[Arianishka](https://github.com/Arianishka)** - French
+## Community Developers
+* **[SoyaX](https://github.com/SoyaX)**
+* **[JKAnderson](https://github.com/JKAnderson)**
+* **[ajiiisai](https://github.com/ajiiisai)**
+* **[JKAnderson](https://github.com/JKAnderson)**
+
+## Translations
+* **[Maxunit](https://github.com/Maxunit)** - *German* 
+* **[Arianishka](https://github.com/Arianishka)** - *French*
+* **[wozaiha](https://github.com/wozaiha)** - *Chinese*
+* **[ShadyWhite](https://github.com/ShadyWhite)** - *Chinese*
+* **[ajiiisai](https://github.com/ajiiisai)** - *Spanish*
+* **[ModernTiger](https://github.com/ModernTiger)** - *Korean*
 
 ## Tester Credits
 The tool could not have been possible without extensive breaking by the following people:
@@ -18,7 +29,7 @@ The tool could not have been possible without extensive breaking by the followin
 <tr><td>Colony</td><td>Drakon</td><td>Featherbrew</td><td>Illyriana</td></tr>
 <tr><td>Kyzo</td><td>Lil_Fox_Flop</td><td>longerrpigs</td><td>Maxunit</td></tr>
 <tr><td>mooogs</td><td>Numi</td><td>r.b.b.</td><td>Rae</td></tr>
-<tr><td>Rekki</td><td>Sakura</td><td>Sayo</td><td>Selene</td></tr>
+<tr><td>Arianishka</td><td>Sakura</td><td>Sayo</td><td>Selene</td></tr>
 <tr><td>Star</td><td>Tani</td><td>Talurit</td><td>Tirix</td></tr>
 <tr><td>Traumin</td><td>Tura</td><td>Westlaketea</td><td>Yuyu</td></tr>
 </tbody>
