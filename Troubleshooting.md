@@ -14,6 +14,7 @@
 
 It is good practice to ensure you have adhered to the following basic rules while using Anamnesis. Failure to do so will result in most of, if not all issues, crashes, etc. you may encounter.
 
+* Make sure you're running the [latest version](https://github.com/imchillin/Anamnesis/releases/latest) of the tool.
 * Make sure the folder you have extracted the program to is owned by an Administrator. 
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
