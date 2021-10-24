@@ -11,7 +11,6 @@ Pose files for use with Anamnesis can be found in multiple places, including but
 * the [XIV Tools Discord](https://discord.gg/H65FCeS)
   * A Directory is being maintained in the XIV Tools Discord that links to various pose-related servers where individuals release their work
 * the [Crystalline Means Discord](https://discord.com/invite/crystallinemeans)
-* the [XIV Mod Archive](https://www.xivmodarchive.com/)
 
 Anamnesis has **full** backwards compatibility with Concept Matrix pose files (`.cmp`). This means any pose files you downloaded for use in Concept Matrix will work with Anamnesis from the get-go.
 
