@@ -7,7 +7,7 @@
 
 A variety of model types can be loaded onto selected actors, including NPCs, monsters, minions, and props. Below are brief explanations of each category:
 
-* **NPC:** Named characters within the game that use mostly or fully regular assets (eg. Y'shtola). Entities designated as an NPC are best be loaded onto your character, to avoid losing some of their unique attributes when going into GPose (eg. special tattoos that aren't part of a head mesh, custom eye glow colours, etc.).
+* **NPC:** Named characters within the game that use mostly or fully regular assets (eg. Y'shtola). Entities designated as an NPC are best be loaded onto your character or a Carbuncle, to avoid losing some of their unique attributes when going into GPose (eg. special tattoos that aren't part of a head mesh, custom eye glow colours, etc.). Given NPCs use player-equippable items, they can be treated in much the same way as `.chara` files, and as such are covered more in depth on the [Loading and Saving Character Files](https://github.com/imchillin/Anamnesis/wiki/Loading-and-Saving-Character-Files#loading-npc-appearances) page.
 * **Character:** Characters that appear as NPCs but are actually considered monsters within the game (eg. Gaia).
 * **Mount:** Mounts obtained through various means.
 * **Minion:** Minions obtained through various means.
