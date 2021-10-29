@@ -1,4 +1,5 @@
 # Table of Contents
+* [Disclaimer](#disclaimer)
 * [Basic Troubleshooting](#basic-troubleshooting)
 * [Resetting the tool/settings](#resetting-the-toolsettings)
 * [Accessing log files for issue reporting](#accessing-log-files-for-issue-reporting)
@@ -9,6 +10,10 @@
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [My issue isn't here!](#my-issue-isnt-here)
+
+## Disclaimer
+
+Anamnesis is still in a very beta state, and the tool should not be used under the assumption that it works perfectly. Bugs can and will occur during development, and the team have gone to great lengths to make troubleshooting and error reporting as simple as possible for end users. With that in mind, **it is highly recommended that you <u>do not</u> use the tool unless you are prepared to treat it as a tool in beta, and follow proper troubleshooting and issue reporting guidelines.**
 
 ## Basic Troubleshooting
 
