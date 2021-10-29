@@ -123,10 +123,12 @@ An alternative to using your set Screenshot button is to utilise the Snipping To
 ## My issue isn't here!
 If you have checked ensured that your issue is not caused by failing to adhere to the above practices, then you have likely encountered a bug that has been missed during our extensive testing phases. 
 
-If this happens, please open a ticket in the [Issues tab](https://github.com/imchillin/Anamnesis/issues), ensuring you have included as much detail as possible, and have attached any relevant logs. The information we **require** to fully act on a bug report has been clearly outlined with the Bug Report template. <u>Any ticket opened that does not follow this template, or requests for basic help will be closed</u>.
+If this happens, please open a ticket in the [Issues tab](https://github.com/imchillin/Anamnesis/issues), ensuring you have included as much detail as possible, and have attached any relevant logs. The information we **require** to fully act on a bug report has been clearly outlined with the Bug Report template. <u>Any ticket opened that does not follow this template, or requests for basic help will be closed</u>. Please note that reporting issues requires an email verified Github account. 
 
 You should always check both opened and closed tickets, as it's possible that your issue has been encountered, reported, and resolved already. Duplicate issues impede development, and are a waste of not only the developers' time, but also your own.
 
-Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in our spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. Reporting issues requires an email verified Github account. 
+Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in their spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. 
+
+**Support channels on Discord are covered mainly by server moderators and the original alpha testing team, and are best used for "how can I do [task]?"-like queries and general tool issues that aren't already covered in this wiki, not bug reports or technical issues. If the tool is not working for you, please open a ticket on Github instead of using Discord, as bug reports on Discord will likely end up with you being pointed back to the Github repo anyway.**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
