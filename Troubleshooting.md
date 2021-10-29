@@ -13,7 +13,7 @@
 
 ## Disclaimer
 
-Anamnesis is still in a very beta state, and the tool should not be used under the assumption that it works perfectly. Bugs can and will occur during development, and the team have gone to great lengths to make troubleshooting and error reporting as simple as possible for end users. With that in mind, **it is highly recommended that you <u>do not</u> use the tool unless you are prepared to treat it as a tool in beta, and follow proper troubleshooting and issue reporting guidelines.**
+Anamnesis is still in a very beta state, and the tool should not be used under the assumption that it works perfectly. Bugs can and will occur during development, and the team have gone to great lengths to make troubleshooting and error reporting as simple as possible for end users. With that in mind, **it is highly recommended that you <u>do not</u> use the tool unless you are prepared to treat it as a tool in beta, and follow proper troubleshooting and issue reporting guidelines, including using the reporting templates provided when opening tickets.**
 
 ## Basic Troubleshooting
 
