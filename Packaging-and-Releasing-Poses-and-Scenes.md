@@ -1,6 +1,6 @@
 # Table of Contents
 * [Packaging Files](#packaging-files)
-* [Releasing and distributing files on Discord](#releasing-and-distributing-files-on-discord)
+* [Releasing and distributing files](#releasing-and-distributing-files)
 * [Format Explanation](#format-explanation)
 * [Things to take into consideration](#things-to-take-into-consideration)
 
@@ -16,8 +16,10 @@ From there you can rename the newly-created `.zip` file and upload that as part 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## Releasing and distributing files on Discord
-Due to recent changes to XIV Mod Archive, releases on the [XIV Tools](https://discord.gg/KvGJCCnG8t) or [Crystalline Means](https://discord.com/invite/crystallinemeans) Discord servers will no longer be automatically uploaded to XMA. You are still more than welcome to showcase your poses on the XIV Tools server, but we do ask that you adhere to the release format below.
+## Releasing and Distributing Files
+Pose files are most commonly released in the release channels of the XIV Tools and Crystalline Means Discord servers. Both of these servers require releases to use the format below. 
+
+Individual creators will generally release their own pose work on their own websites, tipjar services, or Discord servers; the XIV Tools server is in the process of maintaining a directory of these servers. You can have your server added to this directory by [applying as an affiliate](https://forms.gle/bMemYUY1voYTeFC8A).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -33,7 +35,7 @@ Due to recent changes to XIV Mod Archive, releases on the [XIV Tools](https://di
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## Things to take into consideration
+## Things to Take into Consideration
 When releasing a pose, try to get a preview image that is well-lit, and displays the pose(s) clearly. You may also want to consider showing the pose from multiple angles in your preview image. It is also highly recommended that you keep your preview image as tasteful and worksafe as possible.
 
 When releasing a pack of mods, consider including individual screenshots for each individual pose in your archive.
