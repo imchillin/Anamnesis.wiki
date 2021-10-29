@@ -39,9 +39,7 @@ At this stage it is advised that you do not use a Scholar pet for the same reaso
 
 ### Changing your pet
 
-To change your pet into an editable Actor, simply select them as a new Actor by pressing the (+) button in the top-left of the tool. A dialogue box will pop up asking if you'd like to change them to a Player.
-
-Simply select 'Yes' and your Carbuncle will be turned into the default Male Midlander model, ready to be edited and posed as needed.
+To change your pet into an editable Actor, simply select them as a new Actor by pressing the (+) button in the top-left of the tool. From here, you can [load an appearance onto them directly](https://github.com/imchillin/Anamnesis/wiki/Loading-and-Saving-Character-Files) as if they were a player.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -55,7 +53,7 @@ This can be achieved by targeting a source that can be attacked (including train
 
 ## Using a Housing NPC or Mannequins
 
-As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and select 'Yes' to have them turned into a Player, ready to be edited and posed as needed.
+As with Carbuncles, simply select the target housing NPC or mannequin as a new Actor by pressing the (+) button in the top-left of the tool and [load an appearance](https://github.com/imchillin/Anamnesis/wiki/Loading-and-Saving-Character-Files) onto them.
 
 Outdoor retainers are handled differently; you can read more about them [here](#outdoor-retainers).
 
@@ -63,9 +61,7 @@ Outdoor retainers are handled differently; you can read more about them [here](#
 
 ## Using a Chocobo
 
-Chocobos can be used in much the same was as Carbuncles, but with a few extra quirks. They will need to have their scale reset to 1 on each axis, which can be done on any of the posing tabs.
-
-Chocobos currently do not automatically update to become editable actors. This functionality will be added in a future update. In the meantime, simply change their entity type to 1, and then load an appearance as normal.
+Chocobos can be used in much the same was as Carbuncles, but with a few extra quirks. They will need to have their scale reset to 1 on each axis, which can be done on any of the posing tabs. From here, as with other stand-ins, you can [load an appearance](https://github.com/imchillin/Anamnesis/wiki/Loading-and-Saving-Character-Files) onto them directly.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
