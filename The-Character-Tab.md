@@ -1,4 +1,4 @@
-> 🛠 This page is under construction and will be added to the sidebar once it's complete.
+> 🛠 **This page is under construction and will be added to the sidebar once it's complete.**
 
 # Table of Contents
 * [Overview](#overview)
