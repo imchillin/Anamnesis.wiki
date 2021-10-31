@@ -16,7 +16,7 @@ Anamnesis has **full** backwards compatibility with Concept Matrix pose files (`
 
 When saving pose files, ensure they go into the user Poses folder- by default, this is in your `Documents/Anamnesis` folder. This can be changed to any folder you wish by [changing the path in the Settings flyout](https://github.com/imchillin/Anamnesis/wiki/An-Explanation-of-the-Tool%27s-Settings#directories).
 
-> ❗️ **Note:** Don't put poses in the Anamnesis program folder, especially the `Built-In Poses` folder, as these folders gets replaced with tool updates, so anything you put in there will be deleted!
+> ❗️ **Note:** Don't put poses in the Anamnesis program folder, especially the `Built-In Poses` folder, as these folders get replaced with tool updates, so anything you put in there will be deleted!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
