@@ -46,7 +46,7 @@ You can also manually access these logs if you don't have the tool open:
 2. Double-click on the Anamnesis folder
 3. Double-click on the Logs folder
 
-From there you can drag and drop your log files into a Github Issue text box, which will upload it for the developers to read.
+From there you can drag and drop your log files into a [Github Issue](https://github.com/imchillin/Anamnesis/issues) text box or [Discord channel](https://discord.com/channels/748454690118828163/834265007066841129), which will upload it for the developers to read.
 
 **No identifying information is kept in these log files- they are completely anonymous, and are only used for the express purpose of troubleshooting and issue resolution only.**
 
@@ -57,7 +57,7 @@ Anamnesis only supports the DX11 version of the game, as we believe Square Enix 
 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
-Additionally, Anamnesis currently only works with the international (JP/NA/EU) client; there are plans to support the KR and CN clients, but the developers do not have access to these clients at this time, so an estimate on this feature being added cannot be given.
+Additionally, Anamnesis currently only works with the international (JP/NA/EU) client; while some support exists for CN and KR clients, it is provided as-is, as the developers do not have access to these clients to test compatibility.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -132,8 +132,12 @@ If this happens, please open a ticket in the [Issues tab](https://github.com/imc
 
 You should always check both opened and closed tickets, as it's possible that your issue has been encountered, reported, and resolved already. Duplicate issues impede development, and are a waste of not only the developers' time, but also your own.
 
-Please make the effort to read all documentation and complete your issue reports as robustly as possible. Anamnesis is created and maintained by volunteers in their spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. 
+Please make the effort to read all documentation and complete your issue reports as robustly as possible, including following the provided templates. Anamnesis is created and maintained by volunteers in their spare time, and responding to poor bug reports or reports based on user-made errors or misuse is time-consuming. 
 
-**Support channels on Discord are covered mainly by server moderators and the original alpha testing team, and are best used for "how can I do [task]?"-like queries and general tool issues that aren't already covered in this wiki, not bug reports or technical issues. If the tool is not working for you, please open a ticket on Github instead of using Discord, as bug reports on Discord will likely end up with you being pointed back to the Github repo anyway.**
+**Support channels on Discord are covered mainly by server moderators and the original alpha testing team, and are best used for "how can I do [task]?"-like queries and general tool issues that aren't already covered in this wiki, not bug reports or technical issues. If the tool is not working for you, please open a ticket on Github instead of using Discord, as bug reports on Discord will likely end up with you being pointed back to the Github repo anyway.** Most top level/generic error messages are meaningless when provided without context, and as such what is far more valuable to the developers are the steps taken to produce that error, as well as the potential error(s) caused by repeating said steps. As such, your error message will fall into one of two categories, with differing levels of severity
+
+1. Error message received → No tool or game crash, and/or you can click the error away and continue using the tool → You can upload log to 
+the [#log-file-upload](https://discord.com/channels/748454690118828163/834265007066841129) channel on the XIV Tools Discord server with a rundown of what you did to encounter it. From there the developers can investigate, or a volunteer may provide insight. You may be asked to report the issue on Github depending on the severity.
+2. Error message received → Either the tool or game crashed → Report the issue directly on Github, ensuring you've followed the reporting template provided. <u>Do not</u> post these logs to Discord.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
