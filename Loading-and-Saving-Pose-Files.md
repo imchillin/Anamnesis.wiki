@@ -22,17 +22,34 @@ When saving pose files, ensure they go into the user Poses folder- by default, t
 
 ## Loading a Pose File
 
-To load a pose file, first ensure you have entered GPose by either clicking the Group Pose button, or typing `/gpose` in the chat window and hitting enter, then enable posing by clicking the Enable button in the tool.
+Loading pose (`.pose`) files must be done whilst in GPose- the Enable button will not become active until the tool detects that you are in GPose. 
 
-From here you can load a premade pose file either for Anamnesis or Concept Matrix, or use a suite of built-in static idle poses provided by Cap'n Kett. 
+To load a pose file, select your pose view of choice, enter GPose, and freeze motion in the GPose menu- by default this is `1` on your keyboard (in the row of numerical keys and NOT the numpad), or `Left Trigger`/`L2` on controller:
 
-> ❗️ **Note:** These built-in poses can act as a good starting point to making your own poses!
+![](https://img.finalfantasyxiv.com/lds/uiguide/na/39/c50a6d946a868cac79980bd6fe8212dac8a922.jpg)
 
-<strike>Simply click the Load button (1) in the bottom right of the tool in any of the pose windows (Pose GUI, Pose 3D, Posing Matrix) and you will be presented with the Load flyout. Using the drop-down at the top of the flyout, you can choose from `Local files` (poses in the Anamnesis Pose folder), `Local Files (CMTool)` (poses in the CMTool Matrix Saves folder, if it exists on your computer), or `Built In Poses` (static vanilla idle poses). Then use the in-tool file browser to select your pose from the desired folder, and click the `🗸 Load` button.</strike>
+From here, simply select the actor you wish to pose from you actor list on the left, then click the `Load` button to bring out the Load flyout:
 
-<strike>Alternatively, you can bring up Windows Explorer to find your pose file by clicking on the `...` button (2).</strike>
+![](https://cdn.discordapp.com/attachments/832783253018640414/901679687531626526/unknown.png)
 
-🛠 **This section is currently being rewritten due to fundamental changes within the tool. Your patience is appreciated.**
+The left column of this flyout contains your file sources, which are predetermined folders containing specific types of files:
+
+* Anamnesis Poses folder (1), which contains `.pose` files
+* Anamnesis Built-In Poses folder (2), which contains `.pose` files based off existing in-game emotes, provided by [Cap’n Kett](https://github.com/CapnKett)
+* Concept Matrix Pose (Matrix Saves) folder (3), which contains `.cmp` files
+* Desktop (4), for those who like to save files to the Desktop before sorting them into folders
+
+You can hover over any of these buttons to check what the current path is if need be. Additionally, you can use the regular Windows Explorer browser to manually navigate to a file you have saved outside these predetermined folders by clicking the `...` button (5).
+
+Once you have selected your source folder, simply browse the files in the right column, which lists the folders and files within those source folders. You can further refine how files appear in this list with the following options:
+
+* Creating new folders within the tool (6)
+* Flattening the folder hierarchy (7), which will show all files within all folders and hide the folders temporarily- this is a cosmetic change, and no actual changes to your folders will be made
+* Changing the sorting mode (8) between 'By Name A-Z' and By Date 'Newest to Oldest'
+
+Once you have selected the desired appearance file, simply click the `🗸 Load` button (9).
+
+> 💡 **Tip:** The built-in poses can act as a good starting point to making your own poses!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
