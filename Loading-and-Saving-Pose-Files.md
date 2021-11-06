@@ -32,6 +32,8 @@ From here, simply select the actor you wish to pose from you actor list on the l
 
 ![](https://cdn.discordapp.com/attachments/832783253018640414/901679687531626526/unknown.png)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>The developers would like to sincerely apologise for the less than stellar appearance of this screenshot, and advise that a clearer image will be used in future.</sup>
+
 The left column of this flyout contains your file sources, which are predetermined folders containing specific types of files:
 
 * Anamnesis Poses folder (1), which contains `.pose` files
@@ -55,11 +57,19 @@ Once you have selected the desired appearance file, simply click the `🗸 Load`
 
 ## Advanced Loading Options
 
+![](https://cdn.discordapp.com/attachments/832783253018640414/906342175938338826/unknown.png)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>The developers would like to sincerely apologise for the less than stellar appearance of this screenshot, and advise that a clearer image will be used in future.</sup>
+
+All bones and rotations are loaded when you use the standard Load function. Rotations form the basis of posing, and are usually all that is needed. However, `.pose` files include all transform information, including bone positioning and scaling.
+
 <strike>By default, all pose elements are selected, but can be checked on or off as needed. **The developers suggest leaving these on at all times, unless you know what you're doing**.</strike>
 
 <strike>To load only specific portions of a pose (for example, the hands from one pose file and the legs from another), select the bones by either clicking and dragging to select them in GUI View, or holding `CTRL` and clicking the bones in Matrix View, and checking the `Include Selected Bones Only` box before loading the pose file- the Load button will change to say `Load # Bones` to reflect this.</strike>
 
 🛠 **This section is currently being rewritten due to fundamental changes within the tool. Your patience is appreciated.**
+
+> 💡 **Tip:** Many pose creators have released packs of pose resources for advanced loading purposes, such as hands. Try loading the rotation of these as part of your own screenshots!
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
