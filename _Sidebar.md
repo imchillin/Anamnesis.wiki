@@ -26,6 +26,9 @@
 * [[Using Props | Using Props]]
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
 
+### Advanced
+* [[Notes for Community Developers | Notes for Community Developers]]
+
 ### Help
 * [[Troubleshooting | Troubleshooting]]
 * [[FAQ | FAQ]]
