@@ -29,6 +29,8 @@ Fashion Accessories exist in a weird place in the game, in that they are neither
 
 To achieve this, simply select an actor in your actor list and change their appearance manually by entering the relevant Model ID (found below) into the Actor section of the Character tab, and then move them into position as needed.
 
+Please note that this is temporary, and a better, more intuitive method to equip these items will be added in a future update.
+
 | Accessory                  | ID   |
 |----------------------------|------|
 | Parasol                    | 2939 |
