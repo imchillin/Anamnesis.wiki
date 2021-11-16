@@ -13,6 +13,7 @@
 * [Why is my face all messed up after I load a pose?](#why-is-my-face-all-messed-up-after-i-load-a-pose)
 * [My [head slot item] is all weird! How do I fix this?](#my-head-slot-item-is-all-weird-how-do-i-fix-this)
 * [Why can't I can't pose while I'm on a mount?](#why-cant-i-cant-pose-while-im-on-a-mount)
+* [Why won't this piece of equipment dye?]()
 
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track of future features.
@@ -104,5 +105,13 @@ Many head items can have their appearance toggled with `/visor` (e.g. Endless Su
 ## Why can't I can't pose while I'm on a mount?
 
 This is an unfortunate limitation that we are not able to work around. To pose with a mount, you will need a second actor; change this actor into the mount you want to pose with, and then adjust your main actor accordingly.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Why won't this piece of equipment dye?
+
+Dyes can only be applied to items that have been flagged as dyeable/have active dye channels. Accessories from the game itself are rarely given this flag, and will need to have it added via mods/TexTools. Given this is outside the scope of the tool, we will not provide instructions on how to achieve this.
+
+With that said, however, many popular mods that replace right-side accessories are flagged as dyeable by their authors, and as such will be dyeable in the tool. Please check the individual mod to confirm whether or not they are dyeable, and contact the author if this is not the case.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
