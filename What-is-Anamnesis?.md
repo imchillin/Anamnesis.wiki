@@ -11,7 +11,7 @@ In short, this tool allows its users to temporarily change their race, gender, a
 
 As with any standalone tool, Anamnesis should not be used in conjunction with anything that would violate the Final Fantasy XIV ToS, and failure to abide by any restrictions, limitations or rules laid out by any relevant bodies is not the responsibility of the developers of Anamnesis. Any damages that result from misuse of either the tool in its entirety or any of its component functions or code snippets are additionally not the responsibility of the developers of the tool. 
 
-The Anamnesis project is currently being spearheaded by [Yuuki](https://github.com/Yuuki-Walsh), with contributions and project management from [Ani-ki](https://github.com/Ani-ki), and information curating by [damphands](https://github.com/damphands).
+The Anamnesis project is currently being spearheaded by [Yuki](https://github.com/Yuki-Walsh), with contributions and project management from [Ani-ki](https://github.com/Ani-ki), and information curating by [damphands](https://github.com/damphands).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -35,6 +35,6 @@ Whilst Anamnesis is a successor to Concept Matrix, it is not a 1-to-1 upgrade of
 
 Anamnesis' precursor, Concept Matrix, was originally created by LeonBlade as a CheatEngine script called 'SSTools'. In the early ages of its lifetime Johto took over, maintaining and updating the SSTools project. Krisan Thyme and Seria Myouna would join the project after beginning work on a new branch- CMTools- which was eventually merged into the main SSTools repository. The two were eventually combined to become the base of Concept Matrix. 
 
-After creating a customised version of Posing Matrix which came to be known as SimplePose, Yuuki would eventually begin a rewrite of Concept Matrix to incorporate cleaner code from the perspective of an industry professional. With Johto's departure of the main project, Concept Matrix entered its final stage of development, to be succeeded by Anamnesis (then under the project name 'Concept Matrix 3'), and LeonBlade took over the Concept Matrix project as a whole again. SimplePose would similarly be reworked into PoseGUI, Anamnesis' main posing window.
+After creating a customised version of Posing Matrix which came to be known as SimplePose, Yuki would eventually begin a rewrite of Concept Matrix to incorporate cleaner code from the perspective of an industry professional. With Johto's departure of the main project, Concept Matrix entered its final stage of development, to be succeeded by Anamnesis (then under the project name 'Concept Matrix 3'), and LeonBlade took over the Concept Matrix project as a whole again. SimplePose would similarly be reworked into PoseGUI, Anamnesis' main posing window.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
