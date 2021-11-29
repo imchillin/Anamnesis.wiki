@@ -32,5 +32,6 @@
 ### Help
 * [[Troubleshooting | Troubleshooting]]
 * [[FAQ | FAQ]]
+* [[Issue Reporting Templates | Issue Reporting Templates]]
 * [[Reading Log Files | Reading Log Files]]
 * [[Before Making a Suggestion | Before Making a Suggestion]]
