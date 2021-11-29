@@ -9,6 +9,7 @@
 * [The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-desktop-runtime-50x-being-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
+* [Multiple Anamnesis processes found](#multiple-anamnesis-processes-found)
 * [My issue isn't here!](#my-issue-isnt-here)
 
 ## Disclaimer
@@ -122,6 +123,19 @@ If none of these options resolve the issue, then you may not be able to use Anam
 **This is a feature of Windows Security, and _not_ a bug with either Anamnesis or your chosen post-processing injector. As this isn't an Anamnesis or program problem, the developers will not be able to assist you with questions about this.**
 
 An alternative to using your set Screenshot button is to utilise the Snipping Tool, which is a stock Windows tool, and is [covered in detail by Microsoft](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Multiple Anamnesis processes found
+There can only ever be one instance of Anamnesis open at any given time. If you receive an error stating that you have multiple instances of the tool open, please follow these steps to close all instances so you can start over:
+
+1. Press `Ctrl` + `Alt` + `Delete`
+2. Select `Task Manager`
+3. Select any instances of `Anamnesis.exe` in the Apps list
+4. Click `End task`
+5. Repeat 1-4 for any additional instances in the list.
+
+From there you can simply relaunch the tool as normal.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
