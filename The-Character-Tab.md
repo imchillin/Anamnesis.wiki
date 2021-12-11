@@ -15,11 +15,11 @@
 
 The Character Tab is split into distinct categories on the one tab to allow for easy actor editing. Each category will be covered in detail below, but to familiarise yourself with the layout of the tab, we have:
 
-1. The [Customize Panel](#customize-panel), which covers the basic physical appearance of an actor
-2. The [Equipment Panel](#equipment-panel), which covers the gear that an actor has equipped
-3. The [Actor Panel](#actor-panel), which covers certain physical aspects of an actor model such as what model type they are and how transparent they appear
-4. The [Model Panel](#model-panel), 
-5. The [Extended Appearance Panel](#extended-appearance-panel)
+1. The [Customize Panel](#customize-panel), which covers the basic physical appearance of an actor as they appear in the in-game character creator
+2. The [Equipment Panel](#equipment-panel), which covers the gear that an actor has equipped as well as dyes
+3. The [Actor Panel](#actor-panel), which covers the basic character information that all in-game actors share
+4. The [Model Panel](#model-panel), which covers the physical aspects of an actor model
+5. The [Extended Appearance Panel](#extended-appearance-panel), which covers the in-game model shader parameters that changes how a model renders, allowing greater freedom of control over things like colour
 6. The [Load button](#character-file-loadingsaving), which loads user-made character appearances from a variety of sources
 7. The [NPC button](#character-file-loadingsaving), which loads NPC and Monster appearances
 8. The [Save button](#character-file-loadingsaving), which allows users to save custom character appearances for use in the tool
