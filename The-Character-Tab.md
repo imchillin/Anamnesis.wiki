@@ -17,8 +17,8 @@ The Character Tab is split into distinct categories on the one tab to allow for 
 
 1. The [Customize Panel](#customize-panel), which covers the basic physical appearance of an actor
 2. The [Equipment Panel](#equipment-panel), which covers the gear that an actor has equipped
-3. The [Actor Panel](#actor-panel), which covers
-4. The [Model Panel](#model-panel)
+3. The [Actor Panel](#actor-panel), which covers certain physical aspects of an actor such as what model they are and how transparent they appear
+4. The [Model Panel](#model-panel), 
 5. The [Extended Appearance Panel](#extended-appearance-panel)
 6. 7. and 8. [Character File Loading/Saving](#character-file-loadingsaving)
 
