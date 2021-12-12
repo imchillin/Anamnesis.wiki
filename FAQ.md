@@ -14,6 +14,7 @@
 * [My [head slot item] is all weird! How do I fix this?](#my-head-slot-item-is-all-weird-how-do-i-fix-this)
 * [Why can't I can't pose while I'm on a mount?](#why-cant-i-cant-pose-while-im-on-a-mount)
 * [Why won't this piece of equipment dye?](#why-wont-this-piece-of-equipment-dye)
+* [I tried to load [monster] but its head is missing!](#i-tried-to-load-monster-but-its-head-is-missing)
 
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track of future features.
@@ -113,5 +114,15 @@ This is an unfortunate limitation that we are not able to work around. To pose w
 Dyes can only be applied to items that have been flagged as dyeable/have active dye channels. Accessories from the game itself are rarely given this flag, and will need to have it added via mods/TexTools. Given this is outside the scope of the tool, we will not provide instructions on how to achieve this.
 
 With that said, however, many popular mods that replace right-side accessories are flagged as dyeable by their authors, and as such will be dyeable in the tool. Please check the individual mod to confirm whether or not they are dyeable, and contact the author if this is not the case.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## I tried to load [monster] but its head is missing!
+
+Many monster models, including beast tribe members, use the entire head item slot for their actual head. If you load a model and the head is invisible, please ensure you have headgear set to 'display' in the Character window in-game, as seen below:
+
+![Screen capture of the Character window in Final Fantasy XIV with the Hide/Display Headgear button highlighted.](https://img.finalfantasyxiv.com/lds/uiguide/na/57/f7259c9c08b9e3b7490f193c7edc6dc9786bc4.jpg)
+
+Note: This seems to mostly apply to monsters added in 6.0, as monsters added in older expansions tend to have the head and torso connected.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
