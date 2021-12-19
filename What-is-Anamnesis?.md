@@ -20,12 +20,12 @@ The Anamnesis project is currently being spearheaded by [Yuki](https://github.co
 The following are limitations of the tool, both due to game limitations and self-imposed restrictions to prevent misuse:
 
 * The tool does not work exactly the same as its predecessor. They are build on different architecture and thus do not hook into the game the exact same way. As such, you should not expect Anamnesis to work the same way Concept Matrix does.
+* The tool is intended for the purpose of taking screenshots. As such, it cannot be used in place of a Fantasia, and any changes you make to an actor will not be carried over between loading screens.
 * The tool cannot be used while at the Aesthetician or in the Character Creation menu. This is a preventative measure to ensure client-side data is not sent back to the server, and as such you will be unable to utilise the tool while in either of these instances.
 * Posing can only be done whilst in GPose, and will be unavailable until the tool detects that you are in GPose.
 * The tool cannot be used to modify enemies while in instances, especially with regard to locking/limiting attack speed.
 * The tool cannot be used to manipulate the camera in such a way that would grant the user an unfair advantage whist in any instance, including but not limited to PvP.
-* The tool can only be used on Windows versions of the game, IE from the Square Enix store, physical Windows copies, or through Steam. There are no plans to make this available for Mac versions of the game, or on Linux.
-* The tool will currently only work with the International (JP/NA/EU) version of the game. This is a temporary limitation, with support for the CN and KR clients to be added in the near future.
+* The tool can only be used on Windows versions of the game, IE from the Square Enix store, physical Windows copies, or through Steam. There are no plans to make this available for Mac versions of the game, or on Linux, without significant assistance from individuals who run the game on these systems.
 
 Whilst Anamnesis is a successor to Concept Matrix, it is not a 1-to-1 upgrade of the latter, and with the focus of the tool being solely on taking screenshots, there are features of Concept Matrix that people may be familiar with, but will not be included in Anamnesis. You can read more about these specific features in the [[Before Making a Suggestion]] page.
 
