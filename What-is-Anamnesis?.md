@@ -11,7 +11,7 @@ In short, this tool allows its users to temporarily change their race, gender, a
 
 As with any standalone tool, Anamnesis should not be used in conjunction with anything that would violate the Final Fantasy XIV ToS, and failure to abide by any restrictions, limitations or rules laid out by any relevant bodies is not the responsibility of the developers of Anamnesis. Any damages that result from misuse of either the tool in its entirety or any of its component functions or code snippets are additionally not the responsibility of the developers of the tool. 
 
-The Anamnesis project is currently being spearheaded by [Yuki](https://github.com/Yuki-Walsh), with contributions and project management from [Ani-ki](https://github.com/Ani-ki), and information curating by [damphands](https://github.com/damphands).
+The Anamnesis project is currently being spearheaded by [Yuki](https://github.com/Yuki-Walsh), with contributions and project management from [Ani-ki](https://github.com/Ani-ki), and information curating by [Peebs-miqo](https://github.com/Peebs-miqo).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -20,7 +20,7 @@ The Anamnesis project is currently being spearheaded by [Yuki](https://github.co
 The following are limitations of the tool, both due to game limitations and self-imposed restrictions to prevent misuse:
 
 * The tool does not work exactly the same as its predecessor. They are build on different architecture and thus do not hook into the game the exact same way. As such, you should not expect Anamnesis to work the same way Concept Matrix does.
-* The tool is intended for the purpose of taking screenshots. As such, it cannot be used in place of a Fantasia, and any changes you make to an actor will not be carried over between loading screens.
+* The tool is intended for the purpose of taking screenshots. As such, it cannot be used in place of a Fantasia, and any changes you make to an actor, including but not limited to appearance and attire, will not be carried over between loading screens.
 * The tool cannot be used while at the Aesthetician or in the Character Creation menu. This is a preventative measure to ensure client-side data is not sent back to the server, and as such you will be unable to utilise the tool while in either of these instances.
 * Posing can only be done whilst in GPose, and will be unavailable until the tool detects that you are in GPose.
 * The tool cannot be used to modify enemies while in instances, especially with regard to locking/limiting attack speed.
