@@ -25,7 +25,7 @@ The following are limitations of the tool, both due to game limitations and self
 * Posing can only be done whilst in GPose, and will be unavailable until the tool detects that you are in GPose.
 * The tool cannot be used to modify enemies while in instances, especially with regard to locking/limiting attack speed.
 * The tool cannot be used to manipulate the camera in such a way that would grant the user an unfair advantage whist in any instance, including but not limited to PvP.
-* The tool can only be used on Windows versions of the game, IE from the Square Enix store, physical Windows copies, or through Steam. There are no plans to make this available for Mac versions of the game, or on Linux, without significant assistance from individuals who run the game on these systems.
+* The tool can only be used on Windows versions of the game, IE from the Square Enix store, physical Windows copies, or through Steam. The developers currently have no plans to make this available for Mac versions of the game, or on Linux, without significant assistance from individuals who run the game on these systems.
 
 Whilst Anamnesis is a successor to Concept Matrix, it is not a 1-to-1 upgrade of the latter, and with the focus of the tool being solely on taking screenshots, there are features of Concept Matrix that people may be familiar with, but will not be included in Anamnesis. You can read more about these specific features in the [[Before Making a Suggestion]] page.
 
