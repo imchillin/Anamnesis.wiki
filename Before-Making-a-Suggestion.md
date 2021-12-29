@@ -34,7 +34,7 @@ Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Animations
-**Open to contributions** - The way that Anamnesis hooks into the game is purposely as non-invasive as possible. The level of injection required to manipulate animations far exceeds what the developers are comfortable with doing, and as such animations would be better handled using tools that hook into the game on that level already. [Dalamud](https://github.com/goatcorp/Dalamud) (the backbone of XIV Launcher) fits the bill in this instance. LeonBlade has already said he plans to look into it and, given his experience with writing plugins for Dalamud already (BDtH), the developers defer to his expertise on the matter. A plugin in this vein would best be used in conjunction with Anamnesis, as opposed to being a component of it.
+![](https://media.tenor.co/images/51c7f9e70d9cd87b34124f0a93aef687/raw)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
