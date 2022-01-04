@@ -19,6 +19,7 @@
 * The Posing Tab (coming soon)
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Rotating, Scaling, and Positioning | Rotating, Scaling, and Positioning]]
+* [[Animation FAQ | Animation FAQ]]
 
 ### Tutorials
 * [[Basic Tutorials | Basic Tutorials]]
