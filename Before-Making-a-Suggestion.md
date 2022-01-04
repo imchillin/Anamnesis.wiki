@@ -34,7 +34,7 @@ Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Animations
-![](https://media.tenor.co/images/51c7f9e70d9cd87b34124f0a93aef687/raw)
+**Animation support is being added**. Please look forward to it. While you wait, you can [**read the FAQ provided by AsgardXIV!**](https://github.com/imchillin/Anamnesis/wiki/Animation-FAQ)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
