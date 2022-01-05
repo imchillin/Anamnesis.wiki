@@ -1,5 +1,7 @@
 This is a raw Q&A provided by [**AsgardXIV**](https://github.com/AsgardXIV) and will be formatted to match the rest of the wiki in the near future.
 
+**This is for a feature appearing in an <u>unreleased version</u> of Anamnesis. As such, this exists for information purposes only.**
+
 # Table of Contents
 * [When should I apply animations?](#when-should-i-apply-animations)
 * [How do I make this work?](#how-do-i-make-this-work)
