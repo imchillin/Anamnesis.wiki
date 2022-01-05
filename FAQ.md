@@ -6,6 +6,7 @@
 * [How do I get other people to pose with me?](#how-do-i-get-other-people-to-pose-with-me)
 * [My hair is clipping into my head- how do I fix this?](#my-hair-is-clipping-into-my-head--how-do-i-fix-this)
 * [How do I move clothing?](#how-do-i-move-clothing)
+* [How do I reset my appearance?](#how-do-i-reset-my-appearance)
 * [I've finished using the tool; is there anything special I need to do?](#ive-finished-using-the-tool-is-there-anything-special-i-need-to-do)
 * [I loaded a pose and I'm floating in mid-air! What do I do?](#i-loaded-a-pose-and-im-floating-in-mid-air-what-do-i-do)
 * [Why doesn't this work on the Chinese/Korean client?](#why-doesnt-this-work-on-the-chinesekorean-client)
@@ -62,8 +63,19 @@ Depending on the piece of gear, you may be able to manipulate certain parts, as 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
+## How do I reset my appearance?
+
+Given changes are not carried across loading screens, you can easily reset your appearance by forcing a loading screen with a title card. For example, teleporting from New Gridania to Old Gridania. This includes using an aethernet shard from one part of a city to another- for example, from the Gridania Aetherite Plaza to Mih Khetto's Amphitheatre.
+
+Please note, however, that using the aethernet in the same zone *will not* work. For example, moving from The Gridania Aetherite Plaze to the Archer's Guild will not give you a title card, and will not reset your appearance. 
+
+When in doubt, teleport to an entirely different region.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
 ## I've finished using the tool; is there anything special I need to do?
-Once you've finished your posing, close the tool and change areas, ensuring you have forced a loading screen (eg. the area title card appears). A simple example is moving from New Gridania to Old Gridania.
+Once you've finished your posing, close the tool and change areas following the guidelines in the question above.
+
 However, if you've been doing substantial edits and poses over a long period of time, it's generally a good idea to exit the game and start it up again to make sure there are no lingering edits in the program's memory which may cause it to run slowly.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
