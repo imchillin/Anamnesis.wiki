@@ -32,9 +32,11 @@ Please note that this is not the same as forcing an animation as [Anamnesis has 
 
 ## Drawing a Weapon on a Carbuncle-based Actor
 
-After converting your Carbuncle to an editable actor, using `Sic` ![](https://xivapi.com/i/000000/000525.png) with an enemy targeted, and then <u>immediately</u> ordering them to `Heel` ![](https://xivapi.com/i/000000/000529.png). This will force them into battle stance. <u>Do not allow them to actually land a hit</u>, as you will not be able to modify them once they enter combat, and will have to start over. Once you have used `Heel` you have a brief period of time, roughly less than a minute, to position yourself where you want your Carbuncle to stand before it puts its weapon away. 
+<strike>After converting your Carbuncle to an editable actor, using `Sic` with an enemy targeted, and then <u>immediately</u> ordering them to `Heel`. This will force them into battle stance. <u>Do not allow them to actually land a hit</u>, as you will not be able to modify them once they enter combat, and will have to start over. Once you have used `Heel` you have a brief period of time, roughly less than a minute, to position yourself where you want your Carbuncle to stand before it puts its weapon away.</strike> 
 
-Please note that this will not work on Scholar fairies or Chocobos.
+<strike>Please note that this will not work on Scholar fairies or Chocobos.</strike>
+
+Due to changes brought about in Patch 6.0, old methods of drawing Carbuncle weapons will no longer work as Sic is no longer a useable skill. Instead, please see [**Asgard's Animation FAQ**](https://github.com/imchillin/Anamnesis/wiki/Animation-FAQ) for an alternative method, which can be used on all actors.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
