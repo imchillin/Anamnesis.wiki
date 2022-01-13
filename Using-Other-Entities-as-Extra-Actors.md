@@ -45,9 +45,11 @@ To change your pet into an editable Actor, simply select them as a new Actor by 
 
 ### Drawing Your Pet's Weapon
 
-Summoner Pets are unique in that they are able to equip and draw weapons, albeit with a few extra steps than a regular player entity.
+<strike>Summoner Pets are unique in that they are able to equip and draw weapons, albeit with a few extra steps than a regular player entity.</strike>
 
-This can be achieved by targeting a source that can be attacked (including training dummies), using Sic on your pet, then immediately using Heel to prevent them from landing a hit. This will force them to draw their weapon and return to you, allowing them to be posed with their weapon out.
+<strike>This can be achieved by targeting a source that can be attacked (including training dummies), using Sic on your pet, then immediately using Heel to prevent them from landing a hit. This will force them to draw their weapon and return to you, allowing them to be posed with their weapon out.</strike>
+
+Due to changes brought about in Patch 6.0, old methods of drawing Carbuncle weapons will no longer work as Sic is no longer a useable skill. Instead, please see [**Asgard's Animation FAQ**](https://github.com/imchillin/Anamnesis/wiki/Animation-FAQ) for an alternative method, which can be used on all actors.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
