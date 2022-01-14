@@ -16,7 +16,7 @@
 * [Why can't I can't pose while I'm on a mount?](#why-cant-i-cant-pose-while-im-on-a-mount)
 * [Why won't this piece of equipment dye?](#why-wont-this-piece-of-equipment-dye)
 * [I tried to load [monster] but its head is missing!](#i-tried-to-load-monster-but-its-head-is-missing)
-* [I opened an Issue but it was closed! What happened?](#i-opened-an-issue-but-it-was-closed-what-happened)
+* [I opened an Issue but it was closed! What happened?](#i-opened-an-issue-or-feature-request-but-it-was-closed-what-happened)
 
 ## How do I report issues with the tool?
 We prefer that all issues with Anamnesis be reported here via the [Issues tab](https://github.com/imchillin/Anamnesis/issues). This ensures we are able to give each query the attention it deserves, and prevents issues from being lost amongst busy Discord channels. This also allows you, as the user, to see our progress on issues at a glance, as well as keep track of future features.
@@ -140,8 +140,8 @@ Note: This seems to mostly apply to monsters added in 6.0, as monsters added in 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## I opened an Issue but it was closed! What happened?
+## I opened an Issue or Feature Request but it was closed! What happened?
 
-[You very likely didn't complete the form correctly.](https://github.com/imchillin/Anamnesis/wiki/Troubleshooting#my-issue-isnt-here) To fully investigate and remedy issues, we need our templates completed entirely.
+[You very likely didn't complete the form correctly.](https://github.com/imchillin/Anamnesis/wiki/Troubleshooting#my-issue-isnt-here) To fully investigate and remedy issues, or to properly address feature requests, we need our templates completed entirely and kept intact. It is not fun for anyone to have to disseminate a wall of text.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
