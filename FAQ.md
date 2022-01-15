@@ -142,6 +142,6 @@ Note: This seems to mostly apply to monsters added in 6.0, as monsters added in 
 
 ## I opened an Issue or Feature Request but it was closed! What happened?
 
-[You very likely didn't complete the form correctly.](https://github.com/imchillin/Anamnesis/wiki/Troubleshooting#my-issue-isnt-here) To fully investigate and remedy issues, or to properly address feature requests, we need our templates completed entirely and kept intact. It is not fun for anyone to have to disseminate a wall of text.
+[You very likely didn't complete the form correctly.](https://github.com/imchillin/Anamnesis/wiki/Troubleshooting#my-issue-isnt-here) To fully investigate and remedy issues, or to properly address feature requests, we need our templates completed entirely and kept intact. It is not fun for anyone to have to disseminate a wall of text, or have to ask for information we've already requested.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
