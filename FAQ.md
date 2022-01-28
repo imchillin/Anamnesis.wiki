@@ -153,6 +153,6 @@ If you enter GPose and an actor you've pinned ends up with a red ring with the w
 
 The easiest fix for this is to unpin and then re-pin the actor or, failing that, leave GPose and re-enter. 
 
-This is not considered a bug, as it is up to the game what is allowed into GPose, especially in highly populated errors. As a rule of thumb, if you untick every box under 'Non-controlled Characters' in the Character Display Settings within GPose itself and you can't see the actor you're trying to manipulate, they have not entered GPose with you.
+This is not considered a bug, as it is up to the game what is allowed into GPose, especially in highly populated areas. As a rule of thumb, if you untick every box under 'Non-controlled Characters' in the Character Display Settings within GPose itself and you can't see the actor you're trying to manipulate, they have not entered GPose with you.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
