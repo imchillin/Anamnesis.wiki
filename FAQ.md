@@ -144,7 +144,7 @@ Note: This seems to mostly apply to monsters added in 6.0, as monsters added in 
 
 ## Why won't the changes I make to my character stick when I move zones?
 
-Anamnesis is a tool for taking screenshots, and cannot be used in place of things like Fantasia or wearing items available only through the Online Store, etc. Whilst people found it to be a useful 'feature' in Anamnesis' predecessor, it was actually a bug that was never fixed, and can have negative repercussions if done in Anamnesis due to how it interacts with the game's memory. The developers will not be adding this as a feature.
+Anamnesis is a tool for taking screenshots, and cannot be used in place of things like Fantasia or wearing items available only through the Online Store, etc. Whilst people found it to be a useful 'feature' in Anamnesis' predecessor, it was actually a bug that was never fixed, and can have negative repercussions if done in Anamnesis due to how it interacts with the game's memory. [The developers will not be adding this as a feature](https://github.com/imchillin/Anamnesis/wiki/Before-Making-a-Suggestion#gear-being-carried-across-loading-screens).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
