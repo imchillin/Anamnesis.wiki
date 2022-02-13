@@ -16,6 +16,7 @@
 * [Why can't I can't pose while I'm on a mount?](#why-cant-i-cant-pose-while-im-on-a-mount)
 * [Why won't this piece of equipment dye?](#why-wont-this-piece-of-equipment-dye)
 * [I tried to load [monster] but its head is missing!](#i-tried-to-load-monster-but-its-head-is-missing)
+* [Why won't the changes I make to my character stick when I move zones?](#why-wont-the-changes-i-make-to-my-character-stick-when-i-move-zones)
 * [I opened an Issue but it was closed! What happened?](#i-opened-an-issue-or-feature-request-but-it-was-closed-what-happened)
 * [What does 'Unable to Find Actor' mean?](#what-does-unable-to-find-actor-mean)
 
@@ -138,6 +139,12 @@ Many monster models, including beast tribe members, use the entire head item slo
 ![Screen capture of the Character window in Final Fantasy XIV with the Hide/Display Headgear button highlighted.](https://img.finalfantasyxiv.com/lds/uiguide/na/57/f7259c9c08b9e3b7490f193c7edc6dc9786bc4.jpg)
 
 Note: This seems to mostly apply to monsters added in 6.0, as monsters added in older expansions tend to have the head and torso connected.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## Why won't the changes I make to my character stick when I move zones?
+
+Anamnesis is a tool for taking screenshots, and cannot be used in place of things like Fantasia or wearing items available only through the Online Store, etc. Whilst people found it to be a useful 'feature' in Anamnesis' predecessor, it was actually a bug that was never fixed, and can have negative repercussions if done in Anamnesis due to how it interacts with the game's memory. The developers will not be adding this as a feature.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
