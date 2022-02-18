@@ -131,7 +131,7 @@ There can only ever be one instance of Anamnesis open at any given time. If you 
 
 1. Press `Ctrl` + `Alt` + `Delete`
 2. Select `Task Manager`
-3. Select any instances of `Anamnesis.exe` in the Apps list
+3. Select any instances of `Anamnesis.exe` in the Apps list or in the Details tab
 4. Click `End task`
 5. Repeat 1-4 for any additional instances in the list.
 
