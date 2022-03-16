@@ -25,7 +25,7 @@ It is good practice to ensure you have adhered to the following basic rules whil
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 * Make sure you are running the International client of the game (JP/NA/EU). Note that the Chinese and Korean clients are not fully supported at this time, so you may have limited use of the tool with these clients.
-* If you did not previously have [.NET Desktop Runtime 5.0.9 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
+* If you did not previously have [.NET Desktop Runtime 5.0.14 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
