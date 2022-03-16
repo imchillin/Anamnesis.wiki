@@ -64,7 +64,7 @@ Additionally, Anamnesis currently only works with the international (JP/NA/EU) c
 
 ## Anamnesis silently fails to launch
 
-Current versions of .NET 5.0.x Desktop Runtime have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 5.0.9 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) but Anamnesis fails to open, please do a fresh install of the .NET Desktop Runtime, restart your computer, then try launching the tool again.
+Current versions of .NET 5.0.x Desktop Runtime have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 5.0.14 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) but Anamnesis fails to open, please do a fresh install of the .NET Desktop Runtime, restart your computer, then try launching the tool again.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -76,12 +76,12 @@ This occurs when poses are saved into the tool's Build-In Poses folder. You shou
 
 ## The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed
 
-Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [.NET Desktop Runtime 5.0.9](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
+Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [.NET Desktop Runtime 5.0.14](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
 
 To check if this is affecting you, please follow these instructions:
 1. Open a Command Prompt window by typing `cmd` into the search bar of the Start menu and pressing Enter
 2. Type (or copy and paste) `dotnet --info` and press Enter
-3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.9
+3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.14
 
 If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
 
