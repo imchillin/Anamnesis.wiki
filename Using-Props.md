@@ -25,29 +25,8 @@ _*As TexTools is not associated with Anamnesis, we won't provide instructions he
 
 ## Fashion Accessories
 
-Fashion Accessories exist in a weird place in the game, in that they are neither entities you can interact with like NPCs, nor are they equippable props like Convocation stones. However, they can be loaded up like spell effects in much the same way as a modded minion as detailed above, with the caveat that their model ID must be entered manually to be loaded. 
+Fashion Accessories can be changed using the Fashion Accessory option in the Sub Actors section of the Actor tab. In order to use a Fashion Accessory you must first equip an existing Fashion Accessory (if you don't have one, many Parasols are available at relatively low prices from the Market Board).
 
-To achieve this, simply select an actor in your actor list and change their appearance manually by entering the relevant Model ID (found below) into the Actor section of the Character tab, and then move them into position as needed.
-
-Please note that this is temporary, and a better, more intuitive method to equip these items will be added in a future update.
-
-| Accessory                  | ID   |
-|----------------------------|------|
-| Parasol                    | 2939 |
-| Sky Blue Parasol           | 2940 |
-| Vermilion Paper Parasol    | 3007 |
-| Plum Paper Parasol         | 3008 |
-| Gold Paper Parasol         | 3009 |
-| Calming Checkered Parasol  | 3010 |
-| Cheerful Checkered Parasol | 3011 |
-| Classy Checkered Parasol   | 3012 |
-| Angel Wings                | 3042 |
-| Pleasant Dot Parasol       | 3166 |
-| Prim Dot Parasol           | 3167 |
-| Pastoral Dot Parasol       | 3168 |
-| Gold Parasaucer            | 3169 |
-| Fat Cat Parasol            | 3286 |
-| Great Paraserpent          | 3287 |
-| Red Moon Parasol           | 3288 |
+Please note that you cannot manipulate a minion and a Fashion Accessory at the same time without applying one to an additional actor due to game limitations. Additionally, any Summoner/Scholar pets you have summoned will despawn. For instructions on facilitating this, please see [Using Other Entities as Extra Actors](https://github.com/imchillin/Anamnesis/wiki/Using-Other-Entities-as-Extra-Actors).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
