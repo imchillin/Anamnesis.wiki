@@ -45,6 +45,6 @@ Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesi
 
 ## Exporting character data as `.dat` for use in game
 
-**Won't do** - While this is technically possible, it both falls outside the scope of the tool, and presents a potential for abuse, which the developers are not prepared to facilitate. Should this be revisited in future, it would be given an incredibly low priority.
+**Won't do** - While this is technically possible, it both falls outside the scope of the tool, and presents a potential for abuse and/or detection, which the developers are not prepared to facilitate. Should this be revisited in future, it would be given an incredibly low priority.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
