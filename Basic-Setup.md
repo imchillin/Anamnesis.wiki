@@ -9,13 +9,13 @@
 
 ## Prerequisites
 
-Anamnesis is built using .NET 5.0.9. As such, you will need to install the [x64 (64 bit) 5.0.9 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.9-windows-x64-installer). **A link to this is included in the release archive**, but can be downloaded from Microsoft's website directly:
+Anamnesis is built using .NET 5.0.16. As such, you will need to install the [x64 (64 bit) 5.0.16 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.16-windows-x64-installer). **A link to this is included in the release archive**, but can be downloaded from Microsoft's website directly:
 
 ![](https://cdn.discordapp.com/attachments/832783253018640414/891464078512492544/unknown.png)
 
-Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) at this time- this includes emulated versions of Windows on other operating systems, such as WINE.
+Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) by the development team at this time- this includes emulated versions of Windows on other operating systems, such as WINE. Given the project is open source, however, the opportunity for those who use these systems exists to add support as needed, and the development team actively encourages people taking this on board.
 
-At the time of this writing, only the English (International JP/NA/EU) release is available, with a view to have Chinese and Korean client support added in the future.
+The tool is written to fully support the Global client of the game (JP/NA/EU/OC), with rudimentary support for the Chinese (CN) and Korean (KR) clients.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
