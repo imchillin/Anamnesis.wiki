@@ -11,7 +11,7 @@
 * [[Controlling the World and Camera | Controlling the World and Camera]]
 
 ### Character Editing
-* The Character Tab (coming soon)
+* [[The Character Tab | The Character Tab]]
 * [[Loading and Saving Character Files | Loading and Saving Character Files]]
 * [[Loading Models | Loading Models]]
 
