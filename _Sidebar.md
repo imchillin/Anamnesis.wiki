@@ -8,7 +8,7 @@
 
 ### World Editing
 * The Home tab (coming soon)
-* Controlling the World and Camera (coming soon)
+* [[Controlling the World and Camera | Controlling the World and Camera]]
 
 ### Character Editing
 * The Character Tab (coming soon)
