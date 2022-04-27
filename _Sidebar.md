@@ -1,3 +1,5 @@
+### [[Home | Home]]
+
 ### Introduction and Basic Usage
 
 * [[What is Anamnesis? | What is Anamnesis?]]
@@ -21,7 +23,7 @@
 * [[Rotating, Scaling, and Positioning | Rotating, Scaling, and Positioning]]
 * [[Animation FAQ | Animation FAQ]]
 
-### Tutorials
+### Guides and Resources
 * [[Basic Tutorials | Basic Tutorials]]
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * [[Using Props | Using Props]]
