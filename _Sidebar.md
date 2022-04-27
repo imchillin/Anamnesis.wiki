@@ -1,4 +1,4 @@
-### 🏠 [[Home | Home]]
+### 🏠 [[Wiki Home | Home]]
 
 ### Introduction and Basic Usage
 
