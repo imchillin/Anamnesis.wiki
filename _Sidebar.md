@@ -1,4 +1,4 @@
-### 🏠 [[Wiki Home | Home]]
+### 🏠 [[The Anamnesis Wiki - Home | The Anamnesis Wiki - Home]]
 
 ### Introduction and Basic Usage
 
