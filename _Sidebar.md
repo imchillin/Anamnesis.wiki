@@ -20,6 +20,7 @@
 ### Animation
 * The Animation Tab (coming soon)
 * [[Animation FAQ | Animation FAQ]]
+* Blending Animations (coming soon)
 
 ### Posing
 * The Posing Tab (coming soon)
