@@ -17,11 +17,14 @@
 * [[Loading and Saving Character Files | Loading and Saving Character Files]]
 * [[Loading Models | Loading Models]]
 
+### Animation
+* The Animation Tab (coming soon)
+* [[Animation FAQ | Animation FAQ]]
+
 ### Posing
 * The Posing Tab (coming soon)
 * [[Loading and Saving Pose Files | Loading and Saving Pose Files]]
 * [[Rotating, Scaling, and Positioning | Rotating, Scaling, and Positioning]]
-* [[Animation FAQ | Animation FAQ]]
 
 ### Guides and Resources
 * [[Basic Tutorials | Basic Tutorials]]
@@ -31,6 +34,7 @@
 * [[Community Guides and Resources | Community Guides and Resources]]
 
 ### Advanced
+* [[Contributing to Anamnesis | Contributing to Anamnesis]]
 * [[Notes for Community Developers | Notes for Community Developers]]
 
 ### Help
