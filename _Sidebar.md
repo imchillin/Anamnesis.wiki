@@ -28,7 +28,7 @@
 * [[Using Other Entities as Extra Actors | Using Other Entities as Extra Actors]]
 * [[Using Props | Using Props]]
 * [[Packaging and Releasing Poses and Scenes | Packaging and Releasing Poses and Scenes]]
-* Community Guides and Resources (coming soon)
+* [[Community Guides and Resources | Community Guides and Resources]]
 
 ### Advanced
 * [[Notes for Community Developers | Notes for Community Developers]]
