@@ -1,5 +1,3 @@
-# Contributing to Anamnesis
-
 Thank you for taking the time to contribute to the project! We welcome any reasonable contribution to the repository, and we have a few guidelines in place.
 
 ## Table of Contents
