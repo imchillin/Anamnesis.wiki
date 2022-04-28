@@ -45,6 +45,7 @@ Information and content shared in the links below are provided as-is, and do not
 </thead>
 <tbody>
 <tr><td><a href="https://discord.gg/wSeSZNqVts">Studio RED</a></td><td>Ivy</td><td>A Discord server dedicated to themed GPose studios and backdrops, hosted across multiple data centres.</td></tr>
+<tr><td><a href="https://github.com/6DK6DK/Ana-Blender-Pose-Helper">Ana Blender Pose Helper</a></td><td>Colony/6DK6DK</td><td>A Blender script for loading Anamnesis <code>.pose</code> files into Blender scenes.</td></tr>
 </tbody>
 </table>
 
