@@ -61,6 +61,7 @@ Many Antivirus programs take issue with any program that modifies the memory of 
 * [ESET NOD32](https://help.eset.com/eav/14/en-US/?idh_exclude.html)
 * [Kaspersky](https://www.kaspersky.com/blog/kaspersky-add-exclusion/14765/)
 * [McAfee](https://service.mcafee.com/webcenter/portal/cp/home/articleview?articleId=TS102056)
+* [Norton Security](https://support.norton.com/sp/en/au/home/current/solutions/v3672136)
 * [Windows Defender](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
 
 > ❗️ **Note:** Windows Defender has shown to have _very few_ issues with Anamnesis, and it, along with practising good browsing and downloading habits, is recommended by the developers.
