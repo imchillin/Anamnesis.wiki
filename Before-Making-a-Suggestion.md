@@ -3,7 +3,6 @@
 * [Delimiting the Camera Outside of GPose](#delimiting-the-camera-outside-of-gpose)
 * [Voices](#voices)
 * [Reload Process](#reload-process)
-* [Animations](#animations)
 * [World Space Translation](#world-space-translation)
 * [Exporting character data as `.dat` for use in game](#exporting-character-data-as-dat-for-use-in-game)
 
@@ -30,11 +29,6 @@ Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesi
 
 ## Reload Process
 **Won't do** - This feature is only useful in a couple of incredibly niche cases, and more often than not completely breaks. 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
-
-## Animations
-**Animation support is being added**. Please look forward to it. While you wait, you can [**read the FAQ provided by AsgardXIV!**](https://github.com/imchillin/Anamnesis/wiki/Animation-FAQ)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
