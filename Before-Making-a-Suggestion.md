@@ -14,7 +14,7 @@ Whilst the developers are not prepared to work on anything on this page (unless 
 Please note: Anamnesis is not Concept Matrix, and Concept Matrix is not Anamnesis. The two tools are, at a fundamental level, too different to copy over solutions. Additionally, Anamnesis is primarily developed by three people; the developers have limited free time, and are making this tool for free in that free time.
 
 ## Gear Being Carried Across Loading Screens
-**Won't do** - The developers have no plans for this feature as it doesn’t really fall within the scope of a ‘screenshot tool’. Additionally, doing anything that survives loading screens is dangerous since memory gets weird while loading. Again, just because it was theoretically possible in one tool does not automatically mean it will be possible in another. Please take into consideration the fact that gear and appearance changes being carried across loading screens in Concept Matrix is actually a bug, not a feature. 
+**Won't do** - The developers have no plans for this feature as it doesn’t really fall within the scope of a ‘screenshot tool’. Additionally, doing anything that survives loading screens is dangerous since memory gets weird while loading. Again, just because it was theoretically possible in one tool does not automatically mean it will be possible in another. Please take into consideration the fact that gear and appearance changes being carried across loading screens in Concept Matrix is actually a bug, not a feature. There are far better tools to achieve this.  
 _See also: ['Roleplaying' tools](#roleplaying-tools)_
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
@@ -41,7 +41,9 @@ _See also: ['Roleplaying' tools](#roleplaying-tools)_
 
 ## Exporting character data as `.dat` for use in game
 
-**Won't do** - While this is possible, it both falls outside the scope of the tool, and presents a potential for abuse and/or detection, which the developers are not prepared to facilitate. Should this be revisited in future, it would be given an incredibly low priority.
+**Won't do** - While this is possible, it both falls outside the scope of the tool, and presents a potential for abuse and/or detection, which the developers are not prepared to facilitate. Should this be revisited in future, it would be given an incredibly low priority, as it would require a great deal of maintenance to ensure the pool of 'legal' options remains up to date.
+
+> ❗️ **Note:** This is a feature that the developers would be prepared to implement should someone want to champion it. Please do not hesitate to contact a member of the development team should you wish to discuss this further.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
