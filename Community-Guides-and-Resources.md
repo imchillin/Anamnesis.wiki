@@ -65,6 +65,7 @@ SerenaTea</td><td>Cozy little server for Ling and SerenaTea to post their poses,
 <tr><td><a href="https://discord.gg/dpQSzkh3Sr">Celestial Poses</a></td><td>Monochrome</td><td>We make poses, have fun and vibe, also places where people can share their work and poses themselves, and keep up with Monochrome's poses.</td><td>NSFW</td></tr>
 <tr><td><a href="https://discord.gg/uM9ffwCRbx">BLACKPINK</a></td><td>Hinata, CodeVixienne</td><td>Poses by Hinata and CodeVixiene. We usually do action, idle, and music inspired poses.</td><td>SFW</td></tr>
 <tr><td><a href="https://discord.gg/renya-studios">Renya Studios</a></td><td>Nya Nya</td><td>Renya studios is a release hub for our gshade presets, poses and gpose guides. We do poses of all kinds, but love doing combat & class poses. We are mostly SFW with some opt-in channels being artistic nudity only.</td><td>NSFW</td></tr>
+<tr><td><a href="http://discord.gg/lalafellin">Fruit Basket</a></td><td>Pinki, Strawberry, Minou</td><td>Fruit Basket is a SFW Lalafell Only Discord that houses poses and mods by many different creators. We have different pose styles, though we mainly focus on cuter types.</td><td>SFW</td></tr>
 
 </tbody>
 </table>
