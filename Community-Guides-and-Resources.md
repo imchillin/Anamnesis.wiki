@@ -16,7 +16,7 @@ Information and content shared in the links below are provided as-is, and do not
 <tbody>
 <tr><td><a href="https://nyanya.studio/anamnesis-guide-part-1/">Making Poses – Part 1: Basics & Prep</a></td><td>Nya Nya</td></tr>
 <tr><td><a href="https://nyanya.studio/anamnesis-guide-part-2/">Making poses – Part 2: Making a simple pose</a></td><td>Nya Nya</td></tr>
-<tr><td><a href="https://nyanya.studio/anamnesis-guide-part-3/>Making poses – Part 3: The hard stuff</a></td><td>Nya Nya</td></tr>
+<tr><td><a href="https://nyanya.studio/anamnesis-guide-part-3/">Making poses – Part 3: The hard stuff</a></td><td>Nya Nya</td></tr>
 <tr><td><a href="https://nyanya.studio/adapting-poses-to-other-races/">Making poses – Adapting poses to other races</a></td><td>Nya Nya</td></tr>
 <tr><td><a href="https://nyanya.studio/anamnesis-weapons-and-invisible-models/">Anamnesis: Weapons and invisible models</a></td><td>Nya Nya</td></tr>
 <tr><td><a href="https://docs.google.com/document/d/19aB041fCCWioTAUf6-7INLd_m0hL1WsyHusIn8GD1vk">Using Gear as Props With Anamnesis</a></td><td>Valor</td></tr>
