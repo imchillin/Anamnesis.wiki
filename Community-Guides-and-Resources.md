@@ -34,6 +34,7 @@ Information and content shared in the links below are provided as-is, and do not
 <tbody>
 <tr><td><a href="https://www.youtube.com/watch?v=qjAiatm3ZBg">Using Hidden Overworld Actors in Anamnesis</a></td><td>Asgard</td><td>A quick tutorial on how to use Anamnesis to pose hidden overworld actors in FFXIV.</td></tr>
 <tr><td><a href="https://www.youtube.com/watch?v=66W545qFE2E">Anamnesis Animation Overview</a></td><td>Asgard</td><td>An overview of the new animation system in Anamnesis for FFXIV 6.1.</td></tr>
+<tr><td><a href="https://youtu.be/SoKAURXU-9o">Lining Up Dances in Anamnesis</a></td><td>Asgard</td><td>A tutorial showing how to line up dances which involve multiple characters.</td></tr>
 </tbody>
 </table>
 
