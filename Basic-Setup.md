@@ -9,9 +9,7 @@
 
 ## Prerequisites
 
-Anamnesis is built using .NET 5.0.16. As such, you will need to install the [x64 (64 bit) 5.0.16 (or greater) Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.16-windows-x64-installer). **A link to this is included in the release archive**, but can be downloaded from Microsoft's website directly:
-
-![](https://cdn.discordapp.com/attachments/832783253018640414/891464078512492544/unknown.png)
+Anamnesis is built using .NET 6.0.X. As such, you will need to install the [x64 (64 bit) 6.0.6 (or greater) Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x64-installer). **A link to this is included in the release archive**, but can be downloaded from Microsoft's website directly:
 
 Anamnesis will only run on 64-bit Windows 10 or newer. There are no plans to support older versions of Windows, or other operating systems (such as MacOS or Linux) by the development team at this time- this includes emulated versions of Windows on other operating systems, such as WINE. Given the project is open source, however, the opportunity for those who use these systems exists to add support as needed, and the development team actively encourages people taking this on board.
 
