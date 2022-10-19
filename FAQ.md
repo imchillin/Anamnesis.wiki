@@ -2,6 +2,7 @@
 * [How do I report issues with the tool?](#how-do-i-report-issues-with-the-tool)
 * [Can I be banned for using this tool?](#can-i-be-banned-for-using-this-tool)
 * [Can any changes I make to the tool be sent back to the server?](#can-any-changes-i-make-in-the-tool-be-sent-back-to-the-server)
+* [What does 'Player Characters are not NPC-face compatible mean?](#what-does-player-characters-are-not-npc-face-compatible-mean)
 * [Why won't the weather change?](#why-wont-the-weather-change)
 * [How do I get other people to pose with me?](#how-do-i-get-other-people-to-pose-with-me)
 * [My hair is clipping into my head- how do I fix this?](#my-hair-is-clipping-into-my-head--how-do-i-fix-this)
@@ -41,6 +42,11 @@ Essentially, as long as you don't make it obvious that you're using the tool by 
 As of August 2020, there have been no confirmed cases of client-side data being sent back to the server. The developers have created multiple trial accounts and made many obvious edits that should hypothetically be picked up by SE, including body features that should not be available to a character made in 2021 such as the Legacy (Meteor Survivor) tattoo, and have yet to receive any warnings or bans.
 
 The tool will automatically revert all changes made to your character, then grey itself out when you enter any form of character generation to prevent changes being sent to the server as a precaution nonetheless. It is recommended that you save any appearances you wish to keep before entering a character editing screen so you can load them when you are finished.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
+
+## What does 'Player Characters are not NPC-face compatible mean?
+Prior to patch 6.25, Anamnesis used the 'NPC Face Hack' in order to make NPC faces work on Player Characters. Unfortunately, it is unstable and does not work for everyone, and had introduced problems relating to it. As such, as of patch 6.25 it has been removed and NPC faces will no longer stay on Player Characters when entering GPose. **Please use a Carbuncle or Chocobo to apply NPC appearances.** If you need additional actors, please see [Asgard's Using Hidden Overworld Actors guide](https://www.youtube.com/watch?v=qjAiatm3ZBg).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
