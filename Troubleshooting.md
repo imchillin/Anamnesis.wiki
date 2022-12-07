@@ -6,7 +6,7 @@
 * [Anamnesis cannot find the ffxiv_dx11.exe process](#anamnesis-cannot-find-the-ffxiv_dx11exe-process)
 * [Anamnesis silently fails to launch](#anamnesis-silently-fails-to-launch)
 * [Poses are deleted when the tool is updated](#poses-are-deleted-when-the-tool-is-updated)
-* [The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed](#the-tool-asks-you-to-install-net-despite-net-desktop-runtime-50x-being-installed)
+* [The tool asks you to install .NET despite there being a compatible runtime installed](#the-tool-asks-you-to-install-net-despite-there-being-a-compatible-runtime-installed)
 * [Anamnesis.exe is deleted when the tool is extracted](#anamnesisexe-is-deleted-when-the-tool-is-extracted)
 * [A 'Screenshot Failed' error appears when using Anamnesis in conjunction with a post-processing tool such as ReShade or GShade](#a-screenshot-failed-error-appears-when-using-anamnesis-in-conjunction-with-a-post-processing-tool-such-as-reshade-or-gshade)
 * [Multiple Anamnesis processes found](#multiple-anamnesis-processes-found)
@@ -14,7 +14,7 @@
 
 ## Disclaimer
 
-Anamnesis is still in a very beta state, and the tool should not be used under the assumption that it works perfectly. Bugs can and will occur during development, and the team have gone to great lengths to make troubleshooting and error reporting as simple as possible for end users. With that in mind, **it is highly recommended that you <u>do not</u> use the tool unless you are prepared to treat it as a tool in beta, and follow proper troubleshooting and issue reporting guidelines, including using the reporting templates provided when opening tickets.**
+Anamnesis is still in a beta state, and the tool should not be used under the assumption that it works perfectly. Bugs can and will occur during development, and the team have gone to great lengths to make troubleshooting and error reporting as simple as possible for end users. With that in mind, **it is highly recommended that you <u>do not</u> use the tool unless you are prepared to treat it as a tool in beta, and follow proper troubleshooting and issue reporting guidelines, including using the reporting templates provided when opening tickets.**
 
 ## Basic Troubleshooting
 
@@ -25,7 +25,7 @@ It is good practice to ensure you have adhered to the following basic rules whil
 * Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 * Make sure you are running the International client of the game (JP/NA/EU). Note that the Chinese and Korean clients are not fully supported at this time, so you may have limited use of the tool with these clients.
-* If you did not previously have [.NET Desktop Runtime 5.0.14 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
+* If you did not previously have [.NET Desktop Runtime 6.0.6 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -54,7 +54,7 @@ From there you can drag and drop your log files into a [Github Issue](https://gi
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
 ## Anamnesis cannot find the ffxiv_dx11.exe process
-Anamnesis only supports the DX11 version of the game, as we believe Square Enix will be dropping support for the DX9 version as technology evolves. Please ensure you are running the DX11 version of the game before running Anamnesis.
+Anamnesis only supports the DX11 version of the game, as Square Enix will be dropping support for the DX9 version as technology evolves. Please ensure you are running the DX11 version of the game before running Anamnesis.
 
 If, for whatever reason, you cannot use the DX11 version of the game, then you will not be able to use Anamnesis. We apologise for this inconvenience.
 
@@ -64,7 +64,7 @@ Additionally, Anamnesis currently only works with the international (JP/NA/EU) c
 
 ## Anamnesis silently fails to launch
 
-Current versions of .NET 5.0.x Desktop Runtime have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 5.0.14 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) but Anamnesis fails to open, please do a fresh install of the .NET Desktop Runtime, restart your computer, then try launching the tool again.
+Some versions of the .NET Desktop Runtime have issues with backwards compatibility; if you have recently installed [.NET Desktop Runtime 6.0.6 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x64-installer) or newer but Anamnesis fails to open, please do a fresh install of the .NET Desktop Runtime, restart your computer, then try launching the tool again.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
@@ -74,14 +74,14 @@ This occurs when poses are saved into the tool's Build-In Poses folder. You shou
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup>↑ _[back to top](#table-of-contents)</sup>_
 
-## The tool asks you to install .NET despite .NET Desktop Runtime 5.0.x being installed
+## The tool asks you to install .NET despite there being a compatible runtime installed
 
-Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [.NET Desktop Runtime 5.0.14](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-5.0.14-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
+Older installations of .NET Framework/Core can occasionally interfere with newer installations, including [.NET Desktop Runtime 6.0.6](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x64-installer) (used by Anamnesis). This is caused by newer versions of .NET failing to correctly update its Host Version on installation, and not something caused or remedied by Anamnesis.
 
 To check if this is affecting you, please follow these instructions:
 1. Open a Command Prompt window by typing `cmd` into the search bar of the Start menu and pressing Enter
 2. Type (or copy and paste) `dotnet --info` and press Enter
-3. Scroll down until you see `Host`- check to see if the `Version` below it is 5.0.14
+3. Scroll down until you see `Host`- check to see if the `Version` below it is 6.0.6
 
 If the version is not correct/up to date, please note down which version it was, as you will need to uninstall it to prevent Windows from silently failing to read the correct version.
 
