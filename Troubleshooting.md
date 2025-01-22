@@ -22,7 +22,7 @@ It is good practice to ensure you have adhered to the following basic rules whil
 
 * Make sure you're running the [latest version](https://github.com/imchillin/Anamnesis/releases/latest) of the tool.
 * Make sure the folder you have extracted the program to is owned by an Administrator. 
-* Make sure you have either turned off your Antivirus program, or at the very least made an exception for the Anamnesis executable in your Antivirus program and [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)
+* If you have an active antivirus or threat defense program on your computer, make sure that you have an exception configured for the Anamnesis executable (incl. [Windows Firewall.](https://support.microsoft.com/en-us/windows/risks-of-allowing-apps-through-windows-defender-firewall-654559af-3f54-3dcf-349f-71ccd90bcc5c)). These programs can heavily interfere with the application, causing issues or crashes.
 * Make sure you have launched Final Fantasy XIV and logged into a character before launching Anamnesis.
 * Make sure you are running the International client of the game (JP/NA/EU). Note that the Chinese and Korean clients are not fully supported at this time, so you may have limited use of the tool with these clients.
 * If you did not previously have [.NET Desktop Runtime 6.0.6 x64](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x64-installer) installed on your system and have installed it for the purpose of using Anamnesis, make sure you reboot your PC after installing it to ensure it's installed completely.
